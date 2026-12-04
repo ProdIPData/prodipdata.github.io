@@ -1,0 +1,1731 @@
+[
+  {
+    "iso2": "AD",
+    "countryName": "Andorra",
+    "top1AsnShare": 0.75709779,
+    "top5AsnShare": 0.88643533,
+    "top10AsnShare": 0.94637224
+  },
+  {
+    "iso2": "AE",
+    "countryName": "United Arab Emirates",
+    "top1AsnShare": 0.42104634,
+    "top5AsnShare": 0.87237518,
+    "top10AsnShare": 0.90879388
+  },
+  {
+    "iso2": "AF",
+    "countryName": "Afghanistan",
+    "top1AsnShare": 0.23913043,
+    "top5AsnShare": 0.57101449,
+    "top10AsnShare": 0.73478261
+  },
+  {
+    "iso2": "AG",
+    "countryName": "Antigua and Barbuda",
+    "top1AsnShare": 0.37837838,
+    "top5AsnShare": 0.87837838,
+    "top10AsnShare": 0.94144144
+  },
+  {
+    "iso2": "AI",
+    "countryName": "Anguilla",
+    "top1AsnShare": 0.42857143,
+    "top5AsnShare": 0.82142857,
+    "top10AsnShare": 0.94642857
+  },
+  {
+    "iso2": "AL",
+    "countryName": "Albania",
+    "top1AsnShare": 0.20861678,
+    "top5AsnShare": 0.49357521,
+    "top10AsnShare": 0.61300076
+  },
+  {
+    "iso2": "AM",
+    "countryName": "Armenia",
+    "top1AsnShare": 0.2447333,
+    "top5AsnShare": 0.69878978,
+    "top10AsnShare": 0.75705961
+  },
+  {
+    "iso2": "AO",
+    "countryName": "Angola",
+    "top1AsnShare": 0.40561376,
+    "top5AsnShare": 0.81478553,
+    "top10AsnShare": 0.95275746
+  },
+  {
+    "iso2": "AQ",
+    "countryName": "Antarctica",
+    "top1AsnShare": 0.28571429,
+    "top5AsnShare": 0.78571429,
+    "top10AsnShare": 1.0
+  },
+  {
+    "iso2": "AR",
+    "countryName": "Argentina",
+    "top1AsnShare": 0.43146753,
+    "top5AsnShare": 0.74570723,
+    "top10AsnShare": 0.78489316
+  },
+  {
+    "iso2": "AS",
+    "countryName": "American Samoa",
+    "top1AsnShare": 0.54411765,
+    "top5AsnShare": 0.86764706,
+    "top10AsnShare": 0.98529412
+  },
+  {
+    "iso2": "AT",
+    "countryName": "Austria",
+    "top1AsnShare": 0.25205045,
+    "top5AsnShare": 0.52245733,
+    "top10AsnShare": 0.60755393
+  },
+  {
+    "iso2": "AU",
+    "countryName": "Australia",
+    "top1AsnShare": 0.28111908,
+    "top5AsnShare": 0.57740563,
+    "top10AsnShare": 0.6852375
+  },
+  {
+    "iso2": "AW",
+    "countryName": "Aruba",
+    "top1AsnShare": 0.8969697,
+    "top5AsnShare": 0.97575758,
+    "top10AsnShare": 0.9969697
+  },
+  {
+    "iso2": "AX",
+    "countryName": "Aland Islands",
+    "top1AsnShare": 0.83950617,
+    "top5AsnShare": 0.97530864,
+    "top10AsnShare": 1.0
+  },
+  {
+    "iso2": "AZ",
+    "countryName": "Azerbaijan",
+    "top1AsnShare": 0.12723449,
+    "top5AsnShare": 0.47914476,
+    "top10AsnShare": 0.63897652
+  },
+  {
+    "iso2": "BA",
+    "countryName": "Bosnia and Herzegovina",
+    "top1AsnShare": 0.20745993,
+    "top5AsnShare": 0.72348952,
+    "top10AsnShare": 0.87546239
+  },
+  {
+    "iso2": "BB",
+    "countryName": "Barbados",
+    "top1AsnShare": 0.66503667,
+    "top5AsnShare": 0.94865526,
+    "top10AsnShare": 0.97310513
+  },
+  {
+    "iso2": "BD",
+    "countryName": "Bangladesh",
+    "top1AsnShare": 0.03033981,
+    "top5AsnShare": 0.12148058,
+    "top10AsnShare": 0.19029126
+  },
+  {
+    "iso2": "BE",
+    "countryName": "Belgium",
+    "top1AsnShare": 0.32260853,
+    "top5AsnShare": 0.77294482,
+    "top10AsnShare": 0.84503152
+  },
+  {
+    "iso2": "BF",
+    "countryName": "Burkina Faso",
+    "top1AsnShare": 0.72357724,
+    "top5AsnShare": 0.90447154,
+    "top10AsnShare": 0.94783198
+  },
+  {
+    "iso2": "BG",
+    "countryName": "Bulgaria",
+    "top1AsnShare": 0.24666051,
+    "top5AsnShare": 0.47029855,
+    "top10AsnShare": 0.55370883
+  },
+  {
+    "iso2": "BH",
+    "countryName": "Bahrain",
+    "top1AsnShare": 0.56127703,
+    "top5AsnShare": 0.93872297,
+    "top10AsnShare": 0.96781668
+  },
+  {
+    "iso2": "BI",
+    "countryName": "Burundi",
+    "top1AsnShare": 0.53968254,
+    "top5AsnShare": 0.85714286,
+    "top10AsnShare": 0.97619048
+  },
+  {
+    "iso2": "BJ",
+    "countryName": "Benin",
+    "top1AsnShare": 0.42904841,
+    "top5AsnShare": 0.84641068,
+    "top10AsnShare": 0.94824708
+  },
+  {
+    "iso2": "BL",
+    "countryName": "Saint Barthelemy",
+    "top1AsnShare": 0.375,
+    "top5AsnShare": 0.8125,
+    "top10AsnShare": 1.0
+  },
+  {
+    "iso2": "BM",
+    "countryName": "Bermuda",
+    "top1AsnShare": 0.61916462,
+    "top5AsnShare": 0.87469287,
+    "top10AsnShare": 0.93611794
+  },
+  {
+    "iso2": "BN",
+    "countryName": "Brunei",
+    "top1AsnShare": 0.41423948,
+    "top5AsnShare": 0.93851133,
+    "top10AsnShare": 0.96440129
+  },
+  {
+    "iso2": "BO",
+    "countryName": "Bolivia",
+    "top1AsnShare": 0.35378756,
+    "top5AsnShare": 0.8472281,
+    "top10AsnShare": 0.94794752
+  },
+  {
+    "iso2": "BQ",
+    "countryName": "Bonaire, Saint Eustatius and Saba ",
+    "top1AsnShare": 0.53398058,
+    "top5AsnShare": 0.99029126,
+    "top10AsnShare": 1.0
+  },
+  {
+    "iso2": "BR",
+    "countryName": "Brazil",
+    "top1AsnShare": 0.1297551,
+    "top5AsnShare": 0.48602419,
+    "top10AsnShare": 0.62890817
+  },
+  {
+    "iso2": "BS",
+    "countryName": "Bahamas",
+    "top1AsnShare": 0.62562396,
+    "top5AsnShare": 0.93344426,
+    "top10AsnShare": 0.96505824
+  },
+  {
+    "iso2": "BT",
+    "countryName": "Bhutan",
+    "top1AsnShare": 0.31455399,
+    "top5AsnShare": 0.67605634,
+    "top10AsnShare": 0.81220657
+  },
+  {
+    "iso2": "BW",
+    "countryName": "Botswana",
+    "top1AsnShare": 0.37138728,
+    "top5AsnShare": 0.65606936,
+    "top10AsnShare": 0.79190751
+  },
+  {
+    "iso2": "BY",
+    "countryName": "Belarus",
+    "top1AsnShare": 0.58710948,
+    "top5AsnShare": 0.90627639,
+    "top10AsnShare": 0.92766676
+  },
+  {
+    "iso2": "BZ",
+    "countryName": "Belize",
+    "top1AsnShare": 0.57017544,
+    "top5AsnShare": 0.72368421,
+    "top10AsnShare": 0.83333333
+  },
+  {
+    "iso2": "CA",
+    "countryName": "Canada",
+    "top1AsnShare": 0.11405958,
+    "top5AsnShare": 0.42534344,
+    "top10AsnShare": 0.53100587
+  },
+  {
+    "iso2": "CC",
+    "countryName": "Cocos Islands",
+    "top1AsnShare": 0.5,
+    "top5AsnShare": 1.0,
+    "top10AsnShare": 1.0
+  },
+  {
+    "iso2": "CD",
+    "countryName": "Democratic Republic of the Congo",
+    "top1AsnShare": 0.36185133,
+    "top5AsnShare": 0.62131837,
+    "top10AsnShare": 0.75035063
+  },
+  {
+    "iso2": "CF",
+    "countryName": "Central African Republic",
+    "top1AsnShare": 0.42857143,
+    "top5AsnShare": 0.92857143,
+    "top10AsnShare": 1.0
+  },
+  {
+    "iso2": "CG",
+    "countryName": "Republic of the Congo",
+    "top1AsnShare": 0.46808511,
+    "top5AsnShare": 0.94148936,
+    "top10AsnShare": 0.9751773
+  },
+  {
+    "iso2": "CH",
+    "countryName": "Switzerland",
+    "top1AsnShare": 0.21129279,
+    "top5AsnShare": 0.54428768,
+    "top10AsnShare": 0.65118429
+  },
+  {
+    "iso2": "CI",
+    "countryName": "Ivory Coast",
+    "top1AsnShare": 0.77730413,
+    "top5AsnShare": 0.98030281,
+    "top10AsnShare": 0.98985742
+  },
+  {
+    "iso2": "CK",
+    "countryName": "Cook Islands",
+    "top1AsnShare": 0.82051282,
+    "top5AsnShare": 1.0,
+    "top10AsnShare": 1.0
+  },
+  {
+    "iso2": "CL",
+    "countryName": "Chile",
+    "top1AsnShare": 0.25078453,
+    "top5AsnShare": 0.6413333,
+    "top10AsnShare": 0.77115582
+  },
+  {
+    "iso2": "CM",
+    "countryName": "Cameroon",
+    "top1AsnShare": 0.45853235,
+    "top5AsnShare": 0.94485454,
+    "top10AsnShare": 0.97959184
+  },
+  {
+    "iso2": "CN",
+    "countryName": "China",
+    "top1AsnShare": 0.33976498,
+    "top5AsnShare": 0.68903476,
+    "top10AsnShare": 0.78722082
+  },
+  {
+    "iso2": "CO",
+    "countryName": "Colombia",
+    "top1AsnShare": 0.24973157,
+    "top5AsnShare": 0.84854905,
+    "top10AsnShare": 0.91184092
+  },
+  {
+    "iso2": "CR",
+    "countryName": "Costa Rica",
+    "top1AsnShare": 0.646299,
+    "top5AsnShare": 0.87431203,
+    "top10AsnShare": 0.91564641
+  },
+  {
+    "iso2": "CU",
+    "countryName": "Cuba",
+    "top1AsnShare": 0.73736373,
+    "top5AsnShare": 0.9950446,
+    "top10AsnShare": 1.0
+  },
+  {
+    "iso2": "CV",
+    "countryName": "Cabo Verde",
+    "top1AsnShare": 0.79310345,
+    "top5AsnShare": 0.9612069,
+    "top10AsnShare": 0.98706897
+  },
+  {
+    "iso2": "CW",
+    "countryName": "Curacao",
+    "top1AsnShare": 0.40203193,
+    "top5AsnShare": 0.88824383,
+    "top10AsnShare": 0.94920174
+  },
+  {
+    "iso2": "CX",
+    "countryName": "Christmas Island",
+    "top1AsnShare": 1.0,
+    "top5AsnShare": 1.0,
+    "top10AsnShare": 1.0
+  },
+  {
+    "iso2": "CY",
+    "countryName": "Cyprus",
+    "top1AsnShare": 0.50574163,
+    "top5AsnShare": 0.75358852,
+    "top10AsnShare": 0.84138756
+  },
+  {
+    "iso2": "CZ",
+    "countryName": "Czechia",
+    "top1AsnShare": 0.18343394,
+    "top5AsnShare": 0.57889763,
+    "top10AsnShare": 0.67325163
+  },
+  {
+    "iso2": "DE",
+    "countryName": "Germany",
+    "top1AsnShare": 0.25650576,
+    "top5AsnShare": 0.60738153,
+    "top10AsnShare": 0.72934636
+  },
+  {
+    "iso2": "DJ",
+    "countryName": "Djibouti",
+    "top1AsnShare": 0.77586207,
+    "top5AsnShare": 0.96982759,
+    "top10AsnShare": 0.99568966
+  },
+  {
+    "iso2": "DK",
+    "countryName": "Denmark",
+    "top1AsnShare": 0.42136455,
+    "top5AsnShare": 0.70479735,
+    "top10AsnShare": 0.81234794
+  },
+  {
+    "iso2": "DM",
+    "countryName": "Dominica",
+    "top1AsnShare": 0.57894737,
+    "top5AsnShare": 0.89473684,
+    "top10AsnShare": 0.98684211
+  },
+  {
+    "iso2": "DO",
+    "countryName": "Dominican Republic",
+    "top1AsnShare": 0.40359897,
+    "top5AsnShare": 0.75884441,
+    "top10AsnShare": 0.82298935
+  },
+  {
+    "iso2": "DZ",
+    "countryName": "Algeria",
+    "top1AsnShare": 0.90386266,
+    "top5AsnShare": 0.99254292,
+    "top10AsnShare": 0.99753219
+  },
+  {
+    "iso2": "EC",
+    "countryName": "Ecuador",
+    "top1AsnShare": 0.2149115,
+    "top5AsnShare": 0.68174504,
+    "top10AsnShare": 0.8485607
+  },
+  {
+    "iso2": "EE",
+    "countryName": "Estonia",
+    "top1AsnShare": 0.37270715,
+    "top5AsnShare": 0.7197976,
+    "top10AsnShare": 0.79079696
+  },
+  {
+    "iso2": "EG",
+    "countryName": "Egypt",
+    "top1AsnShare": 0.3152766,
+    "top5AsnShare": 0.91774468,
+    "top10AsnShare": 0.99382979
+  },
+  {
+    "iso2": "ER",
+    "countryName": "Eritrea",
+    "top1AsnShare": 0.69565217,
+    "top5AsnShare": 0.95652174,
+    "top10AsnShare": 1.0
+  },
+  {
+    "iso2": "ES",
+    "countryName": "Spain",
+    "top1AsnShare": 0.30485254,
+    "top5AsnShare": 0.69962179,
+    "top10AsnShare": 0.79547757
+  },
+  {
+    "iso2": "ET",
+    "countryName": "Ethiopia",
+    "top1AsnShare": 0.78965283,
+    "top5AsnShare": 0.98298162,
+    "top10AsnShare": 0.99183118
+  },
+  {
+    "iso2": "FI",
+    "countryName": "Finland",
+    "top1AsnShare": 0.26295821,
+    "top5AsnShare": 0.73145161,
+    "top10AsnShare": 0.78095674
+  },
+  {
+    "iso2": "FJ",
+    "countryName": "Fiji",
+    "top1AsnShare": 0.44521739,
+    "top5AsnShare": 0.92347826,
+    "top10AsnShare": 0.96521739
+  },
+  {
+    "iso2": "FK",
+    "countryName": "Falkland Islands",
+    "top1AsnShare": 0.51851852,
+    "top5AsnShare": 1.0,
+    "top10AsnShare": 1.0
+  },
+  {
+    "iso2": "FM",
+    "countryName": "Micronesia",
+    "top1AsnShare": 0.33333333,
+    "top5AsnShare": 0.87179487,
+    "top10AsnShare": 1.0
+  },
+  {
+    "iso2": "FO",
+    "countryName": "Faroe Islands",
+    "top1AsnShare": 0.68131868,
+    "top5AsnShare": 0.97802198,
+    "top10AsnShare": 1.0
+  },
+  {
+    "iso2": "FR",
+    "countryName": "France",
+    "top1AsnShare": 0.26370957,
+    "top5AsnShare": 0.70989763,
+    "top10AsnShare": 0.79724985
+  },
+  {
+    "iso2": "GA",
+    "countryName": "Gabon",
+    "top1AsnShare": 0.75167785,
+    "top5AsnShare": 0.97688292,
+    "top10AsnShare": 0.99030574
+  },
+  {
+    "iso2": "GB",
+    "countryName": "United Kingdom",
+    "top1AsnShare": 0.24612765,
+    "top5AsnShare": 0.59578922,
+    "top10AsnShare": 0.72776027
+  },
+  {
+    "iso2": "GD",
+    "countryName": "Grenada",
+    "top1AsnShare": 0.70866142,
+    "top5AsnShare": 0.8503937,
+    "top10AsnShare": 0.93700787
+  },
+  {
+    "iso2": "GE",
+    "countryName": "Georgia",
+    "top1AsnShare": 0.36796193,
+    "top5AsnShare": 0.79698652,
+    "top10AsnShare": 0.85844568
+  },
+  {
+    "iso2": "GF",
+    "countryName": "French Guiana",
+    "top1AsnShare": 0.63636364,
+    "top5AsnShare": 0.93409091,
+    "top10AsnShare": 0.97954545
+  },
+  {
+    "iso2": "GG",
+    "countryName": "Guernsey",
+    "top1AsnShare": 0.62962963,
+    "top5AsnShare": 0.97942387,
+    "top10AsnShare": 1.0
+  },
+  {
+    "iso2": "GH",
+    "countryName": "Ghana",
+    "top1AsnShare": 0.69292256,
+    "top5AsnShare": 0.84812656,
+    "top10AsnShare": 0.89159034
+  },
+  {
+    "iso2": "GI",
+    "countryName": "Gibraltar",
+    "top1AsnShare": 0.33625731,
+    "top5AsnShare": 0.81871345,
+    "top10AsnShare": 0.89181287
+  },
+  {
+    "iso2": "GL",
+    "countryName": "Greenland",
+    "top1AsnShare": 0.93706294,
+    "top5AsnShare": 0.98601399,
+    "top10AsnShare": 1.0
+  },
+  {
+    "iso2": "GM",
+    "countryName": "Gambia",
+    "top1AsnShare": 0.85476411,
+    "top5AsnShare": 0.96022202,
+    "top10AsnShare": 0.98982424
+  },
+  {
+    "iso2": "GN",
+    "countryName": "Guinea",
+    "top1AsnShare": 0.35172414,
+    "top5AsnShare": 0.65517241,
+    "top10AsnShare": 0.83448276
+  },
+  {
+    "iso2": "GP",
+    "countryName": "Guadeloupe",
+    "top1AsnShare": 0.45265349,
+    "top5AsnShare": 0.96566077,
+    "top10AsnShare": 0.99167534
+  },
+  {
+    "iso2": "GQ",
+    "countryName": "Equatorial Guinea",
+    "top1AsnShare": 0.29545455,
+    "top5AsnShare": 0.76136364,
+    "top10AsnShare": 0.93181818
+  },
+  {
+    "iso2": "GR",
+    "countryName": "Greece",
+    "top1AsnShare": 0.33623997,
+    "top5AsnShare": 0.73181897,
+    "top10AsnShare": 0.80946983
+  },
+  {
+    "iso2": "GS",
+    "countryName": "South Georgia and the South Sandwich Islands",
+    "top1AsnShare": 1.0,
+    "top5AsnShare": 1.0,
+    "top10AsnShare": 1.0
+  },
+  {
+    "iso2": "GT",
+    "countryName": "Guatemala",
+    "top1AsnShare": 0.48062567,
+    "top5AsnShare": 0.72058301,
+    "top10AsnShare": 0.82900818
+  },
+  {
+    "iso2": "GU",
+    "countryName": "Guam",
+    "top1AsnShare": 0.35241856,
+    "top5AsnShare": 0.90720632,
+    "top10AsnShare": 0.98025666
+  },
+  {
+    "iso2": "GW",
+    "countryName": "Guinea-Bissau",
+    "top1AsnShare": 0.59259259,
+    "top5AsnShare": 1.0,
+    "top10AsnShare": 1.0
+  },
+  {
+    "iso2": "GY",
+    "countryName": "Guyana",
+    "top1AsnShare": 0.82783883,
+    "top5AsnShare": 0.97069597,
+    "top10AsnShare": 0.99267399
+  },
+  {
+    "iso2": "HK",
+    "countryName": "Hong Kong",
+    "top1AsnShare": 0.07731942,
+    "top5AsnShare": 0.33594178,
+    "top10AsnShare": 0.48914222
+  },
+  {
+    "iso2": "HM",
+    "countryName": "Heard Island and McDonald Islands",
+    "top1AsnShare": 1.0,
+    "top5AsnShare": 1.0,
+    "top10AsnShare": 1.0
+  },
+  {
+    "iso2": "HN",
+    "countryName": "Honduras",
+    "top1AsnShare": 0.16581109,
+    "top5AsnShare": 0.63552361,
+    "top10AsnShare": 0.79209446
+  },
+  {
+    "iso2": "HR",
+    "countryName": "Croatia",
+    "top1AsnShare": 0.45735708,
+    "top5AsnShare": 0.72539831,
+    "top10AsnShare": 0.8904509
+  },
+  {
+    "iso2": "HT",
+    "countryName": "Haiti",
+    "top1AsnShare": 0.62214984,
+    "top5AsnShare": 0.9771987,
+    "top10AsnShare": 0.99348534
+  },
+  {
+    "iso2": "HU",
+    "countryName": "Hungary",
+    "top1AsnShare": 0.27868709,
+    "top5AsnShare": 0.66714679,
+    "top10AsnShare": 0.77229279
+  },
+  {
+    "iso2": "ID",
+    "countryName": "Indonesia",
+    "top1AsnShare": 0.29752783,
+    "top5AsnShare": 0.67311104,
+    "top10AsnShare": 0.71740245
+  },
+  {
+    "iso2": "IE",
+    "countryName": "Ireland",
+    "top1AsnShare": 0.33043149,
+    "top5AsnShare": 0.75484773,
+    "top10AsnShare": 0.85985268
+  },
+  {
+    "iso2": "IL",
+    "countryName": "Israel",
+    "top1AsnShare": 0.24064989,
+    "top5AsnShare": 0.73280042,
+    "top10AsnShare": 0.85686252
+  },
+  {
+    "iso2": "IM",
+    "countryName": "Isle of Man",
+    "top1AsnShare": 0.41777778,
+    "top5AsnShare": 0.83777778,
+    "top10AsnShare": 0.90888889
+  },
+  {
+    "iso2": "IN",
+    "countryName": "India",
+    "top1AsnShare": 0.13792498,
+    "top5AsnShare": 0.45942351,
+    "top10AsnShare": 0.63962888
+  },
+  {
+    "iso2": "IO",
+    "countryName": "British Indian Ocean Territory",
+    "top1AsnShare": 0.75,
+    "top5AsnShare": 1.0,
+    "top10AsnShare": 1.0
+  },
+  {
+    "iso2": "IQ",
+    "countryName": "Iraq",
+    "top1AsnShare": 0.35454828,
+    "top5AsnShare": 0.56504191,
+    "top10AsnShare": 0.65352375
+  },
+  {
+    "iso2": "IR",
+    "countryName": "Iran",
+    "top1AsnShare": 0.30443582,
+    "top5AsnShare": 0.70156432,
+    "top10AsnShare": 0.78911403
+  },
+  {
+    "iso2": "IS",
+    "countryName": "Iceland",
+    "top1AsnShare": 0.34427633,
+    "top5AsnShare": 0.72480731,
+    "top10AsnShare": 0.81729946
+  },
+  {
+    "iso2": "IT",
+    "countryName": "Italy",
+    "top1AsnShare": 0.36231039,
+    "top5AsnShare": 0.70590997,
+    "top10AsnShare": 0.79201612
+  },
+  {
+    "iso2": "JE",
+    "countryName": "Jersey",
+    "top1AsnShare": 0.52393617,
+    "top5AsnShare": 0.92819149,
+    "top10AsnShare": 0.95478723
+  },
+  {
+    "iso2": "JM",
+    "countryName": "Jamaica",
+    "top1AsnShare": 0.62091503,
+    "top5AsnShare": 0.90569561,
+    "top10AsnShare": 0.96451914
+  },
+  {
+    "iso2": "JO",
+    "countryName": "Jordan",
+    "top1AsnShare": 0.34330709,
+    "top5AsnShare": 0.79606299,
+    "top10AsnShare": 0.90984252
+  },
+  {
+    "iso2": "JP",
+    "countryName": "Japan",
+    "top1AsnShare": 0.2426931,
+    "top5AsnShare": 0.58031625,
+    "top10AsnShare": 0.69974233
+  },
+  {
+    "iso2": "KE",
+    "countryName": "Kenya",
+    "top1AsnShare": 0.27574403,
+    "top5AsnShare": 0.85054972,
+    "top10AsnShare": 0.93290645
+  },
+  {
+    "iso2": "KG",
+    "countryName": "Kyrgyzstan",
+    "top1AsnShare": 0.27931034,
+    "top5AsnShare": 0.66896552,
+    "top10AsnShare": 0.78965517
+  },
+  {
+    "iso2": "KH",
+    "countryName": "Cambodia",
+    "top1AsnShare": 0.17580145,
+    "top5AsnShare": 0.4467425,
+    "top10AsnShare": 0.61427094
+  },
+  {
+    "iso2": "KI",
+    "countryName": "Kiribati",
+    "top1AsnShare": 0.48,
+    "top5AsnShare": 0.88,
+    "top10AsnShare": 1.0
+  },
+  {
+    "iso2": "KM",
+    "countryName": "Comoros",
+    "top1AsnShare": 0.35555556,
+    "top5AsnShare": 0.84444444,
+    "top10AsnShare": 0.97777778
+  },
+  {
+    "iso2": "KN",
+    "countryName": "Saint Kitts and Nevis",
+    "top1AsnShare": 0.42222222,
+    "top5AsnShare": 0.91851852,
+    "top10AsnShare": 0.97037037
+  },
+  {
+    "iso2": "KP",
+    "countryName": "North Korea",
+    "top1AsnShare": 0.44444444,
+    "top5AsnShare": 1.0,
+    "top10AsnShare": 1.0
+  },
+  {
+    "iso2": "KR",
+    "countryName": "South Korea",
+    "top1AsnShare": 0.41671455,
+    "top5AsnShare": 0.77613947,
+    "top10AsnShare": 0.82595674
+  },
+  {
+    "iso2": "KW",
+    "countryName": "Kuwait",
+    "top1AsnShare": 0.34424175,
+    "top5AsnShare": 0.78665924,
+    "top10AsnShare": 0.93594207
+  },
+  {
+    "iso2": "KY",
+    "countryName": "Cayman Islands",
+    "top1AsnShare": 0.465625,
+    "top5AsnShare": 0.90625,
+    "top10AsnShare": 0.9625
+  },
+  {
+    "iso2": "KZ",
+    "countryName": "Kazakhstan",
+    "top1AsnShare": 0.43230654,
+    "top5AsnShare": 0.74515402,
+    "top10AsnShare": 0.80646131
+  },
+  {
+    "iso2": "LA",
+    "countryName": "Laos",
+    "top1AsnShare": 0.30208333,
+    "top5AsnShare": 0.72395833,
+    "top10AsnShare": 0.8125
+  },
+  {
+    "iso2": "LB",
+    "countryName": "Lebanon",
+    "top1AsnShare": 0.21894005,
+    "top5AsnShare": 0.59774109,
+    "top10AsnShare": 0.70026064
+  },
+  {
+    "iso2": "LC",
+    "countryName": "Saint Lucia",
+    "top1AsnShare": 0.86,
+    "top5AsnShare": 0.97333333,
+    "top10AsnShare": 1.0
+  },
+  {
+    "iso2": "LI",
+    "countryName": "Liechtenstein",
+    "top1AsnShare": 0.19323671,
+    "top5AsnShare": 0.49275362,
+    "top10AsnShare": 0.69565217
+  },
+  {
+    "iso2": "LK",
+    "countryName": "Sri Lanka",
+    "top1AsnShare": 0.45026408,
+    "top5AsnShare": 0.91681338,
+    "top10AsnShare": 0.95114437
+  },
+  {
+    "iso2": "LR",
+    "countryName": "Liberia",
+    "top1AsnShare": 0.61630695,
+    "top5AsnShare": 0.84892086,
+    "top10AsnShare": 0.92565947
+  },
+  {
+    "iso2": "LS",
+    "countryName": "Lesotho",
+    "top1AsnShare": 0.48387097,
+    "top5AsnShare": 0.95564516,
+    "top10AsnShare": 0.98790323
+  },
+  {
+    "iso2": "LT",
+    "countryName": "Lithuania",
+    "top1AsnShare": 0.29369354,
+    "top5AsnShare": 0.65514246,
+    "top10AsnShare": 0.76103197
+  },
+  {
+    "iso2": "LU",
+    "countryName": "Luxembourg",
+    "top1AsnShare": 0.23895958,
+    "top5AsnShare": 0.5574476,
+    "top10AsnShare": 0.7063997
+  },
+  {
+    "iso2": "LV",
+    "countryName": "Latvia",
+    "top1AsnShare": 0.23724172,
+    "top5AsnShare": 0.64749813,
+    "top10AsnShare": 0.76786159
+  },
+  {
+    "iso2": "LY",
+    "countryName": "Libya",
+    "top1AsnShare": 0.6351424,
+    "top5AsnShare": 0.86405159,
+    "top10AsnShare": 0.93820527
+  },
+  {
+    "iso2": "MA",
+    "countryName": "Morocco",
+    "top1AsnShare": 0.4811254,
+    "top5AsnShare": 0.99369459,
+    "top10AsnShare": 0.99687851
+  },
+  {
+    "iso2": "MC",
+    "countryName": "Monaco",
+    "top1AsnShare": 0.83032491,
+    "top5AsnShare": 0.90974729,
+    "top10AsnShare": 0.94945848
+  },
+  {
+    "iso2": "MD",
+    "countryName": "Moldova",
+    "top1AsnShare": 0.38300951,
+    "top5AsnShare": 0.73749483,
+    "top10AsnShare": 0.81872675
+  },
+  {
+    "iso2": "ME",
+    "countryName": "Montenegro",
+    "top1AsnShare": 0.60100376,
+    "top5AsnShare": 0.8544542,
+    "top10AsnShare": 0.91593476
+  },
+  {
+    "iso2": "MF",
+    "countryName": "Saint Martin",
+    "top1AsnShare": 0.38372093,
+    "top5AsnShare": 0.89534884,
+    "top10AsnShare": 0.98837209
+  },
+  {
+    "iso2": "MG",
+    "countryName": "Madagascar",
+    "top1AsnShare": 0.80095611,
+    "top5AsnShare": 0.98218166,
+    "top10AsnShare": 0.99521947
+  },
+  {
+    "iso2": "MH",
+    "countryName": "Marshall Islands",
+    "top1AsnShare": 0.73684211,
+    "top5AsnShare": 0.94736842,
+    "top10AsnShare": 1.0
+  },
+  {
+    "iso2": "MK",
+    "countryName": "North Macedonia",
+    "top1AsnShare": 0.45080175,
+    "top5AsnShare": 0.79409621,
+    "top10AsnShare": 0.86661808
+  },
+  {
+    "iso2": "ML",
+    "countryName": "Mali",
+    "top1AsnShare": 0.64457831,
+    "top5AsnShare": 0.91566265,
+    "top10AsnShare": 0.97891566
+  },
+  {
+    "iso2": "MM",
+    "countryName": "Myanmar",
+    "top1AsnShare": 0.09214355,
+    "top5AsnShare": 0.35596508,
+    "top10AsnShare": 0.48496605
+  },
+  {
+    "iso2": "MN",
+    "countryName": "Mongolia",
+    "top1AsnShare": 0.22527473,
+    "top5AsnShare": 0.54532967,
+    "top10AsnShare": 0.69505495
+  },
+  {
+    "iso2": "MO",
+    "countryName": "Macao",
+    "top1AsnShare": 0.69623656,
+    "top5AsnShare": 0.9469086,
+    "top10AsnShare": 0.97647849
+  },
+  {
+    "iso2": "MP",
+    "countryName": "Northern Mariana Islands",
+    "top1AsnShare": 0.46153846,
+    "top5AsnShare": 1.0,
+    "top10AsnShare": 1.0
+  },
+  {
+    "iso2": "MQ",
+    "countryName": "Martinique",
+    "top1AsnShare": 0.51384275,
+    "top5AsnShare": 0.95570321,
+    "top10AsnShare": 0.98671096
+  },
+  {
+    "iso2": "MR",
+    "countryName": "Mauritania",
+    "top1AsnShare": 0.46153846,
+    "top5AsnShare": 0.87980769,
+    "top10AsnShare": 0.95192308
+  },
+  {
+    "iso2": "MS",
+    "countryName": "Montserrat",
+    "top1AsnShare": 0.35714286,
+    "top5AsnShare": 1.0,
+    "top10AsnShare": 1.0
+  },
+  {
+    "iso2": "MT",
+    "countryName": "Malta",
+    "top1AsnShare": 0.44357367,
+    "top5AsnShare": 0.89929467,
+    "top10AsnShare": 0.94278997
+  },
+  {
+    "iso2": "MU",
+    "countryName": "Mauritius",
+    "top1AsnShare": 0.40599605,
+    "top5AsnShare": 0.94948386,
+    "top10AsnShare": 0.98023281
+  },
+  {
+    "iso2": "MV",
+    "countryName": "Maldives",
+    "top1AsnShare": 0.62105263,
+    "top5AsnShare": 0.92631579,
+    "top10AsnShare": 0.95263158
+  },
+  {
+    "iso2": "MW",
+    "countryName": "Malawi",
+    "top1AsnShare": 0.55962343,
+    "top5AsnShare": 0.86297071,
+    "top10AsnShare": 0.94037657
+  },
+  {
+    "iso2": "MX",
+    "countryName": "Mexico",
+    "top1AsnShare": 0.57006673,
+    "top5AsnShare": 0.73720121,
+    "top10AsnShare": 0.79958867
+  },
+  {
+    "iso2": "MY",
+    "countryName": "Malaysia",
+    "top1AsnShare": 0.43552396,
+    "top5AsnShare": 0.68974738,
+    "top10AsnShare": 0.80092491
+  },
+  {
+    "iso2": "MZ",
+    "countryName": "Mozambique",
+    "top1AsnShare": 0.27176221,
+    "top5AsnShare": 0.76008493,
+    "top10AsnShare": 0.90392781
+  },
+  {
+    "iso2": "NA",
+    "countryName": "Namibia",
+    "top1AsnShare": 0.31218417,
+    "top5AsnShare": 0.91521617,
+    "top10AsnShare": 0.97697923
+  },
+  {
+    "iso2": "NC",
+    "countryName": "New Caledonia",
+    "top1AsnShare": 0.3255814,
+    "top5AsnShare": 0.94454383,
+    "top10AsnShare": 0.97674419
+  },
+  {
+    "iso2": "NE",
+    "countryName": "Niger",
+    "top1AsnShare": 0.25945946,
+    "top5AsnShare": 0.77837838,
+    "top10AsnShare": 0.92432432
+  },
+  {
+    "iso2": "NF",
+    "countryName": "Norfolk Island",
+    "top1AsnShare": 0.75,
+    "top5AsnShare": 1.0,
+    "top10AsnShare": 1.0
+  },
+  {
+    "iso2": "NG",
+    "countryName": "Nigeria",
+    "top1AsnShare": 0.34373693,
+    "top5AsnShare": 0.64806292,
+    "top10AsnShare": 0.75140156
+  },
+  {
+    "iso2": "NI",
+    "countryName": "Nicaragua",
+    "top1AsnShare": 0.54539517,
+    "top5AsnShare": 0.77661659,
+    "top10AsnShare": 0.9451339
+  },
+  {
+    "iso2": "NL",
+    "countryName": "The Netherlands",
+    "top1AsnShare": 0.15746891,
+    "top5AsnShare": 0.59172814,
+    "top10AsnShare": 0.69744068
+  },
+  {
+    "iso2": "NO",
+    "countryName": "Norway",
+    "top1AsnShare": 0.27434075,
+    "top5AsnShare": 0.65125464,
+    "top10AsnShare": 0.80043362
+  },
+  {
+    "iso2": "NP",
+    "countryName": "Nepal",
+    "top1AsnShare": 0.33361848,
+    "top5AsnShare": 0.72284003,
+    "top10AsnShare": 0.79298546
+  },
+  {
+    "iso2": "NR",
+    "countryName": "Nauru",
+    "top1AsnShare": 0.69767442,
+    "top5AsnShare": 0.97674419,
+    "top10AsnShare": 1.0
+  },
+  {
+    "iso2": "NU",
+    "countryName": "Niue",
+    "top1AsnShare": 0.33333333,
+    "top5AsnShare": 1.0,
+    "top10AsnShare": 1.0
+  },
+  {
+    "iso2": "NZ",
+    "countryName": "New Zealand",
+    "top1AsnShare": 0.14904695,
+    "top5AsnShare": 0.52563537,
+    "top10AsnShare": 0.65067949
+  },
+  {
+    "iso2": "OM",
+    "countryName": "Oman",
+    "top1AsnShare": 0.47258421,
+    "top5AsnShare": 0.94713548,
+    "top10AsnShare": 0.97492009
+  },
+  {
+    "iso2": "PA",
+    "countryName": "Panama",
+    "top1AsnShare": 0.55395683,
+    "top5AsnShare": 0.89381295,
+    "top10AsnShare": 0.92647482
+  },
+  {
+    "iso2": "PE",
+    "countryName": "Peru",
+    "top1AsnShare": 0.40977392,
+    "top5AsnShare": 0.79225255,
+    "top10AsnShare": 0.8615936
+  },
+  {
+    "iso2": "PF",
+    "countryName": "French Polynesia",
+    "top1AsnShare": 0.7866242,
+    "top5AsnShare": 0.96496815,
+    "top10AsnShare": 0.99681529
+  },
+  {
+    "iso2": "PG",
+    "countryName": "Papua New Guinea",
+    "top1AsnShare": 0.14748201,
+    "top5AsnShare": 0.60071942,
+    "top10AsnShare": 0.73381295
+  },
+  {
+    "iso2": "PH",
+    "countryName": "Philippines",
+    "top1AsnShare": 0.45327605,
+    "top5AsnShare": 0.67745895,
+    "top10AsnShare": 0.80255486
+  },
+  {
+    "iso2": "PK",
+    "countryName": "Pakistan",
+    "top1AsnShare": 0.6376576,
+    "top5AsnShare": 0.78245398,
+    "top10AsnShare": 0.83446822
+  },
+  {
+    "iso2": "PL",
+    "countryName": "Poland",
+    "top1AsnShare": 0.26008314,
+    "top5AsnShare": 0.49856563,
+    "top10AsnShare": 0.59886223
+  },
+  {
+    "iso2": "PM",
+    "countryName": "Saint Pierre and Miquelon",
+    "top1AsnShare": 0.69230769,
+    "top5AsnShare": 0.96153846,
+    "top10AsnShare": 1.0
+  },
+  {
+    "iso2": "PN",
+    "countryName": "Pitcairn",
+    "top1AsnShare": 0.5,
+    "top5AsnShare": 1.0,
+    "top10AsnShare": 1.0
+  },
+  {
+    "iso2": "PR",
+    "countryName": "Puerto Rico",
+    "top1AsnShare": 0.27762223,
+    "top5AsnShare": 0.69631704,
+    "top10AsnShare": 0.79819082
+  },
+  {
+    "iso2": "PS",
+    "countryName": "Palestinian Territory",
+    "top1AsnShare": 0.65456783,
+    "top5AsnShare": 0.87326976,
+    "top10AsnShare": 0.92310058
+  },
+  {
+    "iso2": "PT",
+    "countryName": "Portugal",
+    "top1AsnShare": 0.26646851,
+    "top5AsnShare": 0.78785064,
+    "top10AsnShare": 0.89492848
+  },
+  {
+    "iso2": "PW",
+    "countryName": "Palau",
+    "top1AsnShare": 0.57142857,
+    "top5AsnShare": 0.97142857,
+    "top10AsnShare": 1.0
+  },
+  {
+    "iso2": "PY",
+    "countryName": "Paraguay",
+    "top1AsnShare": 0.63163286,
+    "top5AsnShare": 0.89203032,
+    "top10AsnShare": 0.9170252
+  },
+  {
+    "iso2": "QA",
+    "countryName": "Qatar",
+    "top1AsnShare": 0.50431034,
+    "top5AsnShare": 0.92946708,
+    "top10AsnShare": 0.96571317
+  },
+  {
+    "iso2": "RE",
+    "countryName": "Reunion",
+    "top1AsnShare": 0.32741998,
+    "top5AsnShare": 0.92711145,
+    "top10AsnShare": 0.99691477
+  },
+  {
+    "iso2": "RO",
+    "countryName": "Romania",
+    "top1AsnShare": 0.26325227,
+    "top5AsnShare": 0.7039486,
+    "top10AsnShare": 0.77795211
+  },
+  {
+    "iso2": "RS",
+    "countryName": "Serbia",
+    "top1AsnShare": 0.36477425,
+    "top5AsnShare": 0.69054537,
+    "top10AsnShare": 0.82767099
+  },
+  {
+    "iso2": "RU",
+    "countryName": "Russia",
+    "top1AsnShare": 0.20578616,
+    "top5AsnShare": 0.32577835,
+    "top10AsnShare": 0.37662241
+  },
+  {
+    "iso2": "RW",
+    "countryName": "Rwanda",
+    "top1AsnShare": 0.25378151,
+    "top5AsnShare": 0.82941176,
+    "top10AsnShare": 0.94705882
+  },
+  {
+    "iso2": "SA",
+    "countryName": "Saudi Arabia",
+    "top1AsnShare": 0.38413242,
+    "top5AsnShare": 0.78769237,
+    "top10AsnShare": 0.87079317
+  },
+  {
+    "iso2": "SB",
+    "countryName": "Solomon Islands",
+    "top1AsnShare": 0.53125,
+    "top5AsnShare": 0.796875,
+    "top10AsnShare": 0.953125
+  },
+  {
+    "iso2": "SC",
+    "countryName": "Seychelles",
+    "top1AsnShare": 0.66429056,
+    "top5AsnShare": 0.77460964,
+    "top10AsnShare": 0.865241
+  },
+  {
+    "iso2": "SD",
+    "countryName": "Sudan",
+    "top1AsnShare": 0.70442587,
+    "top5AsnShare": 0.98421541,
+    "top10AsnShare": 0.99814299
+  },
+  {
+    "iso2": "SE",
+    "countryName": "Sweden",
+    "top1AsnShare": 0.23972634,
+    "top5AsnShare": 0.61594853,
+    "top10AsnShare": 0.7298899
+  },
+  {
+    "iso2": "SG",
+    "countryName": "Singapore",
+    "top1AsnShare": 0.29541773,
+    "top5AsnShare": 0.59359303,
+    "top10AsnShare": 0.70467453
+  },
+  {
+    "iso2": "SH",
+    "countryName": "Saint Helena",
+    "top1AsnShare": 0.5,
+    "top5AsnShare": 1.0,
+    "top10AsnShare": 1.0
+  },
+  {
+    "iso2": "SI",
+    "countryName": "Slovenia",
+    "top1AsnShare": 0.29900137,
+    "top5AsnShare": 0.79978461,
+    "top10AsnShare": 0.88515763
+  },
+  {
+    "iso2": "SJ",
+    "countryName": "Svalbard and Jan Mayen",
+    "top1AsnShare": 1.0,
+    "top5AsnShare": 1.0,
+    "top10AsnShare": 1.0
+  },
+  {
+    "iso2": "SK",
+    "countryName": "Slovakia",
+    "top1AsnShare": 0.23930754,
+    "top5AsnShare": 0.70181448,
+    "top10AsnShare": 0.79161266
+  },
+  {
+    "iso2": "SL",
+    "countryName": "Sierra Leone",
+    "top1AsnShare": 0.37982196,
+    "top5AsnShare": 0.83086053,
+    "top10AsnShare": 0.91394659
+  },
+  {
+    "iso2": "SM",
+    "countryName": "San Marino",
+    "top1AsnShare": 0.54966887,
+    "top5AsnShare": 0.87417219,
+    "top10AsnShare": 0.94039735
+  },
+  {
+    "iso2": "SN",
+    "countryName": "Senegal",
+    "top1AsnShare": 0.8356599,
+    "top5AsnShare": 0.95304569,
+    "top10AsnShare": 0.97906091
+  },
+  {
+    "iso2": "SO",
+    "countryName": "Somalia",
+    "top1AsnShare": 0.34,
+    "top5AsnShare": 0.7,
+    "top10AsnShare": 0.8
+  },
+  {
+    "iso2": "SR",
+    "countryName": "Suriname",
+    "top1AsnShare": 0.88358209,
+    "top5AsnShare": 0.9641791,
+    "top10AsnShare": 0.99104478
+  },
+  {
+    "iso2": "SS",
+    "countryName": "South Sudan",
+    "top1AsnShare": 0.14414414,
+    "top5AsnShare": 0.42342342,
+    "top10AsnShare": 0.61261261
+  },
+  {
+    "iso2": "ST",
+    "countryName": "Sao Tome and Principe",
+    "top1AsnShare": 0.83018868,
+    "top5AsnShare": 1.0,
+    "top10AsnShare": 1.0
+  },
+  {
+    "iso2": "SV",
+    "countryName": "El Salvador",
+    "top1AsnShare": 0.49244142,
+    "top5AsnShare": 0.81519274,
+    "top10AsnShare": 0.89606954
+  },
+  {
+    "iso2": "SX",
+    "countryName": "Sint Maarten",
+    "top1AsnShare": 0.52307692,
+    "top5AsnShare": 0.99230769,
+    "top10AsnShare": 1.0
+  },
+  {
+    "iso2": "SY",
+    "countryName": "Syria",
+    "top1AsnShare": 0.68295155,
+    "top5AsnShare": 0.98986418,
+    "top10AsnShare": 0.9975674
+  },
+  {
+    "iso2": "SZ",
+    "countryName": "Eswatini",
+    "top1AsnShare": 0.43111111,
+    "top5AsnShare": 0.82666667,
+    "top10AsnShare": 0.93333333
+  },
+  {
+    "iso2": "TC",
+    "countryName": "Turks and Caicos Islands",
+    "top1AsnShare": 0.63934426,
+    "top5AsnShare": 1.0,
+    "top10AsnShare": 1.0
+  },
+  {
+    "iso2": "TD",
+    "countryName": "Chad",
+    "top1AsnShare": 0.09876543,
+    "top5AsnShare": 0.49382716,
+    "top10AsnShare": 0.74074074
+  },
+  {
+    "iso2": "TG",
+    "countryName": "Togo",
+    "top1AsnShare": 0.81259259,
+    "top5AsnShare": 0.97481481,
+    "top10AsnShare": 0.99111111
+  },
+  {
+    "iso2": "TH",
+    "countryName": "Thailand",
+    "top1AsnShare": 0.14086767,
+    "top5AsnShare": 0.41928971,
+    "top10AsnShare": 0.57737109
+  },
+  {
+    "iso2": "TJ",
+    "countryName": "Tajikistan",
+    "top1AsnShare": 0.19582245,
+    "top5AsnShare": 0.5535248,
+    "top10AsnShare": 0.74412533
+  },
+  {
+    "iso2": "TK",
+    "countryName": "Tokelau",
+    "top1AsnShare": 0.42105263,
+    "top5AsnShare": 0.94736842,
+    "top10AsnShare": 1.0
+  },
+  {
+    "iso2": "TL",
+    "countryName": "Timor Leste",
+    "top1AsnShare": 0.34693878,
+    "top5AsnShare": 0.79591837,
+    "top10AsnShare": 0.89795918
+  },
+  {
+    "iso2": "TM",
+    "countryName": "Turkmenistan",
+    "top1AsnShare": 0.6440678,
+    "top5AsnShare": 0.86440678,
+    "top10AsnShare": 0.93220339
+  },
+  {
+    "iso2": "TN",
+    "countryName": "Tunisia",
+    "top1AsnShare": 0.31502577,
+    "top5AsnShare": 0.92518302,
+    "top10AsnShare": 0.99031549
+  },
+  {
+    "iso2": "TO",
+    "countryName": "Tonga",
+    "top1AsnShare": 0.5,
+    "top5AsnShare": 0.975,
+    "top10AsnShare": 1.0
+  },
+  {
+    "iso2": "TR",
+    "countryName": "Turkey",
+    "top1AsnShare": 0.39716629,
+    "top5AsnShare": 0.68517524,
+    "top10AsnShare": 0.80256525
+  },
+  {
+    "iso2": "TT",
+    "countryName": "Trinidad and Tobago",
+    "top1AsnShare": 0.53077975,
+    "top5AsnShare": 0.91427269,
+    "top10AsnShare": 0.97628819
+  },
+  {
+    "iso2": "TV",
+    "countryName": "Tuvalu",
+    "top1AsnShare": 0.88888889,
+    "top5AsnShare": 1.0,
+    "top10AsnShare": 1.0
+  },
+  {
+    "iso2": "TW",
+    "countryName": "Taiwan",
+    "top1AsnShare": 0.32956597,
+    "top5AsnShare": 0.64137251,
+    "top10AsnShare": 0.78289664
+  },
+  {
+    "iso2": "TZ",
+    "countryName": "Tanzania",
+    "top1AsnShare": 0.21043417,
+    "top5AsnShare": 0.56442577,
+    "top10AsnShare": 0.76085434
+  },
+  {
+    "iso2": "UA",
+    "countryName": "Ukraine",
+    "top1AsnShare": 0.10661519,
+    "top5AsnShare": 0.32466402,
+    "top10AsnShare": 0.4088996
+  },
+  {
+    "iso2": "UG",
+    "countryName": "Uganda",
+    "top1AsnShare": 0.68110993,
+    "top5AsnShare": 0.8755603,
+    "top10AsnShare": 0.92614728
+  },
+  {
+    "iso2": "UM",
+    "countryName": "United States Minor Outlying Islands",
+    "top1AsnShare": 0.5,
+    "top5AsnShare": 1.0,
+    "top10AsnShare": 1.0
+  },
+  {
+    "iso2": "US",
+    "countryName": "United States",
+    "top1AsnShare": 0.17530358,
+    "top5AsnShare": 0.41881112,
+    "top10AsnShare": 0.52764766
+  },
+  {
+    "iso2": "UY",
+    "countryName": "Uruguay",
+    "top1AsnShare": 0.86518701,
+    "top5AsnShare": 0.97215372,
+    "top10AsnShare": 0.98427867
+  },
+  {
+    "iso2": "UZ",
+    "countryName": "Uzbekistan",
+    "top1AsnShare": 0.16592498,
+    "top5AsnShare": 0.43610935,
+    "top10AsnShare": 0.58423395
+  },
+  {
+    "iso2": "VA",
+    "countryName": "Vatican",
+    "top1AsnShare": 0.75555556,
+    "top5AsnShare": 0.93333333,
+    "top10AsnShare": 1.0
+  },
+  {
+    "iso2": "VC",
+    "countryName": "Saint Vincent and the Grenadines",
+    "top1AsnShare": 0.88421053,
+    "top5AsnShare": 0.96842105,
+    "top10AsnShare": 1.0
+  },
+  {
+    "iso2": "VE",
+    "countryName": "Venezuela",
+    "top1AsnShare": 0.37918419,
+    "top5AsnShare": 0.78469587,
+    "top10AsnShare": 0.87096112
+  },
+  {
+    "iso2": "VG",
+    "countryName": "British Virgin Islands",
+    "top1AsnShare": 0.12624585,
+    "top5AsnShare": 0.49833887,
+    "top10AsnShare": 0.71428571
+  },
+  {
+    "iso2": "VI",
+    "countryName": "U.S. Virgin Islands",
+    "top1AsnShare": 0.4302521,
+    "top5AsnShare": 0.93613445,
+    "top10AsnShare": 0.98655462
+  },
+  {
+    "iso2": "VN",
+    "countryName": "Vietnam",
+    "top1AsnShare": 0.46369504,
+    "top5AsnShare": 0.89088342,
+    "top10AsnShare": 0.91846899
+  },
+  {
+    "iso2": "VU",
+    "countryName": "Vanuatu",
+    "top1AsnShare": 0.43103448,
+    "top5AsnShare": 0.77586207,
+    "top10AsnShare": 0.9137931
+  },
+  {
+    "iso2": "WF",
+    "countryName": "Wallis and Futuna",
+    "top1AsnShare": 0.82352941,
+    "top5AsnShare": 1.0,
+    "top10AsnShare": 1.0
+  },
+  {
+    "iso2": "WS",
+    "countryName": "Samoa",
+    "top1AsnShare": 0.42352941,
+    "top5AsnShare": 0.87058824,
+    "top10AsnShare": 0.95294118
+  },
+  {
+    "iso2": "XK",
+    "countryName": "Kosovo",
+    "top1AsnShare": 0.47131783,
+    "top5AsnShare": 0.93643411,
+    "top10AsnShare": 0.97054264
+  },
+  {
+    "iso2": "YE",
+    "countryName": "Yemen",
+    "top1AsnShare": 0.91684211,
+    "top5AsnShare": 0.98947368,
+    "top10AsnShare": 0.99789474
+  },
+  {
+    "iso2": "YT",
+    "countryName": "Mayotte",
+    "top1AsnShare": 0.69461078,
+    "top5AsnShare": 0.96407186,
+    "top10AsnShare": 1.0
+  },
+  {
+    "iso2": "ZA",
+    "countryName": "South Africa",
+    "top1AsnShare": 0.09801879,
+    "top5AsnShare": 0.38725359,
+    "top10AsnShare": 0.59895632
+  },
+  {
+    "iso2": "ZM",
+    "countryName": "Zambia",
+    "top1AsnShare": 0.55394351,
+    "top5AsnShare": 0.96527242,
+    "top10AsnShare": 0.98873283
+  },
+  {
+    "iso2": "ZW",
+    "countryName": "Zimbabwe",
+    "top1AsnShare": 0.44397012,
+    "top5AsnShare": 0.71398079,
+    "top10AsnShare": 0.84951974
+  }
+]

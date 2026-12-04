@@ -1,0 +1,207 @@
+[
+  {
+    "rir": "arin",
+    "website": "https://www.arin.net/",
+    "whoisServer": "whois.arin.net",
+    "countryCount": 235,
+    "asnCount": 24409,
+    "prefixCount": 6441201,
+    "ipv4Count": 1648947456,
+    "typeMix": [
+      {
+        "asnType": "isp",
+        "asnCount": 3436,
+        "prefixCount": 2212671,
+        "ipv4Count": 566443776
+      },
+      {
+        "asnType": "government",
+        "asnCount": 1569,
+        "prefixCount": 1262078,
+        "ipv4Count": 323091968
+      },
+      {
+        "asnType": "hosting",
+        "asnCount": 1041,
+        "prefixCount": 1208244,
+        "ipv4Count": 309310464
+      },
+      {
+        "asnType": "business",
+        "asnCount": 17900,
+        "prefixCount": 620175,
+        "ipv4Count": 158764800
+      },
+      {
+        "asnType": "education",
+        "asnCount": 463,
+        "prefixCount": 163880,
+        "ipv4Count": 41953280
+      }
+    ]
+  },
+  {
+    "rir": "apnic",
+    "website": "https://www.apnic.net/",
+    "whoisServer": "whois.apnic.net",
+    "countryCount": 145,
+    "asnCount": 17039,
+    "prefixCount": 3487521,
+    "ipv4Count": 892805376,
+    "typeMix": [
+      {
+        "asnType": "isp",
+        "asnCount": 4554,
+        "prefixCount": 2488402,
+        "ipv4Count": 637030912
+      },
+      {
+        "asnType": "business",
+        "asnCount": 10985,
+        "prefixCount": 272939,
+        "ipv4Count": 69872384
+      },
+      {
+        "asnType": "hosting",
+        "asnCount": 690,
+        "prefixCount": 190799,
+        "ipv4Count": 48844544
+      },
+      {
+        "asnType": "education",
+        "asnCount": 197,
+        "prefixCount": 137270,
+        "ipv4Count": 35141120
+      },
+      {
+        "asnType": "government",
+        "asnCount": 613,
+        "prefixCount": 8765,
+        "ipv4Count": 2243840
+      }
+    ]
+  },
+  {
+    "rir": "ripe",
+    "website": "https://www.ripe.net/",
+    "whoisServer": "whois.ripe.net",
+    "countryCount": 229,
+    "asnCount": 32892,
+    "prefixCount": 3350017,
+    "ipv4Count": 857604352,
+    "typeMix": [
+      {
+        "asnType": "isp",
+        "asnCount": 6991,
+        "prefixCount": 2128594,
+        "ipv4Count": 544920064
+      },
+      {
+        "asnType": "hosting",
+        "asnCount": 2032,
+        "prefixCount": 384176,
+        "ipv4Count": 98349056
+      },
+      {
+        "asnType": "business",
+        "asnCount": 22494,
+        "prefixCount": 309735,
+        "ipv4Count": 79292160
+      },
+      {
+        "asnType": "education",
+        "asnCount": 346,
+        "prefixCount": 186631,
+        "ipv4Count": 47777536
+      },
+      {
+        "asnType": "government",
+        "asnCount": 1029,
+        "prefixCount": 18732,
+        "ipv4Count": 4795392
+      }
+    ]
+  },
+  {
+    "rir": "lacnic",
+    "website": "https://www.lacnic.net/",
+    "whoisServer": "whois.lacnic.net",
+    "countryCount": 71,
+    "asnCount": 11067,
+    "prefixCount": 709572,
+    "ipv4Count": 181650432,
+    "typeMix": [
+      {
+        "asnType": "isp",
+        "asnCount": 4845,
+        "prefixCount": 580507,
+        "ipv4Count": 148609792
+      },
+      {
+        "asnType": "business",
+        "asnCount": 5690,
+        "prefixCount": 73396,
+        "ipv4Count": 18789376
+      },
+      {
+        "asnType": "hosting",
+        "asnCount": 189,
+        "prefixCount": 15162,
+        "ipv4Count": 3881472
+      },
+      {
+        "asnType": "education",
+        "asnCount": 76,
+        "prefixCount": 11233,
+        "ipv4Count": 2875648
+      },
+      {
+        "asnType": "government",
+        "asnCount": 267,
+        "prefixCount": 3581,
+        "ipv4Count": 916736
+      }
+    ]
+  },
+  {
+    "rir": "afrinic",
+    "website": "https://afrinic.net/",
+    "whoisServer": "whois.afrinic.net",
+    "countryCount": 176,
+    "asnCount": 2968,
+    "prefixCount": 473634,
+    "ipv4Count": 121250304,
+    "typeMix": [
+      {
+        "asnType": "isp",
+        "asnCount": 1029,
+        "prefixCount": 360204,
+        "ipv4Count": 92212224
+      },
+      {
+        "asnType": "business",
+        "asnCount": 1679,
+        "prefixCount": 47892,
+        "ipv4Count": 12260352
+      },
+      {
+        "asnType": "education",
+        "asnCount": 26,
+        "prefixCount": 6481,
+        "ipv4Count": 1659136
+      },
+      {
+        "asnType": "hosting",
+        "asnCount": 147,
+        "prefixCount": 5821,
+        "ipv4Count": 1490176
+      },
+      {
+        "asnType": "government",
+        "asnCount": 87,
+        "prefixCount": 2651,
+        "ipv4Count": 678656
+      }
+    ]
+  }
+]

@@ -1,0 +1,47 @@
+[
+  {
+    "rir": "afrinic",
+    "asnId": 36992,
+    "asnName": "ETISALAT-MISR",
+    "countryIso": "EG",
+    "asnType": "isp",
+    "prefixCount": 25225,
+    "ipv4Count": 6457600
+  },
+  {
+    "rir": "apnic",
+    "asnId": 4134,
+    "asnName": "CHINANET-BACKBONE",
+    "countryIso": "CN",
+    "asnType": "isp",
+    "prefixCount": 386996,
+    "ipv4Count": 99070976
+  },
+  {
+    "rir": "arin",
+    "asnId": 749,
+    "asnName": "DNIC-AS-00749",
+    "countryIso": "US",
+    "asnType": "government",
+    "prefixCount": 867472,
+    "ipv4Count": 222072832
+  },
+  {
+    "rir": "lacnic",
+    "asnId": 8151,
+    "asnName": "Uninet S.A. de C.V.",
+    "countryIso": "MX",
+    "asnType": "isp",
+    "prefixCount": 64586,
+    "ipv4Count": 16534016
+  },
+  {
+    "rir": "ripe",
+    "asnId": 3320,
+    "asnName": "DTAG",
+    "countryIso": "DE",
+    "asnType": "isp",
+    "prefixCount": 133799,
+    "ipv4Count": 34252544
+  }
+]

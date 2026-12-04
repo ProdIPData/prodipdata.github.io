@@ -1,0 +1,2477 @@
+{
+  "snapshotMonth": "2026-12",
+  "generatedUtc": "2026-12-04T08:42:14Z",
+  "source": "ProdIP Parquet pipeline (GOLD + ASN dimension)",
+  "items": [
+    {
+      "iso2": "US",
+      "countryName": "United States",
+      "rir": "arin",
+      "prefixCount": 5873486,
+      "ipv4Count": 1503612416,
+      "asnCount": 19283,
+      "population": 327167434,
+      "prefixesPerMillionPeople": 17952.5386
+    },
+    {
+      "iso2": "CN",
+      "countryName": "China",
+      "rir": "apnic",
+      "prefixCount": 1347186,
+      "ipv4Count": 344879616,
+      "asnCount": 663,
+      "population": 1411778724,
+      "prefixesPerMillionPeople": 954.2473
+    },
+    {
+      "iso2": "JP",
+      "countryName": "Japan",
+      "rir": "apnic",
+      "prefixCount": 779903,
+      "ipv4Count": 199655168,
+      "asnCount": 754,
+      "population": 126529100,
+      "prefixesPerMillionPeople": 6163.8232
+    },
+    {
+      "iso2": "DE",
+      "countryName": "Germany",
+      "rir": "ripe",
+      "prefixCount": 549385,
+      "ipv4Count": 140642560,
+      "asnCount": 2409,
+      "population": 82927922,
+      "prefixesPerMillionPeople": 6624.8495
+    },
+    {
+      "iso2": "GB",
+      "countryName": "United Kingdom",
+      "rir": "ripe",
+      "prefixCount": 505811,
+      "ipv4Count": 129487616,
+      "asnCount": 2196,
+      "population": 66488991,
+      "prefixesPerMillionPeople": 7607.4399
+    },
+    {
+      "iso2": "KR",
+      "countryName": "South Korea",
+      "rir": "apnic",
+      "prefixCount": 453668,
+      "ipv4Count": 116139008,
+      "asnCount": 869,
+      "population": 51635256,
+      "prefixesPerMillionPeople": 8786.0124
+    },
+    {
+      "iso2": "BR",
+      "countryName": "Brazil",
+      "rir": "lacnic",
+      "prefixCount": 333878,
+      "ipv4Count": 85472768,
+      "asnCount": 8042,
+      "population": 209469333,
+      "prefixesPerMillionPeople": 1593.9231
+    },
+    {
+      "iso2": "FR",
+      "countryName": "France",
+      "rir": "ripe",
+      "prefixCount": 324570,
+      "ipv4Count": 83089920,
+      "asnCount": 1428,
+      "population": 66987244,
+      "prefixesPerMillionPeople": 4845.2508
+    },
+    {
+      "iso2": "CA",
+      "countryName": "Canada",
+      "rir": "arin",
+      "prefixCount": 283978,
+      "ipv4Count": 72698368,
+      "asnCount": 1642,
+      "population": 37058856,
+      "prefixesPerMillionPeople": 7662.8917
+    },
+    {
+      "iso2": "IT",
+      "countryName": "Italy",
+      "rir": "ripe",
+      "prefixCount": 225922,
+      "ipv4Count": 57836032,
+      "asnCount": 1110,
+      "population": 60431283,
+      "prefixesPerMillionPeople": 3738.4942
+    },
+    {
+      "iso2": "NL",
+      "countryName": "The Netherlands",
+      "rir": "ripe",
+      "prefixCount": 215262,
+      "ipv4Count": 55107072,
+      "asnCount": 1082,
+      "population": 17231017,
+      "prefixesPerMillionPeople": 12492.7043
+    },
+    {
+      "iso2": "AU",
+      "countryName": "Australia",
+      "rir": "apnic",
+      "prefixCount": 209181,
+      "ipv4Count": 53550336,
+      "asnCount": 1755,
+      "population": 24992369,
+      "prefixesPerMillionPeople": 8369.7948
+    },
+    {
+      "iso2": "IN",
+      "countryName": "India",
+      "rir": "apnic",
+      "prefixCount": 193819,
+      "ipv4Count": 49617664,
+      "asnCount": 3140,
+      "population": 1352617328,
+      "prefixesPerMillionPeople": 143.2918
+    },
+    {
+      "iso2": "RU",
+      "countryName": "Russia",
+      "rir": "ripe",
+      "prefixCount": 180059,
+      "ipv4Count": 46095104,
+      "asnCount": 5040,
+      "population": 144478050,
+      "prefixesPerMillionPeople": 1246.2724
+    },
+    {
+      "iso2": "TW",
+      "countryName": "Taiwan",
+      "rir": "apnic",
+      "prefixCount": 146475,
+      "ipv4Count": 37497600,
+      "asnCount": 263,
+      "population": 23451837,
+      "prefixesPerMillionPeople": 6245.7794
+    },
+    {
+      "iso2": "ES",
+      "countryName": "Spain",
+      "rir": "ripe",
+      "prefixCount": 139057,
+      "ipv4Count": 35598592,
+      "asnCount": 965,
+      "population": 46723749,
+      "prefixesPerMillionPeople": 2976.1524
+    },
+    {
+      "iso2": "SE",
+      "countryName": "Sweden",
+      "rir": "ripe",
+      "prefixCount": 126250,
+      "ipv4Count": 32320000,
+      "asnCount": 638,
+      "population": 10183175,
+      "prefixesPerMillionPeople": 12397.9014
+    },
+    {
+      "iso2": "MX",
+      "countryName": "Mexico",
+      "rir": "lacnic",
+      "prefixCount": 121345,
+      "ipv4Count": 31064320,
+      "asnCount": 505,
+      "population": 126190788,
+      "prefixesPerMillionPeople": 961.5995
+    },
+    {
+      "iso2": "ZA",
+      "countryName": "South Africa",
+      "rir": "afrinic",
+      "prefixCount": 115776,
+      "ipv4Count": 29638656,
+      "asnCount": 667,
+      "population": 57779622,
+      "prefixesPerMillionPeople": 2003.7514
+    },
+    {
+      "iso2": "SG",
+      "countryName": "Singapore",
+      "rir": "apnic",
+      "prefixCount": 112480,
+      "ipv4Count": 28794880,
+      "asnCount": 476,
+      "population": 5638676,
+      "prefixesPerMillionPeople": 19947.9452
+    },
+    {
+      "iso2": "CH",
+      "countryName": "Switzerland",
+      "rir": "ripe",
+      "prefixCount": 98140,
+      "ipv4Count": 25123840,
+      "asnCount": 775,
+      "population": 8516543,
+      "prefixesPerMillionPeople": 11523.455
+    },
+    {
+      "iso2": "HK",
+      "countryName": "Hong Kong",
+      "rir": "apnic",
+      "prefixCount": 96521,
+      "ipv4Count": 24709376,
+      "asnCount": 805,
+      "population": 7396076,
+      "prefixesPerMillionPeople": 13050.2986
+    },
+    {
+      "iso2": "EG",
+      "countryName": "Egypt",
+      "rir": "afrinic",
+      "prefixCount": 94696,
+      "ipv4Count": 24242176,
+      "asnCount": 73,
+      "population": 98423595,
+      "prefixesPerMillionPeople": 962.127
+    },
+    {
+      "iso2": "PL",
+      "countryName": "Poland",
+      "rir": "ripe",
+      "prefixCount": 83226,
+      "ipv4Count": 21305856,
+      "asnCount": 2146,
+      "population": 37978548,
+      "prefixesPerMillionPeople": 2191.395
+    },
+    {
+      "iso2": "ID",
+      "countryName": "Indonesia",
+      "rir": "apnic",
+      "prefixCount": 77938,
+      "ipv4Count": 19952128,
+      "asnCount": 3110,
+      "population": 267663435,
+      "prefixesPerMillionPeople": 291.1791
+    },
+    {
+      "iso2": "AR",
+      "countryName": "Argentina",
+      "rir": "lacnic",
+      "prefixCount": 76934,
+      "ipv4Count": 19695104,
+      "asnCount": 1100,
+      "population": 44494502,
+      "prefixesPerMillionPeople": 1729.0676
+    },
+    {
+      "iso2": "IE",
+      "countryName": "Ireland",
+      "rir": "ripe",
+      "prefixCount": 71505,
+      "ipv4Count": 18305280,
+      "asnCount": 207,
+      "population": 4853506,
+      "prefixesPerMillionPeople": 14732.6489
+    },
+    {
+      "iso2": "CO",
+      "countryName": "Colombia",
+      "rir": "lacnic",
+      "prefixCount": 70352,
+      "ipv4Count": 18010112,
+      "asnCount": 371,
+      "population": 49648685,
+      "prefixesPerMillionPeople": 1416.9962
+    },
+    {
+      "iso2": "TR",
+      "countryName": "Turkey",
+      "rir": "ripe",
+      "prefixCount": 67949,
+      "ipv4Count": 17394944,
+      "asnCount": 917,
+      "population": 82319724,
+      "prefixesPerMillionPeople": 825.4279
+    },
+    {
+      "iso2": "VN",
+      "countryName": "Vietnam",
+      "rir": "apnic",
+      "prefixCount": 65480,
+      "ipv4Count": 16762880,
+      "asnCount": 577,
+      "population": 95540395,
+      "prefixesPerMillionPeople": 685.3646
+    },
+    {
+      "iso2": "NO",
+      "countryName": "Norway",
+      "rir": "ripe",
+      "prefixCount": 64060,
+      "ipv4Count": 16399360,
+      "asnCount": 289,
+      "population": 5314336,
+      "prefixesPerMillionPeople": 12054.187
+    },
+    {
+      "iso2": "FI",
+      "countryName": "Finland",
+      "rir": "ripe",
+      "prefixCount": 59134,
+      "ipv4Count": 15138304,
+      "asnCount": 289,
+      "population": 5518050,
+      "prefixesPerMillionPeople": 10716.4669
+    },
+    {
+      "iso2": "BE",
+      "countryName": "Belgium",
+      "rir": "ripe",
+      "prefixCount": 56275,
+      "ipv4Count": 14406400,
+      "asnCount": 282,
+      "population": 11422068,
+      "prefixesPerMillionPeople": 4926.8661
+    },
+    {
+      "iso2": "DK",
+      "countryName": "Denmark",
+      "rir": "ripe",
+      "prefixCount": 49813,
+      "ipv4Count": 12752128,
+      "asnCount": 339,
+      "population": 5797446,
+      "prefixesPerMillionPeople": 8592.2318
+    },
+    {
+      "iso2": "SA",
+      "countryName": "Saudi Arabia",
+      "rir": "ripe",
+      "prefixCount": 48936,
+      "ipv4Count": 12527616,
+      "asnCount": 169,
+      "population": 33699947,
+      "prefixesPerMillionPeople": 1452.1091
+    },
+    {
+      "iso2": "MA",
+      "countryName": "Morocco",
+      "rir": "afrinic",
+      "prefixCount": 48093,
+      "ipv4Count": 12311808,
+      "asnCount": 31,
+      "population": 36029138,
+      "prefixesPerMillionPeople": 1334.8363
+    },
+    {
+      "iso2": "AT",
+      "countryName": "Austria",
+      "rir": "ripe",
+      "prefixCount": 45373,
+      "ipv4Count": 11615488,
+      "asnCount": 631,
+      "population": 8847037,
+      "prefixesPerMillionPeople": 5128.6097
+    },
+    {
+      "iso2": "IR",
+      "countryName": "Iran",
+      "rir": "ripe",
+      "prefixCount": 42800,
+      "ipv4Count": 10956800,
+      "asnCount": 612,
+      "population": 81800269,
+      "prefixesPerMillionPeople": 523.2257
+    },
+    {
+      "iso2": "CL",
+      "countryName": "Chile",
+      "rir": "lacnic",
+      "prefixCount": 41663,
+      "ipv4Count": 10665728,
+      "asnCount": 334,
+      "population": 18729160,
+      "prefixesPerMillionPeople": 2224.4991
+    },
+    {
+      "iso2": "TH",
+      "countryName": "Thailand",
+      "rir": "apnic",
+      "prefixCount": 39726,
+      "ipv4Count": 10169856,
+      "asnCount": 472,
+      "population": 69428524,
+      "prefixesPerMillionPeople": 572.1856
+    },
+    {
+      "iso2": "UA",
+      "countryName": "Ukraine",
+      "rir": "ripe",
+      "prefixCount": 36211,
+      "ipv4Count": 9270016,
+      "asnCount": 1585,
+      "population": 44622516,
+      "prefixesPerMillionPeople": 811.4962
+    },
+    {
+      "iso2": "IL",
+      "countryName": "Israel",
+      "rir": "ripe",
+      "prefixCount": 35875,
+      "ipv4Count": 9184000,
+      "asnCount": 338,
+      "population": 8883800,
+      "prefixesPerMillionPeople": 4038.2494
+    },
+    {
+      "iso2": "CZ",
+      "countryName": "Czechia",
+      "rir": "ripe",
+      "prefixCount": 33688,
+      "ipv4Count": 8624128,
+      "asnCount": 586,
+      "population": 10625695,
+      "prefixesPerMillionPeople": 3170.4279
+    },
+    {
+      "iso2": "MY",
+      "countryName": "Malaysia",
+      "rir": "apnic",
+      "prefixCount": 32544,
+      "ipv4Count": 8331264,
+      "asnCount": 271,
+      "population": 31528585,
+      "prefixesPerMillionPeople": 1032.2062
+    },
+    {
+      "iso2": "TN",
+      "countryName": "Tunisia",
+      "rir": "afrinic",
+      "prefixCount": 30802,
+      "ipv4Count": 7885312,
+      "asnCount": 26,
+      "population": 11565204,
+      "prefixesPerMillionPeople": 2663.3339
+    },
+    {
+      "iso2": "VE",
+      "countryName": "Venezuela",
+      "rir": "lacnic",
+      "prefixCount": 30346,
+      "ipv4Count": 7768576,
+      "asnCount": 215,
+      "population": 28870195,
+      "prefixesPerMillionPeople": 1051.1186
+    },
+    {
+      "iso2": "NZ",
+      "countryName": "New Zealand",
+      "rir": "apnic",
+      "prefixCount": 28814,
+      "ipv4Count": 7376384,
+      "asnCount": 431,
+      "population": 4885500,
+      "prefixesPerMillionPeople": 5897.861
+    },
+    {
+      "iso2": "RO",
+      "countryName": "Romania",
+      "rir": "ripe",
+      "prefixCount": 28466,
+      "ipv4Count": 7287296,
+      "asnCount": 949,
+      "population": 19473936,
+      "prefixesPerMillionPeople": 1461.7487
+    },
+    {
+      "iso2": "PT",
+      "countryName": "Portugal",
+      "rir": "ripe",
+      "prefixCount": 27062,
+      "ipv4Count": 6927872,
+      "asnCount": 129,
+      "population": 10281762,
+      "prefixesPerMillionPeople": 2632.0391
+    },
+    {
+      "iso2": "PH",
+      "countryName": "Philippines",
+      "rir": "apnic",
+      "prefixCount": 26650,
+      "ipv4Count": 6822400,
+      "asnCount": 492,
+      "population": 106651922,
+      "prefixesPerMillionPeople": 249.8783
+    },
+    {
+      "iso2": "AE",
+      "countryName": "United Arab Emirates",
+      "rir": "ripe",
+      "prefixCount": 25397,
+      "ipv4Count": 6501632,
+      "asnCount": 169,
+      "population": 9630959,
+      "prefixesPerMillionPeople": 2637.0167
+    },
+    {
+      "iso2": "KE",
+      "countryName": "Kenya",
+      "rir": "afrinic",
+      "prefixCount": 25060,
+      "ipv4Count": 6415360,
+      "asnCount": 239,
+      "population": 51393010,
+      "prefixesPerMillionPeople": 487.6149
+    },
+    {
+      "iso2": "HU",
+      "countryName": "Hungary",
+      "rir": "ripe",
+      "prefixCount": 23368,
+      "ipv4Count": 5982208,
+      "asnCount": 242,
+      "population": 9768785,
+      "prefixesPerMillionPeople": 2392.1092
+    },
+    {
+      "iso2": "GR",
+      "countryName": "Greece",
+      "rir": "ripe",
+      "prefixCount": 23158,
+      "ipv4Count": 5928448,
+      "asnCount": 229,
+      "population": 10727668,
+      "prefixesPerMillionPeople": 2158.7171
+    },
+    {
+      "iso2": "PK",
+      "countryName": "Pakistan",
+      "rir": "apnic",
+      "prefixCount": 23143,
+      "ipv4Count": 5924608,
+      "asnCount": 325,
+      "population": 212215030,
+      "prefixesPerMillionPeople": 109.0545
+    },
+    {
+      "iso2": "DZ",
+      "countryName": "Algeria",
+      "rir": "afrinic",
+      "prefixCount": 18679,
+      "ipv4Count": 4781824,
+      "asnCount": 10,
+      "population": 42228429,
+      "prefixesPerMillionPeople": 442.3323
+    },
+    {
+      "iso2": "BG",
+      "countryName": "Bulgaria",
+      "rir": "ripe",
+      "prefixCount": 16770,
+      "ipv4Count": 4293120,
+      "asnCount": 693,
+      "population": 7000039,
+      "prefixesPerMillionPeople": 2395.7009
+    },
+    {
+      "iso2": "PE",
+      "countryName": "Peru",
+      "rir": "lacnic",
+      "prefixCount": 14763,
+      "ipv4Count": 3779328,
+      "asnCount": 185,
+      "population": 31989256,
+      "prefixesPerMillionPeople": 461.4987
+    },
+    {
+      "iso2": "KZ",
+      "countryName": "Kazakhstan",
+      "rir": "ripe",
+      "prefixCount": 13975,
+      "ipv4Count": 3577600,
+      "asnCount": 232,
+      "population": 18276499,
+      "prefixesPerMillionPeople": 764.6432
+    },
+    {
+      "iso2": "NG",
+      "countryName": "Nigeria",
+      "rir": "afrinic",
+      "prefixCount": 12846,
+      "ipv4Count": 3288576,
+      "asnCount": 237,
+      "population": 195874740,
+      "prefixesPerMillionPeople": 65.5827
+    },
+    {
+      "iso2": "LT",
+      "countryName": "Lithuania",
+      "rir": "ripe",
+      "prefixCount": 12000,
+      "ipv4Count": 3072000,
+      "asnCount": 181,
+      "population": 2789533,
+      "prefixesPerMillionPeople": 4301.7953
+    },
+    {
+      "iso2": "EC",
+      "countryName": "Ecuador",
+      "rir": "lacnic",
+      "prefixCount": 11326,
+      "ipv4Count": 2899456,
+      "asnCount": 221,
+      "population": 17084357,
+      "prefixesPerMillionPeople": 662.9456
+    },
+    {
+      "iso2": "SK",
+      "countryName": "Slovakia",
+      "rir": "ripe",
+      "prefixCount": 10978,
+      "ipv4Count": 2810368,
+      "asnCount": 193,
+      "population": 5447011,
+      "prefixesPerMillionPeople": 2015.4173
+    },
+    {
+      "iso2": "SI",
+      "countryName": "Slovenia",
+      "rir": "ripe",
+      "prefixCount": 10341,
+      "ipv4Count": 2647296,
+      "asnCount": 271,
+      "population": 2067372,
+      "prefixesPerMillionPeople": 5002.0025
+    },
+    {
+      "iso2": "UY",
+      "countryName": "Uruguay",
+      "rir": "lacnic",
+      "prefixCount": 9740,
+      "ipv4Count": 2493440,
+      "asnCount": 32,
+      "population": 3449299,
+      "prefixesPerMillionPeople": 2823.7622
+    },
+    {
+      "iso2": "HR",
+      "countryName": "Croatia",
+      "rir": "ripe",
+      "prefixCount": 9681,
+      "ipv4Count": 2478336,
+      "asnCount": 152,
+      "population": 3871833,
+      "prefixesPerMillionPeople": 2500.3661
+    },
+    {
+      "iso2": "MU",
+      "countryName": "Mauritius",
+      "rir": "afrinic",
+      "prefixCount": 9282,
+      "ipv4Count": 2376192,
+      "asnCount": 45,
+      "population": 1265303,
+      "prefixesPerMillionPeople": 7335.7923
+    },
+    {
+      "iso2": "CR",
+      "countryName": "Costa Rica",
+      "rir": "lacnic",
+      "prefixCount": 9180,
+      "ipv4Count": 2350080,
+      "asnCount": 84,
+      "population": 4999441,
+      "prefixesPerMillionPeople": 1836.2053
+    },
+    {
+      "iso2": "RS",
+      "countryName": "Serbia",
+      "rir": "ripe",
+      "prefixCount": 9094,
+      "ipv4Count": 2328064,
+      "asnCount": 169,
+      "population": 6982084,
+      "prefixesPerMillionPeople": 1302.4765
+    },
+    {
+      "iso2": "GH",
+      "countryName": "Ghana",
+      "rir": "afrinic",
+      "prefixCount": 8699,
+      "ipv4Count": 2226944,
+      "asnCount": 99,
+      "population": 29767108,
+      "prefixesPerMillionPeople": 292.2353
+    },
+    {
+      "iso2": "BD",
+      "countryName": "Bangladesh",
+      "rir": "apnic",
+      "prefixCount": 8324,
+      "ipv4Count": 2130944,
+      "asnCount": 1598,
+      "population": 161356039,
+      "prefixesPerMillionPeople": 51.5878
+    },
+    {
+      "iso2": "LV",
+      "countryName": "Latvia",
+      "rir": "ripe",
+      "prefixCount": 8267,
+      "ipv4Count": 2116352,
+      "asnCount": 266,
+      "population": 1926542,
+      "prefixesPerMillionPeople": 4291.1081
+    },
+    {
+      "iso2": "DO",
+      "countryName": "Dominican Republic",
+      "rir": "lacnic",
+      "prefixCount": 8187,
+      "ipv4Count": 2095872,
+      "asnCount": 201,
+      "population": 10627165,
+      "prefixesPerMillionPeople": 770.3842
+    },
+    {
+      "iso2": "KW",
+      "countryName": "Kuwait",
+      "rir": "ripe",
+      "prefixCount": 7569,
+      "ipv4Count": 1937664,
+      "asnCount": 78,
+      "population": 4137309,
+      "prefixesPerMillionPeople": 1829.45
+    },
+    {
+      "iso2": "BY",
+      "countryName": "Belarus",
+      "rir": "ripe",
+      "prefixCount": 7423,
+      "ipv4Count": 1900288,
+      "asnCount": 108,
+      "population": 9485386,
+      "prefixesPerMillionPeople": 782.5723
+    },
+    {
+      "iso2": "SD",
+      "countryName": "Sudan",
+      "rir": "afrinic",
+      "prefixCount": 7410,
+      "ipv4Count": 1896960,
+      "asnCount": 9,
+      "population": 41801533,
+      "prefixesPerMillionPeople": 177.2662
+    },
+    {
+      "iso2": "PA",
+      "countryName": "Panama",
+      "rir": "lacnic",
+      "prefixCount": 7057,
+      "ipv4Count": 1806592,
+      "asnCount": 98,
+      "population": 4176873,
+      "prefixesPerMillionPeople": 1689.5414
+    },
+    {
+      "iso2": "CI",
+      "countryName": "Ivory Coast",
+      "rir": "afrinic",
+      "prefixCount": 6812,
+      "ipv4Count": 1743872,
+      "asnCount": 20,
+      "population": 25069229,
+      "prefixesPerMillionPeople": 271.7275
+    },
+    {
+      "iso2": "LU",
+      "countryName": "Luxembourg",
+      "rir": "ripe",
+      "prefixCount": 6760,
+      "ipv4Count": 1730560,
+      "asnCount": 106,
+      "population": 607728,
+      "prefixesPerMillionPeople": 11123.3973
+    },
+    {
+      "iso2": "EE",
+      "countryName": "Estonia",
+      "rir": "ripe",
+      "prefixCount": 6577,
+      "ipv4Count": 1683712,
+      "asnCount": 189,
+      "population": 1320884,
+      "prefixesPerMillionPeople": 4979.2412
+    },
+    {
+      "iso2": "ZM",
+      "countryName": "Zambia",
+      "rir": "afrinic",
+      "prefixCount": 6495,
+      "ipv4Count": 1662720,
+      "asnCount": 20,
+      "population": 17351822,
+      "prefixesPerMillionPeople": 374.3123
+    },
+    {
+      "iso2": "UG",
+      "countryName": "Uganda",
+      "rir": "afrinic",
+      "prefixCount": 5728,
+      "ipv4Count": 1466368,
+      "asnCount": 55,
+      "population": 42723139,
+      "prefixesPerMillionPeople": 134.0725
+    },
+    {
+      "iso2": "SY",
+      "countryName": "Syria",
+      "rir": "ripe",
+      "prefixCount": 5170,
+      "ipv4Count": 1323520,
+      "asnCount": 10,
+      "population": 16906283,
+      "prefixesPerMillionPeople": 305.8035
+    },
+    {
+      "iso2": "QA",
+      "countryName": "Qatar",
+      "rir": "ripe",
+      "prefixCount": 5165,
+      "ipv4Count": 1322240,
+      "asnCount": 18,
+      "population": 2781677,
+      "prefixesPerMillionPeople": 1856.7936
+    },
+    {
+      "iso2": "GE",
+      "countryName": "Georgia",
+      "rir": "ripe",
+      "prefixCount": 5124,
+      "ipv4Count": 1311744,
+      "asnCount": 159,
+      "population": 3704500,
+      "prefixesPerMillionPeople": 1383.1826
+    },
+    {
+      "iso2": "PY",
+      "countryName": "Paraguay",
+      "rir": "lacnic",
+      "prefixCount": 5103,
+      "ipv4Count": 1306368,
+      "asnCount": 98,
+      "population": 6956071,
+      "prefixesPerMillionPeople": 733.6038
+    },
+    {
+      "iso2": "AO",
+      "countryName": "Angola",
+      "rir": "afrinic",
+      "prefixCount": 5091,
+      "ipv4Count": 1303296,
+      "asnCount": 68,
+      "population": 30809762,
+      "prefixesPerMillionPeople": 165.2398
+    },
+    {
+      "iso2": "MD",
+      "countryName": "Moldova",
+      "rir": "ripe",
+      "prefixCount": 4968,
+      "ipv4Count": 1271808,
+      "asnCount": 135,
+      "population": 3545883,
+      "prefixesPerMillionPeople": 1401.0615
+    },
+    {
+      "iso2": "BO",
+      "countryName": "Bolivia",
+      "rir": "lacnic",
+      "prefixCount": 4747,
+      "ipv4Count": 1215232,
+      "asnCount": 58,
+      "population": 11353142,
+      "prefixesPerMillionPeople": 418.1221
+    },
+    {
+      "iso2": "PR",
+      "countryName": "Puerto Rico",
+      "rir": "arin",
+      "prefixCount": 4732,
+      "ipv4Count": 1211392,
+      "asnCount": 101,
+      "population": 3195153,
+      "prefixesPerMillionPeople": 1480.9932
+    },
+    {
+      "iso2": "SC",
+      "countryName": "Seychelles",
+      "rir": "afrinic",
+      "prefixCount": 4544,
+      "ipv4Count": 1163264,
+      "asnCount": 64,
+      "population": 96762,
+      "prefixesPerMillionPeople": 46960.5837
+    },
+    {
+      "iso2": "TZ",
+      "countryName": "Tanzania",
+      "rir": "afrinic",
+      "prefixCount": 4439,
+      "ipv4Count": 1136384,
+      "asnCount": 109,
+      "population": 56318348,
+      "prefixesPerMillionPeople": 78.8198
+    },
+    {
+      "iso2": "OM",
+      "countryName": "Oman",
+      "rir": "ripe",
+      "prefixCount": 4433,
+      "ipv4Count": 1134848,
+      "asnCount": 15,
+      "population": 4829483,
+      "prefixesPerMillionPeople": 917.9036
+    },
+    {
+      "iso2": "CY",
+      "countryName": "Cyprus",
+      "rir": "ripe",
+      "prefixCount": 4305,
+      "ipv4Count": 1102080,
+      "asnCount": 146,
+      "population": 1189265,
+      "prefixesPerMillionPeople": 3619.8829
+    },
+    {
+      "iso2": "BH",
+      "countryName": "Bahrain",
+      "rir": "arin",
+      "prefixCount": 3902,
+      "ipv4Count": 998912,
+      "asnCount": 18,
+      "population": 1569439,
+      "prefixesPerMillionPeople": 2486.2387
+    },
+    {
+      "iso2": "IS",
+      "countryName": "Iceland",
+      "rir": "ripe",
+      "prefixCount": 3637,
+      "ipv4Count": 931072,
+      "asnCount": 71,
+      "population": 353574,
+      "prefixesPerMillionPeople": 10286.3898
+    },
+    {
+      "iso2": "IQ",
+      "countryName": "Iraq",
+      "rir": "ripe",
+      "prefixCount": 3324,
+      "ipv4Count": 850944,
+      "asnCount": 152,
+      "population": 38433600,
+      "prefixesPerMillionPeople": 86.4868
+    },
+    {
+      "iso2": "PS",
+      "countryName": "Palestinian Territory",
+      "rir": "ripe",
+      "prefixCount": 3308,
+      "ipv4Count": 846848,
+      "asnCount": 59,
+      "population": 4569087,
+      "prefixesPerMillionPeople": 723.9958
+    },
+    {
+      "iso2": "BA",
+      "countryName": "Bosnia and Herzegovina",
+      "rir": "ripe",
+      "prefixCount": 3264,
+      "ipv4Count": 835584,
+      "asnCount": 47,
+      "population": 3323929,
+      "prefixesPerMillionPeople": 981.9704
+    },
+    {
+      "iso2": "AZ",
+      "countryName": "Azerbaijan",
+      "rir": "ripe",
+      "prefixCount": 3080,
+      "ipv4Count": 788480,
+      "asnCount": 106,
+      "population": 10224900,
+      "prefixesPerMillionPeople": 301.2254
+    },
+    {
+      "iso2": "GT",
+      "countryName": "Guatemala",
+      "rir": "lacnic",
+      "prefixCount": 2878,
+      "ipv4Count": 736768,
+      "asnCount": 66,
+      "population": 17247807,
+      "prefixesPerMillionPeople": 166.8618
+    },
+    {
+      "iso2": "SV",
+      "countryName": "El Salvador",
+      "rir": "lacnic",
+      "prefixCount": 2793,
+      "ipv4Count": 715008,
+      "asnCount": 40,
+      "population": 6420744,
+      "prefixesPerMillionPeople": 434.9963
+    },
+    {
+      "iso2": "MK",
+      "countryName": "North Macedonia",
+      "rir": "ripe",
+      "prefixCount": 2783,
+      "ipv4Count": 712448,
+      "asnCount": 62,
+      "population": 2082958,
+      "prefixesPerMillionPeople": 1336.0807
+    },
+    {
+      "iso2": "MT",
+      "countryName": "Malta",
+      "rir": "ripe",
+      "prefixCount": 2662,
+      "ipv4Count": 681472,
+      "asnCount": 43,
+      "population": 483530,
+      "prefixesPerMillionPeople": 5505.3461
+    },
+    {
+      "iso2": "RE",
+      "countryName": "Reunion",
+      "rir": "afrinic",
+      "prefixCount": 2617,
+      "ipv4Count": 669952,
+      "asnCount": 4,
+      "population": 776948,
+      "prefixesPerMillionPeople": 3368.3078
+    },
+    {
+      "iso2": "JO",
+      "countryName": "Jordan",
+      "rir": "ripe",
+      "prefixCount": 2609,
+      "ipv4Count": 667904,
+      "asnCount": 50,
+      "population": 9956011,
+      "prefixesPerMillionPeople": 262.0527
+    },
+    {
+      "iso2": "AM",
+      "countryName": "Armenia",
+      "rir": "ripe",
+      "prefixCount": 2398,
+      "ipv4Count": 613888,
+      "asnCount": 138,
+      "population": 3090500,
+      "prefixesPerMillionPeople": 775.9262
+    },
+    {
+      "iso2": "LB",
+      "countryName": "Lebanon",
+      "rir": "ripe",
+      "prefixCount": 2367,
+      "ipv4Count": 605952,
+      "asnCount": 153,
+      "population": 6848925,
+      "prefixesPerMillionPeople": 345.6017
+    },
+    {
+      "iso2": "CM",
+      "countryName": "Cameroon",
+      "rir": "afrinic",
+      "prefixCount": 2361,
+      "ipv4Count": 604416,
+      "asnCount": 21,
+      "population": 25216237,
+      "prefixesPerMillionPeople": 93.6301
+    },
+    {
+      "iso2": "NP",
+      "countryName": "Nepal",
+      "rir": "apnic",
+      "prefixCount": 2353,
+      "ipv4Count": 602368,
+      "asnCount": 154,
+      "population": 28087871,
+      "prefixesPerMillionPeople": 83.7728
+    },
+    {
+      "iso2": "LK",
+      "countryName": "Sri Lanka",
+      "rir": "apnic",
+      "prefixCount": 2324,
+      "ipv4Count": 594944,
+      "asnCount": 23,
+      "population": 21670000,
+      "prefixesPerMillionPeople": 107.245
+    },
+    {
+      "iso2": "MG",
+      "countryName": "Madagascar",
+      "rir": "afrinic",
+      "prefixCount": 2302,
+      "ipv4Count": 589312,
+      "asnCount": 7,
+      "population": 26262368,
+      "prefixesPerMillionPeople": 87.6539
+    },
+    {
+      "iso2": "TT",
+      "countryName": "Trinidad and Tobago",
+      "rir": "lacnic",
+      "prefixCount": 2206,
+      "ipv4Count": 564736,
+      "asnCount": 15,
+      "population": 1389858,
+      "prefixesPerMillionPeople": 1587.2125
+    },
+    {
+      "iso2": "MW",
+      "countryName": "Malawi",
+      "rir": "afrinic",
+      "prefixCount": 2192,
+      "ipv4Count": 561152,
+      "asnCount": 27,
+      "population": 17563749,
+      "prefixesPerMillionPeople": 124.8025
+    },
+    {
+      "iso2": "HN",
+      "countryName": "Honduras",
+      "rir": "lacnic",
+      "prefixCount": 1994,
+      "ipv4Count": 510464,
+      "asnCount": 94,
+      "population": 9587522,
+      "prefixesPerMillionPeople": 207.9787
+    },
+    {
+      "iso2": "KH",
+      "countryName": "Cambodia",
+      "rir": "apnic",
+      "prefixCount": 1950,
+      "ipv4Count": 499200,
+      "asnCount": 100,
+      "population": 16249798,
+      "prefixesPerMillionPeople": 120.0015
+    },
+    {
+      "iso2": "LY",
+      "countryName": "Libya",
+      "rir": "afrinic",
+      "prefixCount": 1911,
+      "ipv4Count": 489216,
+      "asnCount": 25,
+      "population": 6678567,
+      "prefixesPerMillionPeople": 286.1392
+    },
+    {
+      "iso2": "MZ",
+      "countryName": "Mozambique",
+      "rir": "afrinic",
+      "prefixCount": 1897,
+      "ipv4Count": 485632,
+      "asnCount": 31,
+      "population": 29495962,
+      "prefixesPerMillionPeople": 64.3139
+    },
+    {
+      "iso2": "NA",
+      "countryName": "Namibia",
+      "rir": "afrinic",
+      "prefixCount": 1825,
+      "ipv4Count": 467200,
+      "asnCount": 17,
+      "population": 2448255,
+      "prefixesPerMillionPeople": 745.4289
+    },
+    {
+      "iso2": "NI",
+      "countryName": "Nicaragua",
+      "rir": "lacnic",
+      "prefixCount": 1734,
+      "ipv4Count": 443904,
+      "asnCount": 23,
+      "population": 6465513,
+      "prefixesPerMillionPeople": 268.1922
+    },
+    {
+      "iso2": "UZ",
+      "countryName": "Uzbekistan",
+      "rir": "ripe",
+      "prefixCount": 1659,
+      "ipv4Count": 424704,
+      "asnCount": 118,
+      "population": 32955400,
+      "prefixesPerMillionPeople": 50.3408
+    },
+    {
+      "iso2": "SN",
+      "countryName": "Senegal",
+      "rir": "afrinic",
+      "prefixCount": 1633,
+      "ipv4Count": 418048,
+      "asnCount": 14,
+      "population": 15854360,
+      "prefixesPerMillionPeople": 103.0001
+    },
+    {
+      "iso2": "BF",
+      "countryName": "Burkina Faso",
+      "rir": "afrinic",
+      "prefixCount": 1624,
+      "ipv4Count": 415744,
+      "asnCount": 29,
+      "population": 19751535,
+      "prefixesPerMillionPeople": 82.2215
+    },
+    {
+      "iso2": "GA",
+      "countryName": "Gabon",
+      "rir": "afrinic",
+      "prefixCount": 1519,
+      "ipv4Count": 388864,
+      "asnCount": 9,
+      "population": 2119275,
+      "prefixesPerMillionPeople": 716.7546
+    },
+    {
+      "iso2": "MO",
+      "countryName": "Macao",
+      "rir": "apnic",
+      "prefixCount": 1493,
+      "ipv4Count": 382208,
+      "asnCount": 10,
+      "population": 631636,
+      "prefixesPerMillionPeople": 2363.7031
+    },
+    {
+      "iso2": "ET",
+      "countryName": "Ethiopia",
+      "rir": "afrinic",
+      "prefixCount": 1479,
+      "ipv4Count": 378624,
+      "asnCount": 7,
+      "population": 109224559,
+      "prefixesPerMillionPeople": 13.5409
+    },
+    {
+      "iso2": "TG",
+      "countryName": "Togo",
+      "rir": "afrinic",
+      "prefixCount": 1396,
+      "ipv4Count": 357376,
+      "asnCount": 9,
+      "population": 7889094,
+      "prefixesPerMillionPeople": 176.9531
+    },
+    {
+      "iso2": "AL",
+      "countryName": "Albania",
+      "rir": "ripe",
+      "prefixCount": 1361,
+      "ipv4Count": 348416,
+      "asnCount": 127,
+      "population": 2866376,
+      "prefixesPerMillionPeople": 474.8156
+    },
+    {
+      "iso2": "RW",
+      "countryName": "Rwanda",
+      "rir": "afrinic",
+      "prefixCount": 1262,
+      "ipv4Count": 323072,
+      "asnCount": 22,
+      "population": 12301939,
+      "prefixesPerMillionPeople": 102.5855
+    },
+    {
+      "iso2": "KG",
+      "countryName": "Kyrgyzstan",
+      "rir": "ripe",
+      "prefixCount": 1184,
+      "ipv4Count": 303104,
+      "asnCount": 65,
+      "population": 6315800,
+      "prefixesPerMillionPeople": 187.4664
+    },
+    {
+      "iso2": "JM",
+      "countryName": "Jamaica",
+      "rir": "arin",
+      "prefixCount": 1116,
+      "ipv4Count": 285696,
+      "asnCount": 10,
+      "population": 2934855,
+      "prefixesPerMillionPeople": 380.2573
+    },
+    {
+      "iso2": "MM",
+      "countryName": "Myanmar",
+      "rir": "apnic",
+      "prefixCount": 1108,
+      "ipv4Count": 283648,
+      "asnCount": 136,
+      "population": 53708395,
+      "prefixesPerMillionPeople": 20.6299
+    },
+    {
+      "iso2": "GM",
+      "countryName": "Gambia",
+      "rir": "afrinic",
+      "prefixCount": 1093,
+      "ipv4Count": 279808,
+      "asnCount": 9,
+      "population": 2280102,
+      "prefixesPerMillionPeople": 479.3645
+    },
+    {
+      "iso2": "GU",
+      "countryName": "Guam",
+      "rir": "apnic",
+      "prefixCount": 1015,
+      "ipv4Count": 259840,
+      "asnCount": 7,
+      "population": 165768,
+      "prefixesPerMillionPeople": 6123.0153
+    },
+    {
+      "iso2": "CU",
+      "countryName": "Cuba",
+      "rir": "lacnic",
+      "prefixCount": 1012,
+      "ipv4Count": 259072,
+      "asnCount": 3,
+      "population": 11338138,
+      "prefixesPerMillionPeople": 89.2563
+    },
+    {
+      "iso2": "ZW",
+      "countryName": "Zimbabwe",
+      "rir": "afrinic",
+      "prefixCount": 964,
+      "ipv4Count": 246784,
+      "asnCount": 28,
+      "population": 16868409,
+      "prefixesPerMillionPeople": 57.1482
+    },
+    {
+      "iso2": "GP",
+      "countryName": "Guadeloupe",
+      "rir": "ripe",
+      "prefixCount": 962,
+      "ipv4Count": 246272,
+      "asnCount": 3,
+      "population": 443000,
+      "prefixesPerMillionPeople": 2171.5576
+    },
+    {
+      "iso2": "YE",
+      "countryName": "Yemen",
+      "rir": "ripe",
+      "prefixCount": 951,
+      "ipv4Count": 243456,
+      "asnCount": 3,
+      "population": 28498687,
+      "prefixesPerMillionPeople": 33.37
+    },
+    {
+      "iso2": "MQ",
+      "countryName": "Martinique",
+      "rir": "ripe",
+      "prefixCount": 903,
+      "ipv4Count": 231168,
+      "asnCount": 8,
+      "population": 432900,
+      "prefixesPerMillionPeople": 2085.9321
+    },
+    {
+      "iso2": "CD",
+      "countryName": "Democratic Republic of the Congo",
+      "rir": "afrinic",
+      "prefixCount": 902,
+      "ipv4Count": 230912,
+      "asnCount": 39,
+      "population": 84068091,
+      "prefixesPerMillionPeople": 10.7294
+    },
+    {
+      "iso2": "BN",
+      "countryName": "Brunei",
+      "rir": "apnic",
+      "prefixCount": 876,
+      "ipv4Count": 224256,
+      "asnCount": 5,
+      "population": 428962,
+      "prefixesPerMillionPeople": 2042.1389
+    },
+    {
+      "iso2": "ME",
+      "countryName": "Montenegro",
+      "rir": "ripe",
+      "prefixCount": 810,
+      "ipv4Count": 207360,
+      "asnCount": 20,
+      "population": 622345,
+      "prefixesPerMillionPeople": 1301.5289
+    },
+    {
+      "iso2": "MN",
+      "countryName": "Mongolia",
+      "rir": "apnic",
+      "prefixCount": 732,
+      "ipv4Count": 187392,
+      "asnCount": 55,
+      "population": 3170208,
+      "prefixesPerMillionPeople": 230.8997
+    },
+    {
+      "iso2": "AF",
+      "countryName": "Afghanistan",
+      "rir": "apnic",
+      "prefixCount": 729,
+      "ipv4Count": 186624,
+      "asnCount": 64,
+      "population": 37172386,
+      "prefixesPerMillionPeople": 19.6113
+    },
+    {
+      "iso2": "CW",
+      "countryName": "Curacao",
+      "rir": "lacnic",
+      "prefixCount": 726,
+      "ipv4Count": 185856,
+      "asnCount": 21,
+      "population": 159849,
+      "prefixesPerMillionPeople": 4541.7863
+    },
+    {
+      "iso2": "BW",
+      "countryName": "Botswana",
+      "rir": "afrinic",
+      "prefixCount": 706,
+      "ipv4Count": 180736,
+      "asnCount": 30,
+      "population": 2254126,
+      "prefixesPerMillionPeople": 313.2034
+    },
+    {
+      "iso2": "JE",
+      "countryName": "Jersey",
+      "rir": "ripe",
+      "prefixCount": 653,
+      "ipv4Count": 167168,
+      "asnCount": 9,
+      "population": 90812,
+      "prefixesPerMillionPeople": 7190.6796
+    },
+    {
+      "iso2": "XK",
+      "countryName": "Kosovo",
+      "rir": "ripe",
+      "prefixCount": 645,
+      "ipv4Count": 165120,
+      "asnCount": 0,
+      "population": 1845300,
+      "prefixesPerMillionPeople": 349.5367
+    },
+    {
+      "iso2": "BS",
+      "countryName": "Bahamas",
+      "rir": "arin",
+      "prefixCount": 632,
+      "ipv4Count": 161792,
+      "asnCount": 9,
+      "population": 385640,
+      "prefixesPerMillionPeople": 1638.8341
+    },
+    {
+      "iso2": "BJ",
+      "countryName": "Benin",
+      "rir": "afrinic",
+      "prefixCount": 621,
+      "ipv4Count": 158976,
+      "asnCount": 16,
+      "population": 11485048,
+      "prefixesPerMillionPeople": 54.0703
+    },
+    {
+      "iso2": "HT",
+      "countryName": "Haiti",
+      "rir": "lacnic",
+      "prefixCount": 621,
+      "ipv4Count": 158976,
+      "asnCount": 8,
+      "population": 11123176,
+      "prefixesPerMillionPeople": 55.8294
+    },
+    {
+      "iso2": "VI",
+      "countryName": "U.S. Virgin Islands",
+      "rir": "arin",
+      "prefixCount": 596,
+      "ipv4Count": 152576,
+      "asnCount": 6,
+      "population": 106977,
+      "prefixesPerMillionPeople": 5571.291
+    },
+    {
+      "iso2": "FJ",
+      "countryName": "Fiji",
+      "rir": "apnic",
+      "prefixCount": 581,
+      "ipv4Count": 148736,
+      "asnCount": 16,
+      "population": 883483,
+      "prefixesPerMillionPeople": 657.6244
+    },
+    {
+      "iso2": "CG",
+      "countryName": "Republic of the Congo",
+      "rir": "afrinic",
+      "prefixCount": 577,
+      "ipv4Count": 147712,
+      "asnCount": 10,
+      "population": 5244363,
+      "prefixesPerMillionPeople": 110.0229
+    },
+    {
+      "iso2": "NC",
+      "countryName": "New Caledonia",
+      "rir": "apnic",
+      "prefixCount": 569,
+      "ipv4Count": 145664,
+      "asnCount": 15,
+      "population": 284060,
+      "prefixesPerMillionPeople": 2003.0979
+    },
+    {
+      "iso2": "BB",
+      "countryName": "Barbados",
+      "rir": "arin",
+      "prefixCount": 512,
+      "ipv4Count": 131072,
+      "asnCount": 7,
+      "population": 286641,
+      "prefixesPerMillionPeople": 1786.2064
+    },
+    {
+      "iso2": "IM",
+      "countryName": "Isle of Man",
+      "rir": "ripe",
+      "prefixCount": 502,
+      "ipv4Count": 128512,
+      "asnCount": 18,
+      "population": 84077,
+      "prefixesPerMillionPeople": 5970.7173
+    },
+    {
+      "iso2": "LS",
+      "countryName": "Lesotho",
+      "rir": "afrinic",
+      "prefixCount": 499,
+      "ipv4Count": 127744,
+      "asnCount": 7,
+      "population": 2108132,
+      "prefixesPerMillionPeople": 236.7024
+    },
+    {
+      "iso2": "BZ",
+      "countryName": "Belize",
+      "rir": "lacnic",
+      "prefixCount": 478,
+      "ipv4Count": 122368,
+      "asnCount": 22,
+      "population": 383071,
+      "prefixesPerMillionPeople": 1247.8105
+    },
+    {
+      "iso2": "BM",
+      "countryName": "Bermuda",
+      "rir": "arin",
+      "prefixCount": 477,
+      "ipv4Count": 122112,
+      "asnCount": 14,
+      "population": 63968,
+      "prefixesPerMillionPeople": 7456.8534
+    },
+    {
+      "iso2": "KY",
+      "countryName": "Cayman Islands",
+      "rir": "arin",
+      "prefixCount": 458,
+      "ipv4Count": 117248,
+      "asnCount": 11,
+      "population": 64174,
+      "prefixesPerMillionPeople": 7136.8467
+    },
+    {
+      "iso2": "AW",
+      "countryName": "Aruba",
+      "rir": "lacnic",
+      "prefixCount": 450,
+      "ipv4Count": 115200,
+      "asnCount": 3,
+      "population": 105845,
+      "prefixesPerMillionPeople": 4251.4998
+    },
+    {
+      "iso2": "GF",
+      "countryName": "French Guiana",
+      "rir": "ripe",
+      "prefixCount": 440,
+      "ipv4Count": 112640,
+      "asnCount": 3,
+      "population": 195506,
+      "prefixesPerMillionPeople": 2250.5703
+    },
+    {
+      "iso2": "LR",
+      "countryName": "Liberia",
+      "rir": "afrinic",
+      "prefixCount": 436,
+      "ipv4Count": 111616,
+      "asnCount": 14,
+      "population": 4818977,
+      "prefixesPerMillionPeople": 90.4756
+    },
+    {
+      "iso2": "LI",
+      "countryName": "Liechtenstein",
+      "rir": "ripe",
+      "prefixCount": 432,
+      "ipv4Count": 110592,
+      "asnCount": 26,
+      "population": 37910,
+      "prefixesPerMillionPeople": 11395.4102
+    },
+    {
+      "iso2": "AG",
+      "countryName": "Antigua and Barbuda",
+      "rir": "ripe",
+      "prefixCount": 423,
+      "ipv4Count": 108288,
+      "asnCount": 11,
+      "population": 96286,
+      "prefixesPerMillionPeople": 4393.162
+    },
+    {
+      "iso2": "TJ",
+      "countryName": "Tajikistan",
+      "rir": "ripe",
+      "prefixCount": 402,
+      "ipv4Count": 102912,
+      "asnCount": 39,
+      "population": 9100837,
+      "prefixesPerMillionPeople": 44.1718
+    },
+    {
+      "iso2": "LA",
+      "countryName": "Laos",
+      "rir": "apnic",
+      "prefixCount": 390,
+      "ipv4Count": 99840,
+      "asnCount": 29,
+      "population": 7061507,
+      "prefixesPerMillionPeople": 55.229
+    },
+    {
+      "iso2": "MV",
+      "countryName": "Maldives",
+      "rir": "apnic",
+      "prefixCount": 382,
+      "ipv4Count": 97792,
+      "asnCount": 14,
+      "population": 515696,
+      "prefixesPerMillionPeople": 740.7465
+    },
+    {
+      "iso2": "ML",
+      "countryName": "Mali",
+      "rir": "afrinic",
+      "prefixCount": 380,
+      "ipv4Count": 97280,
+      "asnCount": 7,
+      "population": 19077690,
+      "prefixesPerMillionPeople": 19.9186
+    },
+    {
+      "iso2": "GI",
+      "countryName": "Gibraltar",
+      "rir": "ripe",
+      "prefixCount": 373,
+      "ipv4Count": 95488,
+      "asnCount": 17,
+      "population": 33718,
+      "prefixesPerMillionPeople": 11062.3406
+    },
+    {
+      "iso2": "SL",
+      "countryName": "Sierra Leone",
+      "rir": "afrinic",
+      "prefixCount": 345,
+      "ipv4Count": 88320,
+      "asnCount": 16,
+      "population": 7650154,
+      "prefixesPerMillionPeople": 45.0971
+    },
+    {
+      "iso2": "SR",
+      "countryName": "Suriname",
+      "rir": "lacnic",
+      "prefixCount": 335,
+      "ipv4Count": 85760,
+      "asnCount": 5,
+      "population": 575991,
+      "prefixesPerMillionPeople": 581.6063
+    },
+    {
+      "iso2": "VG",
+      "countryName": "British Virgin Islands",
+      "rir": "ripe",
+      "prefixCount": 328,
+      "ipv4Count": 83968,
+      "asnCount": 39,
+      "population": 29802,
+      "prefixesPerMillionPeople": 11005.9728
+    },
+    {
+      "iso2": "AD",
+      "countryName": "Andorra",
+      "rir": "ripe",
+      "prefixCount": 319,
+      "ipv4Count": 81664,
+      "asnCount": 3,
+      "population": 77006,
+      "prefixesPerMillionPeople": 4142.5343
+    },
+    {
+      "iso2": "PF",
+      "countryName": "French Polynesia",
+      "rir": "apnic",
+      "prefixCount": 314,
+      "ipv4Count": 80384,
+      "asnCount": 4,
+      "population": 277679,
+      "prefixesPerMillionPeople": 1130.8021
+    },
+    {
+      "iso2": "PG",
+      "countryName": "Papua New Guinea",
+      "rir": "apnic",
+      "prefixCount": 302,
+      "ipv4Count": 77312,
+      "asnCount": 29,
+      "population": 8606316,
+      "prefixesPerMillionPeople": 35.0905
+    },
+    {
+      "iso2": "MC",
+      "countryName": "Monaco",
+      "rir": "ripe",
+      "prefixCount": 292,
+      "ipv4Count": 74752,
+      "asnCount": 4,
+      "population": 38682,
+      "prefixesPerMillionPeople": 7548.7307
+    },
+    {
+      "iso2": "GY",
+      "countryName": "Guyana",
+      "rir": "lacnic",
+      "prefixCount": 278,
+      "ipv4Count": 71168,
+      "asnCount": 5,
+      "population": 779004,
+      "prefixesPerMillionPeople": 356.8659
+    },
+    {
+      "iso2": "GG",
+      "countryName": "Guernsey",
+      "rir": "ripe",
+      "prefixCount": 258,
+      "ipv4Count": 66048,
+      "asnCount": 8,
+      "population": 65228,
+      "prefixesPerMillionPeople": 3955.3566
+    },
+    {
+      "iso2": "CV",
+      "countryName": "Cabo Verde",
+      "rir": "afrinic",
+      "prefixCount": 235,
+      "ipv4Count": 60160,
+      "asnCount": 7,
+      "population": 543767,
+      "prefixesPerMillionPeople": 432.1704
+    },
+    {
+      "iso2": "DJ",
+      "countryName": "Djibouti",
+      "rir": "afrinic",
+      "prefixCount": 232,
+      "ipv4Count": 59392,
+      "asnCount": 3,
+      "population": 958920,
+      "prefixesPerMillionPeople": 241.9388
+    },
+    {
+      "iso2": "SZ",
+      "countryName": "Eswatini",
+      "rir": "afrinic",
+      "prefixCount": 230,
+      "ipv4Count": 58880,
+      "asnCount": 10,
+      "population": 1136191,
+      "prefixesPerMillionPeople": 202.4308
+    },
+    {
+      "iso2": "NE",
+      "countryName": "Niger",
+      "rir": "afrinic",
+      "prefixCount": 221,
+      "ipv4Count": 56576,
+      "asnCount": 7,
+      "population": 22442948,
+      "prefixesPerMillionPeople": 9.8472
+    },
+    {
+      "iso2": "MR",
+      "countryName": "Mauritania",
+      "rir": "afrinic",
+      "prefixCount": 220,
+      "ipv4Count": 56320,
+      "asnCount": 7,
+      "population": 4403319,
+      "prefixesPerMillionPeople": 49.9623
+    },
+    {
+      "iso2": "BT",
+      "countryName": "Bhutan",
+      "rir": "apnic",
+      "prefixCount": 216,
+      "ipv4Count": 55296,
+      "asnCount": 28,
+      "population": 754394,
+      "prefixesPerMillionPeople": 286.3225
+    },
+    {
+      "iso2": "SO",
+      "countryName": "Somalia",
+      "rir": "afrinic",
+      "prefixCount": 216,
+      "ipv4Count": 55296,
+      "asnCount": 20,
+      "population": 15008154,
+      "prefixesPerMillionPeople": 14.3922
+    },
+    {
+      "iso2": "FO",
+      "countryName": "Faroe Islands",
+      "rir": "ripe",
+      "prefixCount": 184,
+      "ipv4Count": 47104,
+      "asnCount": 4,
+      "population": 48497,
+      "prefixesPerMillionPeople": 3794.0491
+    },
+    {
+      "iso2": "YT",
+      "countryName": "Mayotte",
+      "rir": "ripe",
+      "prefixCount": 167,
+      "ipv4Count": 42752,
+      "asnCount": 1,
+      "population": 279471,
+      "prefixesPerMillionPeople": 597.5575
+    },
+    {
+      "iso2": "GN",
+      "countryName": "Guinea",
+      "rir": "afrinic",
+      "prefixCount": 165,
+      "ipv4Count": 42240,
+      "asnCount": 15,
+      "population": 12414318,
+      "prefixesPerMillionPeople": 13.2911
+    },
+    {
+      "iso2": "AX",
+      "countryName": "Aland Islands",
+      "rir": "ripe",
+      "prefixCount": 162,
+      "ipv4Count": 41472,
+      "asnCount": 1,
+      "population": 26711,
+      "prefixesPerMillionPeople": 6064.9171
+    },
+    {
+      "iso2": "BI",
+      "countryName": "Burundi",
+      "rir": "afrinic",
+      "prefixCount": 157,
+      "ipv4Count": 40192,
+      "asnCount": 7,
+      "population": 11175378,
+      "prefixesPerMillionPeople": 14.0487
+    },
+    {
+      "iso2": "LC",
+      "countryName": "Saint Lucia",
+      "rir": "arin",
+      "prefixCount": 156,
+      "ipv4Count": 39936,
+      "asnCount": 5,
+      "population": 181889,
+      "prefixesPerMillionPeople": 857.6659
+    },
+    {
+      "iso2": "SM",
+      "countryName": "San Marino",
+      "rir": "ripe",
+      "prefixCount": 155,
+      "ipv4Count": 39680,
+      "asnCount": 10,
+      "population": 33785,
+      "prefixesPerMillionPeople": 4587.8348
+    },
+    {
+      "iso2": "GL",
+      "countryName": "Greenland",
+      "rir": "ripe",
+      "prefixCount": 143,
+      "ipv4Count": 36608,
+      "asnCount": 1,
+      "population": 56025,
+      "prefixesPerMillionPeople": 2552.432
+    },
+    {
+      "iso2": "KN",
+      "countryName": "Saint Kitts and Nevis",
+      "rir": "arin",
+      "prefixCount": 139,
+      "ipv4Count": 35584,
+      "asnCount": 10,
+      "population": 52441,
+      "prefixesPerMillionPeople": 2650.5978
+    },
+    {
+      "iso2": "SX",
+      "countryName": "Sint Maarten",
+      "rir": "lacnic",
+      "prefixCount": 132,
+      "ipv4Count": 33792,
+      "asnCount": 3,
+      "population": 40654,
+      "prefixesPerMillionPeople": 3246.913
+    },
+    {
+      "iso2": "GD",
+      "countryName": "Grenada",
+      "rir": "arin",
+      "prefixCount": 128,
+      "ipv4Count": 32768,
+      "asnCount": 9,
+      "population": 111454,
+      "prefixesPerMillionPeople": 1148.4559
+    },
+    {
+      "iso2": "SS",
+      "countryName": "South Sudan",
+      "rir": "afrinic",
+      "prefixCount": 123,
+      "ipv4Count": 31488,
+      "asnCount": 18,
+      "population": 8260490,
+      "prefixesPerMillionPeople": 14.8902
+    },
+    {
+      "iso2": "TD",
+      "countryName": "Chad",
+      "rir": "afrinic",
+      "prefixCount": 120,
+      "ipv4Count": 30720,
+      "asnCount": 12,
+      "population": 15477751,
+      "prefixesPerMillionPeople": 7.7531
+    },
+    {
+      "iso2": "TM",
+      "countryName": "Turkmenistan",
+      "rir": "ripe",
+      "prefixCount": 118,
+      "ipv4Count": 30208,
+      "asnCount": 8,
+      "population": 5850908,
+      "prefixesPerMillionPeople": 20.1678
+    },
+    {
+      "iso2": "TL",
+      "countryName": "Timor Leste",
+      "rir": "apnic",
+      "prefixCount": 115,
+      "ipv4Count": 29440,
+      "asnCount": 14,
+      "population": 1267972,
+      "prefixesPerMillionPeople": 90.696
+    },
+    {
+      "iso2": "BQ",
+      "countryName": "Bonaire, Saint Eustatius and Saba ",
+      "rir": "lacnic",
+      "prefixCount": 103,
+      "ipv4Count": 26368,
+      "asnCount": 5,
+      "population": 18012,
+      "prefixesPerMillionPeople": 5718.4099
+    },
+    {
+      "iso2": "VC",
+      "countryName": "Saint Vincent and the Grenadines",
+      "rir": "arin",
+      "prefixCount": 99,
+      "ipv4Count": 25344,
+      "asnCount": 4,
+      "population": 110211,
+      "prefixesPerMillionPeople": 898.2769
+    },
+    {
+      "iso2": "MH",
+      "countryName": "Marshall Islands",
+      "rir": "ripe",
+      "prefixCount": 97,
+      "ipv4Count": 24832,
+      "asnCount": 8,
+      "population": 58413,
+      "prefixesPerMillionPeople": 1660.5893
+    },
+    {
+      "iso2": "GQ",
+      "countryName": "Equatorial Guinea",
+      "rir": "afrinic",
+      "prefixCount": 88,
+      "ipv4Count": 22528,
+      "asnCount": 7,
+      "population": 1308974,
+      "prefixesPerMillionPeople": 67.2282
+    },
+    {
+      "iso2": "MF",
+      "countryName": "Saint Martin",
+      "rir": "ripe",
+      "prefixCount": 87,
+      "ipv4Count": 22272,
+      "asnCount": 5,
+      "population": 37264,
+      "prefixesPerMillionPeople": 2334.693
+    },
+    {
+      "iso2": "WS",
+      "countryName": "Samoa",
+      "rir": "apnic",
+      "prefixCount": 85,
+      "ipv4Count": 21760,
+      "asnCount": 7,
+      "population": 196130,
+      "prefixesPerMillionPeople": 433.386
+    },
+    {
+      "iso2": "VU",
+      "countryName": "Vanuatu",
+      "rir": "apnic",
+      "prefixCount": 78,
+      "ipv4Count": 19968,
+      "asnCount": 11,
+      "population": 292680,
+      "prefixesPerMillionPeople": 266.5027
+    },
+    {
+      "iso2": "DM",
+      "countryName": "Dominica",
+      "rir": "arin",
+      "prefixCount": 77,
+      "ipv4Count": 19712,
+      "asnCount": 4,
+      "population": 71625,
+      "prefixesPerMillionPeople": 1075.0436
+    },
+    {
+      "iso2": "AS",
+      "countryName": "American Samoa",
+      "rir": "arin",
+      "prefixCount": 68,
+      "ipv4Count": 17408,
+      "asnCount": 2,
+      "population": 55465,
+      "prefixesPerMillionPeople": 1225.9984
+    },
+    {
+      "iso2": "SB",
+      "countryName": "Solomon Islands",
+      "rir": "apnic",
+      "prefixCount": 64,
+      "ipv4Count": 16384,
+      "asnCount": 10,
+      "population": 652858,
+      "prefixesPerMillionPeople": 98.0305
+    },
+    {
+      "iso2": "TC",
+      "countryName": "Turks and Caicos Islands",
+      "rir": "arin",
+      "prefixCount": 64,
+      "ipv4Count": 16384,
+      "asnCount": 2,
+      "population": 37665,
+      "prefixesPerMillionPeople": 1699.1902
+    },
+    {
+      "iso2": "AI",
+      "countryName": "Anguilla",
+      "rir": "arin",
+      "prefixCount": 56,
+      "ipv4Count": 14336,
+      "asnCount": 3,
+      "population": 13254,
+      "prefixesPerMillionPeople": 4225.1396
+    },
+    {
+      "iso2": "ST",
+      "countryName": "Sao Tome and Principe",
+      "rir": "afrinic",
+      "prefixCount": 53,
+      "ipv4Count": 13568,
+      "asnCount": 2,
+      "population": 197700,
+      "prefixesPerMillionPeople": 268.083
+    },
+    {
+      "iso2": "VA",
+      "countryName": "Vatican",
+      "rir": "ripe",
+      "prefixCount": 49,
+      "ipv4Count": 12544,
+      "asnCount": 4,
+      "population": 921,
+      "prefixesPerMillionPeople": 53203.0402
+    },
+    {
+      "iso2": "TO",
+      "countryName": "Tonga",
+      "rir": "apnic",
+      "prefixCount": 47,
+      "ipv4Count": 12032,
+      "asnCount": 4,
+      "population": 103197,
+      "prefixesPerMillionPeople": 455.4396
+    },
+    {
+      "iso2": "KM",
+      "countryName": "Comoros",
+      "rir": "afrinic",
+      "prefixCount": 45,
+      "ipv4Count": 11520,
+      "asnCount": 4,
+      "population": 832322,
+      "prefixesPerMillionPeople": 54.0656
+    },
+    {
+      "iso2": "NR",
+      "countryName": "Nauru",
+      "rir": "apnic",
+      "prefixCount": 43,
+      "ipv4Count": 11008,
+      "asnCount": 4,
+      "population": 12704,
+      "prefixesPerMillionPeople": 3384.7607
+    },
+    {
+      "iso2": "CK",
+      "countryName": "Cook Islands",
+      "rir": "apnic",
+      "prefixCount": 39,
+      "ipv4Count": 9984,
+      "asnCount": 2,
+      "population": 21388,
+      "prefixesPerMillionPeople": 1823.4524
+    },
+    {
+      "iso2": "FM",
+      "countryName": "Micronesia",
+      "rir": "apnic",
+      "prefixCount": 39,
+      "ipv4Count": 9984,
+      "asnCount": 5,
+      "population": 112640,
+      "prefixesPerMillionPeople": 346.2358
+    },
+    {
+      "iso2": "TV",
+      "countryName": "Tuvalu",
+      "rir": "apnic",
+      "prefixCount": 36,
+      "ipv4Count": 9216,
+      "asnCount": 1,
+      "population": 11508,
+      "prefixesPerMillionPeople": 3128.2586
+    },
+    {
+      "iso2": "PW",
+      "countryName": "Palau",
+      "rir": "apnic",
+      "prefixCount": 35,
+      "ipv4Count": 8960,
+      "asnCount": 3,
+      "population": 17907,
+      "prefixesPerMillionPeople": 1954.5429
+    },
+    {
+      "iso2": "CF",
+      "countryName": "Central African Republic",
+      "rir": "afrinic",
+      "prefixCount": 33,
+      "ipv4Count": 8448,
+      "asnCount": 4,
+      "population": 4666377,
+      "prefixesPerMillionPeople": 7.0719
+    },
+    {
+      "iso2": "GW",
+      "countryName": "Guinea-Bissau",
+      "rir": "afrinic",
+      "prefixCount": 31,
+      "ipv4Count": 7936,
+      "asnCount": 2,
+      "population": 1874309,
+      "prefixesPerMillionPeople": 16.5394
+    },
+    {
+      "iso2": "FK",
+      "countryName": "Falkland Islands",
+      "rir": "ripe",
+      "prefixCount": 28,
+      "ipv4Count": 7168,
+      "asnCount": 2,
+      "population": 2638,
+      "prefixesPerMillionPeople": 10614.1016
+    },
+    {
+      "iso2": "KI",
+      "countryName": "Kiribati",
+      "rir": "apnic",
+      "prefixCount": 26,
+      "ipv4Count": 6656,
+      "asnCount": 3,
+      "population": 115847,
+      "prefixesPerMillionPeople": 224.434
+    },
+    {
+      "iso2": "PM",
+      "countryName": "Saint Pierre and Miquelon",
+      "rir": "arin",
+      "prefixCount": 26,
+      "ipv4Count": 6656,
+      "asnCount": 1,
+      "population": 7012,
+      "prefixesPerMillionPeople": 3707.9293
+    },
+    {
+      "iso2": "ER",
+      "countryName": "Eritrea",
+      "rir": "afrinic",
+      "prefixCount": 23,
+      "ipv4Count": 5888,
+      "asnCount": 1,
+      "population": 6209262,
+      "prefixesPerMillionPeople": 3.7041
+    },
+    {
+      "iso2": "BL",
+      "countryName": "Saint Barthelemy",
+      "rir": "arin",
+      "prefixCount": 19,
+      "ipv4Count": 4864,
+      "asnCount": 2,
+      "population": 8450,
+      "prefixesPerMillionPeople": 2248.5207
+    },
+    {
+      "iso2": "TK",
+      "countryName": "Tokelau",
+      "rir": "apnic",
+      "prefixCount": 19,
+      "ipv4Count": 4864,
+      "asnCount": 3,
+      "population": 1466,
+      "prefixesPerMillionPeople": 12960.4366
+    },
+    {
+      "iso2": "WF",
+      "countryName": "Wallis and Futuna",
+      "rir": "apnic",
+      "prefixCount": 17,
+      "ipv4Count": 4352,
+      "asnCount": 1,
+      "population": 16025,
+      "prefixesPerMillionPeople": 1060.8424
+    },
+    {
+      "iso2": "IO",
+      "countryName": "British Indian Ocean Territory",
+      "rir": "apnic",
+      "prefixCount": 16,
+      "ipv4Count": 4096,
+      "asnCount": 1,
+      "population": 4000,
+      "prefixesPerMillionPeople": 4000.0
+    },
+    {
+      "iso2": "MS",
+      "countryName": "Montserrat",
+      "rir": "arin",
+      "prefixCount": 15,
+      "ipv4Count": 3840,
+      "asnCount": 1,
+      "population": 9341,
+      "prefixesPerMillionPeople": 1605.8238
+    },
+    {
+      "iso2": "AQ",
+      "countryName": "Antarctica",
+      "rir": "arin",
+      "prefixCount": 14,
+      "ipv4Count": 3584,
+      "asnCount": 1,
+      "population": 0,
+      "prefixesPerMillionPeople": null
+    },
+    {
+      "iso2": "MP",
+      "countryName": "Northern Mariana Islands",
+      "rir": "apnic",
+      "prefixCount": 13,
+      "ipv4Count": 3328,
+      "asnCount": 2,
+      "population": 56882,
+      "prefixesPerMillionPeople": 228.5433
+    },
+    {
+      "iso2": "NU",
+      "countryName": "Niue",
+      "rir": "apnic",
+      "prefixCount": 12,
+      "ipv4Count": 3072,
+      "asnCount": 1,
+      "population": 2166,
+      "prefixesPerMillionPeople": 5540.1662
+    },
+    {
+      "iso2": "KP",
+      "countryName": "North Korea",
+      "rir": "apnic",
+      "prefixCount": 9,
+      "ipv4Count": 2304,
+      "asnCount": 1,
+      "population": 25549819,
+      "prefixesPerMillionPeople": 0.3523
+    },
+    {
+      "iso2": "NF",
+      "countryName": "Norfolk Island",
+      "rir": "apnic",
+      "prefixCount": 4,
+      "ipv4Count": 1024,
+      "asnCount": 1,
+      "population": 1828,
+      "prefixesPerMillionPeople": 2188.1838
+    },
+    {
+      "iso2": "PN",
+      "countryName": "Pitcairn",
+      "rir": "apnic",
+      "prefixCount": 4,
+      "ipv4Count": 1024,
+      "asnCount": 0,
+      "population": 46,
+      "prefixesPerMillionPeople": 86956.5217
+    },
+    {
+      "iso2": "SH",
+      "countryName": "Saint Helena",
+      "rir": "arin",
+      "prefixCount": 4,
+      "ipv4Count": 1024,
+      "asnCount": 0,
+      "population": 7460,
+      "prefixesPerMillionPeople": 536.193
+    },
+    {
+      "iso2": "UM",
+      "countryName": "United States Minor Outlying Islands",
+      "rir": "arin",
+      "prefixCount": 4,
+      "ipv4Count": 1024,
+      "asnCount": 0,
+      "population": 0,
+      "prefixesPerMillionPeople": null
+    },
+    {
+      "iso2": "CC",
+      "countryName": "Cocos Islands",
+      "rir": "arin",
+      "prefixCount": 2,
+      "ipv4Count": 512,
+      "asnCount": 0,
+      "population": 628,
+      "prefixesPerMillionPeople": 3184.7134
+    },
+    {
+      "iso2": "GS",
+      "countryName": "South Georgia and the South Sandwich Islands",
+      "rir": "arin",
+      "prefixCount": 2,
+      "ipv4Count": 512,
+      "asnCount": 1,
+      "population": 30,
+      "prefixesPerMillionPeople": 66666.6667
+    },
+    {
+      "iso2": "HM",
+      "countryName": "Heard Island and McDonald Islands",
+      "rir": "arin",
+      "prefixCount": 2,
+      "ipv4Count": 512,
+      "asnCount": 0,
+      "population": 0,
+      "prefixesPerMillionPeople": null
+    },
+    {
+      "iso2": "SJ",
+      "countryName": "Svalbard and Jan Mayen",
+      "rir": "ripe",
+      "prefixCount": 2,
+      "ipv4Count": 512,
+      "asnCount": 0,
+      "population": 2550,
+      "prefixesPerMillionPeople": 784.3137
+    },
+    {
+      "iso2": "CX",
+      "countryName": "Christmas Island",
+      "rir": "apnic",
+      "prefixCount": 1,
+      "ipv4Count": 256,
+      "asnCount": 0,
+      "population": 1500,
+      "prefixesPerMillionPeople": 666.6667
+    }
+  ]
+}

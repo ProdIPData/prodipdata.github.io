@@ -1,0 +1,648 @@
+{
+  "snapshotMonth": "2026-12",
+  "generatedUtc": "2026-12-04T08:42:14Z",
+  "source": "ProdIP Parquet pipeline (GOLD + ASN dimension)",
+  "biggestASNs": [
+    {
+      "asnId": 749,
+      "asnName": "AS749",
+      "asnType": "government",
+      "countryIso": "US",
+      "countryName": "United States",
+      "rir": "arin",
+      "prefixCount": 867472,
+      "ipv4Count": 222072832,
+      "rank": 1
+    },
+    {
+      "asnId": 16509,
+      "asnName": "AS16509",
+      "asnType": "hosting",
+      "countryIso": "US",
+      "countryName": "United States",
+      "rir": "arin",
+      "prefixCount": 618902,
+      "ipv4Count": 158438912,
+      "rank": 2
+    },
+    {
+      "asnId": 4134,
+      "asnName": "AS4134",
+      "asnType": "isp",
+      "countryIso": "CN",
+      "countryName": "China",
+      "rir": "apnic",
+      "prefixCount": 386996,
+      "ipv4Count": 99070976,
+      "rank": 3
+    },
+    {
+      "asnId": 7018,
+      "asnName": "AS7018",
+      "asnType": "isp",
+      "countryIso": "US",
+      "countryName": "United States",
+      "rir": "arin",
+      "prefixCount": 355358,
+      "ipv4Count": 90971648,
+      "rank": 4
+    },
+    {
+      "asnId": 8075,
+      "asnName": "AS8075",
+      "asnType": "hosting",
+      "countryIso": "US",
+      "countryName": "United States",
+      "rir": "arin",
+      "prefixCount": 322517,
+      "ipv4Count": 82564352,
+      "rank": 5
+    },
+    {
+      "asnId": 7922,
+      "asnName": "AS7922",
+      "asnType": "isp",
+      "countryIso": "US",
+      "countryName": "United States",
+      "rir": "arin",
+      "prefixCount": 264944,
+      "ipv4Count": 67825664,
+      "rank": 6
+    },
+    {
+      "asnId": 4837,
+      "asnName": "AS4837",
+      "asnType": "isp",
+      "countryIso": "CN",
+      "countryName": "China",
+      "rir": "apnic",
+      "prefixCount": 225045,
+      "ipv4Count": 57611520,
+      "rank": 7
+    },
+    {
+      "asnId": 4766,
+      "asnName": "AS4766",
+      "asnType": "isp",
+      "countryIso": "KR",
+      "countryName": "South Korea",
+      "rir": "apnic",
+      "prefixCount": 181310,
+      "ipv4Count": 46415360,
+      "rank": 8
+    },
+    {
+      "asnId": 17676,
+      "asnName": "AS17676",
+      "asnType": "isp",
+      "countryIso": "JP",
+      "countryName": "Japan",
+      "rir": "apnic",
+      "prefixCount": 170858,
+      "ipv4Count": 43739648,
+      "rank": 9
+    },
+    {
+      "asnId": 701,
+      "asnName": "AS701",
+      "asnType": "isp",
+      "countryIso": "US",
+      "countryName": "United States",
+      "rir": "arin",
+      "prefixCount": 159145,
+      "ipv4Count": 40741120,
+      "rank": 10
+    },
+    {
+      "asnId": 3320,
+      "asnName": "AS3320",
+      "asnType": "isp",
+      "countryIso": "DE",
+      "countryName": "Germany",
+      "rir": "ripe",
+      "prefixCount": 133799,
+      "ipv4Count": 34252544,
+      "rank": 11
+    },
+    {
+      "asnId": 14618,
+      "asnName": "AS14618",
+      "asnType": "hosting",
+      "countryIso": "US",
+      "countryName": "United States",
+      "rir": "arin",
+      "prefixCount": 129992,
+      "ipv4Count": 33277952,
+      "rank": 12
+    },
+    {
+      "asnId": 721,
+      "asnName": "AS721",
+      "asnType": "government",
+      "countryIso": "US",
+      "countryName": "United States",
+      "rir": "arin",
+      "prefixCount": 114112,
+      "ipv4Count": 29212672,
+      "rank": 13
+    },
+    {
+      "asnId": 4713,
+      "asnName": "AS4713",
+      "asnType": "isp",
+      "countryIso": "JP",
+      "countryName": "Japan",
+      "rir": "apnic",
+      "prefixCount": 111826,
+      "ipv4Count": 28627456,
+      "rank": 14
+    },
+    {
+      "asnId": 3356,
+      "asnName": "AS3356",
+      "asnType": "isp",
+      "countryIso": "US",
+      "countryName": "United States",
+      "rir": "arin",
+      "prefixCount": 109339,
+      "ipv4Count": 27990784,
+      "rank": 15
+    },
+    {
+      "asnId": 174,
+      "asnName": "AS174",
+      "asnType": "isp",
+      "countryIso": "US",
+      "countryName": "United States",
+      "rir": "arin",
+      "prefixCount": 94386,
+      "ipv4Count": 24162816,
+      "rank": 16
+    },
+    {
+      "asnId": 396982,
+      "asnName": "AS396982",
+      "asnType": "hosting",
+      "countryIso": "US",
+      "countryName": "United States",
+      "rir": "arin",
+      "prefixCount": 86127,
+      "ipv4Count": 22048512,
+      "rank": 17
+    },
+    {
+      "asnId": 3215,
+      "asnName": "AS3215",
+      "asnType": "isp",
+      "countryIso": "FR",
+      "countryName": "France",
+      "rir": "ripe",
+      "prefixCount": 80912,
+      "ipv4Count": 20713472,
+      "rank": 18
+    },
+    {
+      "asnId": 3269,
+      "asnName": "AS3269",
+      "asnType": "isp",
+      "countryIso": "IT",
+      "countryName": "Italy",
+      "rir": "ripe",
+      "prefixCount": 79492,
+      "ipv4Count": 20349952,
+      "rank": 19
+    },
+    {
+      "asnId": 6167,
+      "asnName": "AS6167",
+      "asnType": "isp",
+      "countryIso": "US",
+      "countryName": "United States",
+      "rir": "arin",
+      "prefixCount": 71574,
+      "ipv4Count": 18322944,
+      "rank": 20
+    },
+    {
+      "asnId": 2516,
+      "asnName": "AS2516",
+      "asnType": "isp",
+      "countryIso": "JP",
+      "countryName": "Japan",
+      "rir": "apnic",
+      "prefixCount": 70608,
+      "ipv4Count": 18075648,
+      "rank": 21
+    },
+    {
+      "asnId": 9808,
+      "asnName": "AS9808",
+      "asnType": "isp",
+      "countryIso": "CN",
+      "countryName": "China",
+      "rir": "apnic",
+      "prefixCount": 67587,
+      "ipv4Count": 17302272,
+      "rank": 22
+    },
+    {
+      "asnId": 37963,
+      "asnName": "AS37963",
+      "asnType": "hosting",
+      "countryIso": "CN",
+      "countryName": "China",
+      "rir": "apnic",
+      "prefixCount": 67539,
+      "ipv4Count": 17289984,
+      "rank": 23
+    },
+    {
+      "asnId": 4538,
+      "asnName": "AS4538",
+      "asnType": "education",
+      "countryIso": "CN",
+      "countryName": "China",
+      "rir": "apnic",
+      "prefixCount": 66512,
+      "ipv4Count": 17027072,
+      "rank": 24
+    },
+    {
+      "asnId": 714,
+      "asnName": "AS714",
+      "asnType": "hosting",
+      "countryIso": "US",
+      "countryName": "United States",
+      "rir": "arin",
+      "prefixCount": 66091,
+      "ipv4Count": 16919296,
+      "rank": 25
+    }
+  ],
+  "smallestASNs": [
+    {
+      "asnId": 69,
+      "asnName": "AS69",
+      "asnType": "business",
+      "countryIso": "US",
+      "countryName": "United States",
+      "rir": "arin",
+      "prefixCount": 1,
+      "ipv4Count": 256,
+      "rank": 1
+    },
+    {
+      "asnId": 86,
+      "asnName": "AS86",
+      "asnType": "business",
+      "countryIso": "US",
+      "countryName": "United States",
+      "rir": "arin",
+      "prefixCount": 1,
+      "ipv4Count": 256,
+      "rank": 2
+    },
+    {
+      "asnId": 93,
+      "asnName": "AS93",
+      "asnType": "business",
+      "countryIso": "US",
+      "countryName": "United States",
+      "rir": "arin",
+      "prefixCount": 1,
+      "ipv4Count": 256,
+      "rank": 3
+    },
+    {
+      "asnId": 126,
+      "asnName": "AS126",
+      "asnType": "government",
+      "countryIso": "US",
+      "countryName": "United States",
+      "rir": "arin",
+      "prefixCount": 1,
+      "ipv4Count": 256,
+      "rank": 4
+    },
+    {
+      "asnId": 313,
+      "asnName": "AS313",
+      "asnType": "government",
+      "countryIso": "US",
+      "countryName": "United States",
+      "rir": "arin",
+      "prefixCount": 1,
+      "ipv4Count": 256,
+      "rank": 5
+    },
+    {
+      "asnId": 363,
+      "asnName": "AS363",
+      "asnType": "government",
+      "countryIso": "US",
+      "countryName": "United States",
+      "rir": "arin",
+      "prefixCount": 1,
+      "ipv4Count": 256,
+      "rank": 6
+    },
+    {
+      "asnId": 384,
+      "asnName": "AS384",
+      "asnType": "government",
+      "countryIso": "US",
+      "countryName": "United States",
+      "rir": "arin",
+      "prefixCount": 1,
+      "ipv4Count": 256,
+      "rank": 7
+    },
+    {
+      "asnId": 405,
+      "asnName": "AS405",
+      "asnType": "government",
+      "countryIso": "US",
+      "countryName": "United States",
+      "rir": "arin",
+      "prefixCount": 1,
+      "ipv4Count": 256,
+      "rank": 8
+    },
+    {
+      "asnId": 408,
+      "asnName": "AS408",
+      "asnType": "government",
+      "countryIso": "US",
+      "countryName": "United States",
+      "rir": "arin",
+      "prefixCount": 1,
+      "ipv4Count": 256,
+      "rank": 9
+    },
+    {
+      "asnId": 461,
+      "asnName": "AS461",
+      "asnType": "government",
+      "countryIso": "US",
+      "countryName": "United States",
+      "rir": "arin",
+      "prefixCount": 1,
+      "ipv4Count": 256,
+      "rank": 10
+    },
+    {
+      "asnId": 463,
+      "asnName": "AS463",
+      "asnType": "government",
+      "countryIso": "US",
+      "countryName": "United States",
+      "rir": "arin",
+      "prefixCount": 1,
+      "ipv4Count": 256,
+      "rank": 11
+    },
+    {
+      "asnId": 511,
+      "asnName": "AS511",
+      "asnType": "business",
+      "countryIso": "US",
+      "countryName": "United States",
+      "rir": "arin",
+      "prefixCount": 1,
+      "ipv4Count": 256,
+      "rank": 12
+    },
+    {
+      "asnId": 547,
+      "asnName": "AS547",
+      "asnType": "business",
+      "countryIso": "US",
+      "countryName": "United States",
+      "rir": "arin",
+      "prefixCount": 1,
+      "ipv4Count": 256,
+      "rank": 13
+    },
+    {
+      "asnId": 567,
+      "asnName": "AS567",
+      "asnType": "business",
+      "countryIso": "US",
+      "countryName": "United States",
+      "rir": "arin",
+      "prefixCount": 1,
+      "ipv4Count": 256,
+      "rank": 14
+    },
+    {
+      "asnId": 603,
+      "asnName": "AS603",
+      "asnType": "business",
+      "countryIso": "US",
+      "countryName": "United States",
+      "rir": "arin",
+      "prefixCount": 1,
+      "ipv4Count": 256,
+      "rank": 15
+    },
+    {
+      "asnId": 607,
+      "asnName": "AS607",
+      "asnType": "business",
+      "countryIso": "US",
+      "countryName": "United States",
+      "rir": "arin",
+      "prefixCount": 1,
+      "ipv4Count": 256,
+      "rank": 16
+    },
+    {
+      "asnId": 656,
+      "asnName": "AS656",
+      "asnType": "government",
+      "countryIso": "US",
+      "countryName": "United States",
+      "rir": "arin",
+      "prefixCount": 1,
+      "ipv4Count": 256,
+      "rank": 17
+    },
+    {
+      "asnId": 670,
+      "asnName": "AS670",
+      "asnType": "government",
+      "countryIso": "US",
+      "countryName": "United States",
+      "rir": "arin",
+      "prefixCount": 1,
+      "ipv4Count": 256,
+      "rank": 18
+    },
+    {
+      "asnId": 672,
+      "asnName": "AS672",
+      "asnType": "government",
+      "countryIso": "US",
+      "countryName": "United States",
+      "rir": "arin",
+      "prefixCount": 1,
+      "ipv4Count": 256,
+      "rank": 19
+    },
+    {
+      "asnId": 673,
+      "asnName": "AS673",
+      "asnType": "government",
+      "countryIso": "US",
+      "countryName": "United States",
+      "rir": "arin",
+      "prefixCount": 1,
+      "ipv4Count": 256,
+      "rank": 20
+    },
+    {
+      "asnId": 763,
+      "asnName": "AS763",
+      "asnType": "business",
+      "countryIso": "US",
+      "countryName": "United States",
+      "rir": "arin",
+      "prefixCount": 1,
+      "ipv4Count": 256,
+      "rank": 21
+    },
+    {
+      "asnId": 836,
+      "asnName": "AS836",
+      "asnType": "business",
+      "countryIso": "US",
+      "countryName": "United States",
+      "rir": "arin",
+      "prefixCount": 1,
+      "ipv4Count": 256,
+      "rank": 22
+    },
+    {
+      "asnId": 843,
+      "asnName": "AS843",
+      "asnType": "business",
+      "countryIso": "US",
+      "countryName": "United States",
+      "rir": "arin",
+      "prefixCount": 1,
+      "ipv4Count": 256,
+      "rank": 23
+    },
+    {
+      "asnId": 846,
+      "asnName": "AS846",
+      "asnType": "business",
+      "countryIso": "US",
+      "countryName": "United States",
+      "rir": "arin",
+      "prefixCount": 1,
+      "ipv4Count": 256,
+      "rank": 24
+    },
+    {
+      "asnId": 850,
+      "asnName": "AS850",
+      "asnType": "business",
+      "countryIso": "US",
+      "countryName": "United States",
+      "rir": "arin",
+      "prefixCount": 1,
+      "ipv4Count": 256,
+      "rank": 25
+    }
+  ],
+  "topByType": [
+    {
+      "asnType": "government",
+      "asnId": 749,
+      "asnName": "AS749",
+      "countryIso": "US",
+      "rir": "arin",
+      "prefixCount": 867472,
+      "ipv4Count": 222072832,
+      "rank": 1
+    },
+    {
+      "asnType": "hosting",
+      "asnId": 16509,
+      "asnName": "AS16509",
+      "countryIso": "US",
+      "rir": "arin",
+      "prefixCount": 618902,
+      "ipv4Count": 158438912,
+      "rank": 2
+    },
+    {
+      "asnType": "isp",
+      "asnId": 4134,
+      "asnName": "AS4134",
+      "countryIso": "CN",
+      "rir": "apnic",
+      "prefixCount": 386996,
+      "ipv4Count": 99070976,
+      "rank": 3
+    },
+    {
+      "asnType": "education",
+      "asnId": 4538,
+      "asnName": "AS4538",
+      "countryIso": "CN",
+      "rir": "apnic",
+      "prefixCount": 66512,
+      "ipv4Count": 17027072,
+      "rank": 4
+    },
+    {
+      "asnType": "business",
+      "asnId": 6253,
+      "asnName": "AS6253",
+      "countryIso": "US",
+      "rir": "arin",
+      "prefixCount": 24820,
+      "ipv4Count": 6353920,
+      "rank": 5
+    }
+  ],
+  "topByRIR": [
+    {
+      "rir": "arin",
+      "asnCount": 24409,
+      "prefixCount": 6441201,
+      "ipv4Count": 1648947456,
+      "rank": 1
+    },
+    {
+      "rir": "apnic",
+      "asnCount": 17039,
+      "prefixCount": 3487521,
+      "ipv4Count": 892805376,
+      "rank": 2
+    },
+    {
+      "rir": "ripe",
+      "asnCount": 32892,
+      "prefixCount": 3350017,
+      "ipv4Count": 857604352,
+      "rank": 3
+    },
+    {
+      "rir": "lacnic",
+      "asnCount": 11067,
+      "prefixCount": 709572,
+      "ipv4Count": 181650432,
+      "rank": 4
+    },
+    {
+      "rir": "afrinic",
+      "asnCount": 2968,
+      "prefixCount": 473634,
+      "ipv4Count": 121250304,
+      "rank": 5
+    }
+  ]
+}

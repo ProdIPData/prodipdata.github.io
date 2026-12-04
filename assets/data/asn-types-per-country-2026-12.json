@@ -1,0 +1,2417 @@
+{
+  "snapshotMonth": "2026-12",
+  "generatedUtc": "2026-12-04T08:42:14Z",
+  "source": "ProdIP Parquet pipeline (GOLD + ASN dimension)",
+  "items": [
+    {
+      "iso2": "US",
+      "countryName": "United States",
+      "business": 14210,
+      "education": 608,
+      "hosting": 962,
+      "isp": 2078,
+      "government": 1425,
+      "total": 19283
+    },
+    {
+      "iso2": "BR",
+      "countryName": "Brazil",
+      "business": 2443,
+      "education": 35,
+      "hosting": 174,
+      "isp": 5229,
+      "government": 161,
+      "total": 8042
+    },
+    {
+      "iso2": "RU",
+      "countryName": "Russia",
+      "business": 3343,
+      "education": 14,
+      "hosting": 154,
+      "isp": 1420,
+      "government": 109,
+      "total": 5040
+    },
+    {
+      "iso2": "IN",
+      "countryName": "India",
+      "business": 2068,
+      "education": 13,
+      "hosting": 78,
+      "isp": 941,
+      "government": 40,
+      "total": 3140
+    },
+    {
+      "iso2": "ID",
+      "countryName": "Indonesia",
+      "business": 1429,
+      "education": 55,
+      "hosting": 152,
+      "isp": 1316,
+      "government": 158,
+      "total": 3110
+    },
+    {
+      "iso2": "DE",
+      "countryName": "Germany",
+      "business": 1609,
+      "education": 63,
+      "hosting": 262,
+      "isp": 410,
+      "government": 65,
+      "total": 2409
+    },
+    {
+      "iso2": "GB",
+      "countryName": "United Kingdom",
+      "business": 1347,
+      "education": 44,
+      "hosting": 281,
+      "isp": 467,
+      "government": 57,
+      "total": 2196
+    },
+    {
+      "iso2": "PL",
+      "countryName": "Poland",
+      "business": 1277,
+      "education": 20,
+      "hosting": 77,
+      "isp": 668,
+      "government": 104,
+      "total": 2146
+    },
+    {
+      "iso2": "AU",
+      "countryName": "Australia",
+      "business": 1261,
+      "education": 36,
+      "hosting": 84,
+      "isp": 269,
+      "government": 105,
+      "total": 1755
+    },
+    {
+      "iso2": "CA",
+      "countryName": "Canada",
+      "business": 1025,
+      "education": 63,
+      "hosting": 108,
+      "isp": 324,
+      "government": 122,
+      "total": 1642
+    },
+    {
+      "iso2": "BD",
+      "countryName": "Bangladesh",
+      "business": 1040,
+      "education": 11,
+      "hosting": 26,
+      "isp": 484,
+      "government": 37,
+      "total": 1598
+    },
+    {
+      "iso2": "UA",
+      "countryName": "Ukraine",
+      "business": 936,
+      "education": 9,
+      "hosting": 40,
+      "isp": 557,
+      "government": 43,
+      "total": 1585
+    },
+    {
+      "iso2": "FR",
+      "countryName": "France",
+      "business": 970,
+      "education": 14,
+      "hosting": 136,
+      "isp": 273,
+      "government": 35,
+      "total": 1428
+    },
+    {
+      "iso2": "IT",
+      "countryName": "Italy",
+      "business": 634,
+      "education": 12,
+      "hosting": 59,
+      "isp": 371,
+      "government": 34,
+      "total": 1110
+    },
+    {
+      "iso2": "AR",
+      "countryName": "Argentina",
+      "business": 590,
+      "education": 26,
+      "hosting": 23,
+      "isp": 413,
+      "government": 48,
+      "total": 1100
+    },
+    {
+      "iso2": "NL",
+      "countryName": "The Netherlands",
+      "business": 634,
+      "education": 47,
+      "hosting": 183,
+      "isp": 180,
+      "government": 38,
+      "total": 1082
+    },
+    {
+      "iso2": "ES",
+      "countryName": "Spain",
+      "business": 654,
+      "education": 7,
+      "hosting": 64,
+      "isp": 207,
+      "government": 33,
+      "total": 965
+    },
+    {
+      "iso2": "RO",
+      "countryName": "Romania",
+      "business": 770,
+      "education": 5,
+      "hosting": 44,
+      "isp": 109,
+      "government": 21,
+      "total": 949
+    },
+    {
+      "iso2": "TR",
+      "countryName": "Turkey",
+      "business": 700,
+      "education": 11,
+      "hosting": 86,
+      "isp": 101,
+      "government": 19,
+      "total": 917
+    },
+    {
+      "iso2": "KR",
+      "countryName": "South Korea",
+      "business": 690,
+      "education": 6,
+      "hosting": 19,
+      "isp": 113,
+      "government": 41,
+      "total": 869
+    },
+    {
+      "iso2": "HK",
+      "countryName": "Hong Kong",
+      "business": 563,
+      "education": 13,
+      "hosting": 67,
+      "isp": 149,
+      "government": 13,
+      "total": 805
+    },
+    {
+      "iso2": "CH",
+      "countryName": "Switzerland",
+      "business": 568,
+      "education": 20,
+      "hosting": 69,
+      "isp": 98,
+      "government": 20,
+      "total": 775
+    },
+    {
+      "iso2": "JP",
+      "countryName": "Japan",
+      "business": 394,
+      "education": 40,
+      "hosting": 63,
+      "isp": 245,
+      "government": 12,
+      "total": 754
+    },
+    {
+      "iso2": "BG",
+      "countryName": "Bulgaria",
+      "business": 444,
+      "education": 3,
+      "hosting": 34,
+      "isp": 192,
+      "government": 20,
+      "total": 693
+    },
+    {
+      "iso2": "ZA",
+      "countryName": "South Africa",
+      "business": 283,
+      "education": 2,
+      "hosting": 30,
+      "isp": 347,
+      "government": 5,
+      "total": 667
+    },
+    {
+      "iso2": "CN",
+      "countryName": "China",
+      "business": 418,
+      "education": 37,
+      "hosting": 47,
+      "isp": 147,
+      "government": 14,
+      "total": 663
+    },
+    {
+      "iso2": "SE",
+      "countryName": "Sweden",
+      "business": 414,
+      "education": 9,
+      "hosting": 50,
+      "isp": 98,
+      "government": 67,
+      "total": 638
+    },
+    {
+      "iso2": "AT",
+      "countryName": "Austria",
+      "business": 458,
+      "education": 10,
+      "hosting": 32,
+      "isp": 96,
+      "government": 35,
+      "total": 631
+    },
+    {
+      "iso2": "IR",
+      "countryName": "Iran",
+      "business": 511,
+      "education": 6,
+      "hosting": 36,
+      "isp": 39,
+      "government": 20,
+      "total": 612
+    },
+    {
+      "iso2": "CZ",
+      "countryName": "Czechia",
+      "business": 365,
+      "education": 5,
+      "hosting": 40,
+      "isp": 152,
+      "government": 24,
+      "total": 586
+    },
+    {
+      "iso2": "VN",
+      "countryName": "Vietnam",
+      "business": 443,
+      "education": 3,
+      "hosting": 39,
+      "isp": 33,
+      "government": 59,
+      "total": 577
+    },
+    {
+      "iso2": "MX",
+      "countryName": "Mexico",
+      "business": 334,
+      "education": 9,
+      "hosting": 9,
+      "isp": 133,
+      "government": 20,
+      "total": 505
+    },
+    {
+      "iso2": "PH",
+      "countryName": "Philippines",
+      "business": 258,
+      "education": 4,
+      "hosting": 12,
+      "isp": 210,
+      "government": 8,
+      "total": 492
+    },
+    {
+      "iso2": "SG",
+      "countryName": "Singapore",
+      "business": 333,
+      "education": 11,
+      "hosting": 54,
+      "isp": 66,
+      "government": 12,
+      "total": 476
+    },
+    {
+      "iso2": "TH",
+      "countryName": "Thailand",
+      "business": 334,
+      "education": 12,
+      "hosting": 20,
+      "isp": 61,
+      "government": 45,
+      "total": 472
+    },
+    {
+      "iso2": "NZ",
+      "countryName": "New Zealand",
+      "business": 268,
+      "education": 12,
+      "hosting": 27,
+      "isp": 98,
+      "government": 26,
+      "total": 431
+    },
+    {
+      "iso2": "CO",
+      "countryName": "Colombia",
+      "business": 170,
+      "education": 8,
+      "hosting": 49,
+      "isp": 132,
+      "government": 12,
+      "total": 371
+    },
+    {
+      "iso2": "DK",
+      "countryName": "Denmark",
+      "business": 219,
+      "education": 3,
+      "hosting": 33,
+      "isp": 49,
+      "government": 35,
+      "total": 339
+    },
+    {
+      "iso2": "IL",
+      "countryName": "Israel",
+      "business": 260,
+      "education": 6,
+      "hosting": 16,
+      "isp": 47,
+      "government": 9,
+      "total": 338
+    },
+    {
+      "iso2": "CL",
+      "countryName": "Chile",
+      "business": 166,
+      "education": 6,
+      "hosting": 16,
+      "isp": 137,
+      "government": 9,
+      "total": 334
+    },
+    {
+      "iso2": "PK",
+      "countryName": "Pakistan",
+      "business": 182,
+      "education": 3,
+      "hosting": 8,
+      "isp": 125,
+      "government": 7,
+      "total": 325
+    },
+    {
+      "iso2": "FI",
+      "countryName": "Finland",
+      "business": 192,
+      "education": 5,
+      "hosting": 30,
+      "isp": 48,
+      "government": 14,
+      "total": 289
+    },
+    {
+      "iso2": "NO",
+      "countryName": "Norway",
+      "business": 186,
+      "education": 5,
+      "hosting": 16,
+      "isp": 57,
+      "government": 25,
+      "total": 289
+    },
+    {
+      "iso2": "BE",
+      "countryName": "Belgium",
+      "business": 200,
+      "education": 5,
+      "hosting": 28,
+      "isp": 39,
+      "government": 10,
+      "total": 282
+    },
+    {
+      "iso2": "MY",
+      "countryName": "Malaysia",
+      "business": 165,
+      "education": 6,
+      "hosting": 30,
+      "isp": 67,
+      "government": 3,
+      "total": 271
+    },
+    {
+      "iso2": "SI",
+      "countryName": "Slovenia",
+      "business": 228,
+      "education": 3,
+      "hosting": 11,
+      "isp": 19,
+      "government": 10,
+      "total": 271
+    },
+    {
+      "iso2": "LV",
+      "countryName": "Latvia",
+      "business": 186,
+      "education": 2,
+      "hosting": 15,
+      "isp": 45,
+      "government": 18,
+      "total": 266
+    },
+    {
+      "iso2": "TW",
+      "countryName": "Taiwan",
+      "business": 163,
+      "education": 16,
+      "hosting": 24,
+      "isp": 59,
+      "government": 1,
+      "total": 263
+    },
+    {
+      "iso2": "HU",
+      "countryName": "Hungary",
+      "business": 160,
+      "education": 3,
+      "hosting": 19,
+      "isp": 57,
+      "government": 3,
+      "total": 242
+    },
+    {
+      "iso2": "KE",
+      "countryName": "Kenya",
+      "business": 125,
+      "education": 2,
+      "hosting": 10,
+      "isp": 95,
+      "government": 7,
+      "total": 239
+    },
+    {
+      "iso2": "NG",
+      "countryName": "Nigeria",
+      "business": 156,
+      "education": 11,
+      "hosting": 3,
+      "isp": 59,
+      "government": 8,
+      "total": 237
+    },
+    {
+      "iso2": "KZ",
+      "countryName": "Kazakhstan",
+      "business": 148,
+      "education": 1,
+      "hosting": 24,
+      "isp": 55,
+      "government": 4,
+      "total": 232
+    },
+    {
+      "iso2": "GR",
+      "countryName": "Greece",
+      "business": 148,
+      "education": 8,
+      "hosting": 14,
+      "isp": 54,
+      "government": 5,
+      "total": 229
+    },
+    {
+      "iso2": "EC",
+      "countryName": "Ecuador",
+      "business": 130,
+      "education": 1,
+      "hosting": 3,
+      "isp": 85,
+      "government": 2,
+      "total": 221
+    },
+    {
+      "iso2": "VE",
+      "countryName": "Venezuela",
+      "business": 96,
+      "education": 2,
+      "hosting": 3,
+      "isp": 109,
+      "government": 5,
+      "total": 215
+    },
+    {
+      "iso2": "IE",
+      "countryName": "Ireland",
+      "business": 121,
+      "education": 7,
+      "hosting": 14,
+      "isp": 59,
+      "government": 6,
+      "total": 207
+    },
+    {
+      "iso2": "DO",
+      "countryName": "Dominican Republic",
+      "business": 82,
+      "education": 0,
+      "hosting": 1,
+      "isp": 116,
+      "government": 2,
+      "total": 201
+    },
+    {
+      "iso2": "SK",
+      "countryName": "Slovakia",
+      "business": 119,
+      "education": 1,
+      "hosting": 9,
+      "isp": 64,
+      "government": 0,
+      "total": 193
+    },
+    {
+      "iso2": "EE",
+      "countryName": "Estonia",
+      "business": 129,
+      "education": 2,
+      "hosting": 21,
+      "isp": 28,
+      "government": 9,
+      "total": 189
+    },
+    {
+      "iso2": "PE",
+      "countryName": "Peru",
+      "business": 92,
+      "education": 0,
+      "hosting": 2,
+      "isp": 91,
+      "government": 0,
+      "total": 185
+    },
+    {
+      "iso2": "LT",
+      "countryName": "Lithuania",
+      "business": 107,
+      "education": 3,
+      "hosting": 21,
+      "isp": 46,
+      "government": 4,
+      "total": 181
+    },
+    {
+      "iso2": "AE",
+      "countryName": "United Arab Emirates",
+      "business": 123,
+      "education": 3,
+      "hosting": 20,
+      "isp": 19,
+      "government": 4,
+      "total": 169
+    },
+    {
+      "iso2": "RS",
+      "countryName": "Serbia",
+      "business": 129,
+      "education": 2,
+      "hosting": 9,
+      "isp": 23,
+      "government": 6,
+      "total": 169
+    },
+    {
+      "iso2": "SA",
+      "countryName": "Saudi Arabia",
+      "business": 120,
+      "education": 1,
+      "hosting": 9,
+      "isp": 20,
+      "government": 19,
+      "total": 169
+    },
+    {
+      "iso2": "GE",
+      "countryName": "Georgia",
+      "business": 112,
+      "education": 1,
+      "hosting": 9,
+      "isp": 23,
+      "government": 14,
+      "total": 159
+    },
+    {
+      "iso2": "NP",
+      "countryName": "Nepal",
+      "business": 99,
+      "education": 2,
+      "hosting": 1,
+      "isp": 45,
+      "government": 7,
+      "total": 154
+    },
+    {
+      "iso2": "LB",
+      "countryName": "Lebanon",
+      "business": 98,
+      "education": 0,
+      "hosting": 1,
+      "isp": 53,
+      "government": 1,
+      "total": 153
+    },
+    {
+      "iso2": "HR",
+      "countryName": "Croatia",
+      "business": 110,
+      "education": 2,
+      "hosting": 9,
+      "isp": 23,
+      "government": 8,
+      "total": 152
+    },
+    {
+      "iso2": "IQ",
+      "countryName": "Iraq",
+      "business": 80,
+      "education": 0,
+      "hosting": 3,
+      "isp": 65,
+      "government": 4,
+      "total": 152
+    },
+    {
+      "iso2": "CY",
+      "countryName": "Cyprus",
+      "business": 109,
+      "education": 1,
+      "hosting": 17,
+      "isp": 16,
+      "government": 3,
+      "total": 146
+    },
+    {
+      "iso2": "AM",
+      "countryName": "Armenia",
+      "business": 85,
+      "education": 0,
+      "hosting": 4,
+      "isp": 46,
+      "government": 3,
+      "total": 138
+    },
+    {
+      "iso2": "MM",
+      "countryName": "Myanmar",
+      "business": 71,
+      "education": 1,
+      "hosting": 2,
+      "isp": 59,
+      "government": 3,
+      "total": 136
+    },
+    {
+      "iso2": "MD",
+      "countryName": "Moldova",
+      "business": 105,
+      "education": 1,
+      "hosting": 9,
+      "isp": 19,
+      "government": 1,
+      "total": 135
+    },
+    {
+      "iso2": "PT",
+      "countryName": "Portugal",
+      "business": 77,
+      "education": 5,
+      "hosting": 10,
+      "isp": 27,
+      "government": 10,
+      "total": 129
+    },
+    {
+      "iso2": "AL",
+      "countryName": "Albania",
+      "business": 81,
+      "education": 1,
+      "hosting": 3,
+      "isp": 37,
+      "government": 5,
+      "total": 127
+    },
+    {
+      "iso2": "UZ",
+      "countryName": "Uzbekistan",
+      "business": 78,
+      "education": 0,
+      "hosting": 8,
+      "isp": 32,
+      "government": 0,
+      "total": 118
+    },
+    {
+      "iso2": "TZ",
+      "countryName": "Tanzania",
+      "business": 56,
+      "education": 3,
+      "hosting": 1,
+      "isp": 34,
+      "government": 15,
+      "total": 109
+    },
+    {
+      "iso2": "BY",
+      "countryName": "Belarus",
+      "business": 70,
+      "education": 0,
+      "hosting": 7,
+      "isp": 29,
+      "government": 2,
+      "total": 108
+    },
+    {
+      "iso2": "AZ",
+      "countryName": "Azerbaijan",
+      "business": 65,
+      "education": 1,
+      "hosting": 1,
+      "isp": 38,
+      "government": 1,
+      "total": 106
+    },
+    {
+      "iso2": "LU",
+      "countryName": "Luxembourg",
+      "business": 67,
+      "education": 1,
+      "hosting": 11,
+      "isp": 22,
+      "government": 5,
+      "total": 106
+    },
+    {
+      "iso2": "PR",
+      "countryName": "Puerto Rico",
+      "business": 59,
+      "education": 1,
+      "hosting": 2,
+      "isp": 36,
+      "government": 3,
+      "total": 101
+    },
+    {
+      "iso2": "KH",
+      "countryName": "Cambodia",
+      "business": 51,
+      "education": 0,
+      "hosting": 6,
+      "isp": 38,
+      "government": 5,
+      "total": 100
+    },
+    {
+      "iso2": "GH",
+      "countryName": "Ghana",
+      "business": 60,
+      "education": 15,
+      "hosting": 0,
+      "isp": 20,
+      "government": 4,
+      "total": 99
+    },
+    {
+      "iso2": "PA",
+      "countryName": "Panama",
+      "business": 67,
+      "education": 2,
+      "hosting": 3,
+      "isp": 20,
+      "government": 6,
+      "total": 98
+    },
+    {
+      "iso2": "PY",
+      "countryName": "Paraguay",
+      "business": 46,
+      "education": 0,
+      "hosting": 1,
+      "isp": 46,
+      "government": 5,
+      "total": 98
+    },
+    {
+      "iso2": "HN",
+      "countryName": "Honduras",
+      "business": 61,
+      "education": 0,
+      "hosting": 3,
+      "isp": 28,
+      "government": 2,
+      "total": 94
+    },
+    {
+      "iso2": "CR",
+      "countryName": "Costa Rica",
+      "business": 39,
+      "education": 1,
+      "hosting": 4,
+      "isp": 34,
+      "government": 6,
+      "total": 84
+    },
+    {
+      "iso2": "KW",
+      "countryName": "Kuwait",
+      "business": 55,
+      "education": 1,
+      "hosting": 1,
+      "isp": 10,
+      "government": 11,
+      "total": 78
+    },
+    {
+      "iso2": "EG",
+      "countryName": "Egypt",
+      "business": 52,
+      "education": 1,
+      "hosting": 3,
+      "isp": 11,
+      "government": 6,
+      "total": 73
+    },
+    {
+      "iso2": "IS",
+      "countryName": "Iceland",
+      "business": 40,
+      "education": 1,
+      "hosting": 10,
+      "isp": 17,
+      "government": 3,
+      "total": 71
+    },
+    {
+      "iso2": "AO",
+      "countryName": "Angola",
+      "business": 44,
+      "education": 0,
+      "hosting": 1,
+      "isp": 20,
+      "government": 3,
+      "total": 68
+    },
+    {
+      "iso2": "GT",
+      "countryName": "Guatemala",
+      "business": 34,
+      "education": 1,
+      "hosting": 1,
+      "isp": 27,
+      "government": 3,
+      "total": 66
+    },
+    {
+      "iso2": "KG",
+      "countryName": "Kyrgyzstan",
+      "business": 44,
+      "education": 0,
+      "hosting": 1,
+      "isp": 17,
+      "government": 3,
+      "total": 65
+    },
+    {
+      "iso2": "AF",
+      "countryName": "Afghanistan",
+      "business": 36,
+      "education": 0,
+      "hosting": 0,
+      "isp": 27,
+      "government": 1,
+      "total": 64
+    },
+    {
+      "iso2": "SC",
+      "countryName": "Seychelles",
+      "business": 45,
+      "education": 1,
+      "hosting": 9,
+      "isp": 8,
+      "government": 1,
+      "total": 64
+    },
+    {
+      "iso2": "MK",
+      "countryName": "North Macedonia",
+      "business": 44,
+      "education": 1,
+      "hosting": 1,
+      "isp": 14,
+      "government": 2,
+      "total": 62
+    },
+    {
+      "iso2": "EU",
+      "countryName": null,
+      "business": 48,
+      "education": 3,
+      "hosting": 4,
+      "isp": 3,
+      "government": 2,
+      "total": 60
+    },
+    {
+      "iso2": "PS",
+      "countryName": "Palestinian Territory",
+      "business": 35,
+      "education": 0,
+      "hosting": 1,
+      "isp": 22,
+      "government": 1,
+      "total": 59
+    },
+    {
+      "iso2": "BO",
+      "countryName": "Bolivia",
+      "business": 35,
+      "education": 0,
+      "hosting": 2,
+      "isp": 14,
+      "government": 7,
+      "total": 58
+    },
+    {
+      "iso2": "MN",
+      "countryName": "Mongolia",
+      "business": 37,
+      "education": 2,
+      "hosting": 0,
+      "isp": 14,
+      "government": 2,
+      "total": 55
+    },
+    {
+      "iso2": "UG",
+      "countryName": "Uganda",
+      "business": 30,
+      "education": 2,
+      "hosting": 1,
+      "isp": 16,
+      "government": 6,
+      "total": 55
+    },
+    {
+      "iso2": "JO",
+      "countryName": "Jordan",
+      "business": 36,
+      "education": 0,
+      "hosting": 2,
+      "isp": 9,
+      "government": 3,
+      "total": 50
+    },
+    {
+      "iso2": "BA",
+      "countryName": "Bosnia and Herzegovina",
+      "business": 30,
+      "education": 1,
+      "hosting": 3,
+      "isp": 12,
+      "government": 1,
+      "total": 47
+    },
+    {
+      "iso2": "MU",
+      "countryName": "Mauritius",
+      "business": 30,
+      "education": 0,
+      "hosting": 2,
+      "isp": 12,
+      "government": 1,
+      "total": 45
+    },
+    {
+      "iso2": "MT",
+      "countryName": "Malta",
+      "business": 33,
+      "education": 0,
+      "hosting": 1,
+      "isp": 7,
+      "government": 2,
+      "total": 43
+    },
+    {
+      "iso2": "SV",
+      "countryName": "El Salvador",
+      "business": 29,
+      "education": 1,
+      "hosting": 0,
+      "isp": 9,
+      "government": 1,
+      "total": 40
+    },
+    {
+      "iso2": "CD",
+      "countryName": "Democratic Republic of the Congo",
+      "business": 23,
+      "education": 0,
+      "hosting": 1,
+      "isp": 13,
+      "government": 2,
+      "total": 39
+    },
+    {
+      "iso2": "TJ",
+      "countryName": "Tajikistan",
+      "business": 22,
+      "education": 0,
+      "hosting": 0,
+      "isp": 12,
+      "government": 5,
+      "total": 39
+    },
+    {
+      "iso2": "VG",
+      "countryName": "British Virgin Islands",
+      "business": 27,
+      "education": 0,
+      "hosting": 9,
+      "isp": 3,
+      "government": 0,
+      "total": 39
+    },
+    {
+      "iso2": "UY",
+      "countryName": "Uruguay",
+      "business": 24,
+      "education": 1,
+      "hosting": 1,
+      "isp": 6,
+      "government": 0,
+      "total": 32
+    },
+    {
+      "iso2": "MA",
+      "countryName": "Morocco",
+      "business": 18,
+      "education": 1,
+      "hosting": 3,
+      "isp": 4,
+      "government": 5,
+      "total": 31
+    },
+    {
+      "iso2": "MZ",
+      "countryName": "Mozambique",
+      "business": 16,
+      "education": 2,
+      "hosting": 3,
+      "isp": 10,
+      "government": 0,
+      "total": 31
+    },
+    {
+      "iso2": "BW",
+      "countryName": "Botswana",
+      "business": 16,
+      "education": 1,
+      "hosting": 1,
+      "isp": 11,
+      "government": 1,
+      "total": 30
+    },
+    {
+      "iso2": "BF",
+      "countryName": "Burkina Faso",
+      "business": 18,
+      "education": 0,
+      "hosting": 1,
+      "isp": 9,
+      "government": 1,
+      "total": 29
+    },
+    {
+      "iso2": "LA",
+      "countryName": "Laos",
+      "business": 19,
+      "education": 0,
+      "hosting": 1,
+      "isp": 8,
+      "government": 1,
+      "total": 29
+    },
+    {
+      "iso2": "PG",
+      "countryName": "Papua New Guinea",
+      "business": 21,
+      "education": 0,
+      "hosting": 0,
+      "isp": 8,
+      "government": 0,
+      "total": 29
+    },
+    {
+      "iso2": "BT",
+      "countryName": "Bhutan",
+      "business": 13,
+      "education": 1,
+      "hosting": 1,
+      "isp": 11,
+      "government": 2,
+      "total": 28
+    },
+    {
+      "iso2": "ZW",
+      "countryName": "Zimbabwe",
+      "business": 16,
+      "education": 4,
+      "hosting": 0,
+      "isp": 8,
+      "government": 0,
+      "total": 28
+    },
+    {
+      "iso2": "MW",
+      "countryName": "Malawi",
+      "business": 15,
+      "education": 2,
+      "hosting": 0,
+      "isp": 6,
+      "government": 4,
+      "total": 27
+    },
+    {
+      "iso2": "LI",
+      "countryName": "Liechtenstein",
+      "business": 13,
+      "education": 0,
+      "hosting": 2,
+      "isp": 8,
+      "government": 3,
+      "total": 26
+    },
+    {
+      "iso2": "TN",
+      "countryName": "Tunisia",
+      "business": 15,
+      "education": 0,
+      "hosting": 2,
+      "isp": 8,
+      "government": 1,
+      "total": 26
+    },
+    {
+      "iso2": "LY",
+      "countryName": "Libya",
+      "business": 10,
+      "education": 0,
+      "hosting": 0,
+      "isp": 15,
+      "government": 0,
+      "total": 25
+    },
+    {
+      "iso2": "LK",
+      "countryName": "Sri Lanka",
+      "business": 12,
+      "education": 0,
+      "hosting": 2,
+      "isp": 7,
+      "government": 2,
+      "total": 23
+    },
+    {
+      "iso2": "NI",
+      "countryName": "Nicaragua",
+      "business": 14,
+      "education": 0,
+      "hosting": 0,
+      "isp": 8,
+      "government": 1,
+      "total": 23
+    },
+    {
+      "iso2": "BZ",
+      "countryName": "Belize",
+      "business": 11,
+      "education": 0,
+      "hosting": 2,
+      "isp": 8,
+      "government": 1,
+      "total": 22
+    },
+    {
+      "iso2": "RW",
+      "countryName": "Rwanda",
+      "business": 10,
+      "education": 1,
+      "hosting": 1,
+      "isp": 8,
+      "government": 2,
+      "total": 22
+    },
+    {
+      "iso2": "CM",
+      "countryName": "Cameroon",
+      "business": 11,
+      "education": 0,
+      "hosting": 0,
+      "isp": 9,
+      "government": 1,
+      "total": 21
+    },
+    {
+      "iso2": "CW",
+      "countryName": "Curacao",
+      "business": 16,
+      "education": 0,
+      "hosting": 1,
+      "isp": 4,
+      "government": 0,
+      "total": 21
+    },
+    {
+      "iso2": "CI",
+      "countryName": "Ivory Coast",
+      "business": 11,
+      "education": 0,
+      "hosting": 0,
+      "isp": 7,
+      "government": 2,
+      "total": 20
+    },
+    {
+      "iso2": "ME",
+      "countryName": "Montenegro",
+      "business": 14,
+      "education": 1,
+      "hosting": 0,
+      "isp": 4,
+      "government": 1,
+      "total": 20
+    },
+    {
+      "iso2": "SO",
+      "countryName": "Somalia",
+      "business": 9,
+      "education": 1,
+      "hosting": 0,
+      "isp": 10,
+      "government": 0,
+      "total": 20
+    },
+    {
+      "iso2": "ZM",
+      "countryName": "Zambia",
+      "business": 7,
+      "education": 1,
+      "hosting": 0,
+      "isp": 10,
+      "government": 2,
+      "total": 20
+    },
+    {
+      "iso2": "BH",
+      "countryName": "Bahrain",
+      "business": 9,
+      "education": 0,
+      "hosting": 1,
+      "isp": 7,
+      "government": 1,
+      "total": 18
+    },
+    {
+      "iso2": "IM",
+      "countryName": "Isle of Man",
+      "business": 11,
+      "education": 0,
+      "hosting": 0,
+      "isp": 7,
+      "government": 0,
+      "total": 18
+    },
+    {
+      "iso2": "QA",
+      "countryName": "Qatar",
+      "business": 10,
+      "education": 3,
+      "hosting": 0,
+      "isp": 4,
+      "government": 1,
+      "total": 18
+    },
+    {
+      "iso2": "SS",
+      "countryName": "South Sudan",
+      "business": 11,
+      "education": 0,
+      "hosting": 0,
+      "isp": 7,
+      "government": 0,
+      "total": 18
+    },
+    {
+      "iso2": "GI",
+      "countryName": "Gibraltar",
+      "business": 12,
+      "education": 0,
+      "hosting": 1,
+      "isp": 4,
+      "government": 0,
+      "total": 17
+    },
+    {
+      "iso2": "NA",
+      "countryName": "Namibia",
+      "business": 10,
+      "education": 0,
+      "hosting": 0,
+      "isp": 6,
+      "government": 1,
+      "total": 17
+    },
+    {
+      "iso2": "BJ",
+      "countryName": "Benin",
+      "business": 9,
+      "education": 0,
+      "hosting": 0,
+      "isp": 7,
+      "government": 0,
+      "total": 16
+    },
+    {
+      "iso2": "FJ",
+      "countryName": "Fiji",
+      "business": 9,
+      "education": 0,
+      "hosting": 0,
+      "isp": 5,
+      "government": 2,
+      "total": 16
+    },
+    {
+      "iso2": "SL",
+      "countryName": "Sierra Leone",
+      "business": 12,
+      "education": 1,
+      "hosting": 0,
+      "isp": 3,
+      "government": 0,
+      "total": 16
+    },
+    {
+      "iso2": "GN",
+      "countryName": "Guinea",
+      "business": 9,
+      "education": 0,
+      "hosting": 0,
+      "isp": 6,
+      "government": 0,
+      "total": 15
+    },
+    {
+      "iso2": "NC",
+      "countryName": "New Caledonia",
+      "business": 7,
+      "education": 1,
+      "hosting": 1,
+      "isp": 6,
+      "government": 0,
+      "total": 15
+    },
+    {
+      "iso2": "OM",
+      "countryName": "Oman",
+      "business": 6,
+      "education": 0,
+      "hosting": 2,
+      "isp": 5,
+      "government": 2,
+      "total": 15
+    },
+    {
+      "iso2": "TT",
+      "countryName": "Trinidad and Tobago",
+      "business": 1,
+      "education": 1,
+      "hosting": 0,
+      "isp": 13,
+      "government": 0,
+      "total": 15
+    },
+    {
+      "iso2": "BM",
+      "countryName": "Bermuda",
+      "business": 10,
+      "education": 0,
+      "hosting": 0,
+      "isp": 3,
+      "government": 1,
+      "total": 14
+    },
+    {
+      "iso2": "LR",
+      "countryName": "Liberia",
+      "business": 10,
+      "education": 0,
+      "hosting": 0,
+      "isp": 4,
+      "government": 0,
+      "total": 14
+    },
+    {
+      "iso2": "MV",
+      "countryName": "Maldives",
+      "business": 7,
+      "education": 0,
+      "hosting": 1,
+      "isp": 4,
+      "government": 2,
+      "total": 14
+    },
+    {
+      "iso2": "SN",
+      "countryName": "Senegal",
+      "business": 8,
+      "education": 2,
+      "hosting": 0,
+      "isp": 4,
+      "government": 0,
+      "total": 14
+    },
+    {
+      "iso2": "TL",
+      "countryName": "Timor Leste",
+      "business": 8,
+      "education": 0,
+      "hosting": 0,
+      "isp": 5,
+      "government": 1,
+      "total": 14
+    },
+    {
+      "iso2": "TD",
+      "countryName": "Chad",
+      "business": 8,
+      "education": 0,
+      "hosting": 0,
+      "isp": 4,
+      "government": 0,
+      "total": 12
+    },
+    {
+      "iso2": "AG",
+      "countryName": "Antigua and Barbuda",
+      "business": 6,
+      "education": 0,
+      "hosting": 0,
+      "isp": 5,
+      "government": 0,
+      "total": 11
+    },
+    {
+      "iso2": "KY",
+      "countryName": "Cayman Islands",
+      "business": 7,
+      "education": 0,
+      "hosting": 0,
+      "isp": 4,
+      "government": 0,
+      "total": 11
+    },
+    {
+      "iso2": "VU",
+      "countryName": "Vanuatu",
+      "business": 6,
+      "education": 0,
+      "hosting": 1,
+      "isp": 3,
+      "government": 1,
+      "total": 11
+    },
+    {
+      "iso2": "CG",
+      "countryName": "Republic of the Congo",
+      "business": 3,
+      "education": 0,
+      "hosting": 0,
+      "isp": 6,
+      "government": 1,
+      "total": 10
+    },
+    {
+      "iso2": "DZ",
+      "countryName": "Algeria",
+      "business": 4,
+      "education": 0,
+      "hosting": 0,
+      "isp": 5,
+      "government": 1,
+      "total": 10
+    },
+    {
+      "iso2": "JM",
+      "countryName": "Jamaica",
+      "business": 3,
+      "education": 0,
+      "hosting": 1,
+      "isp": 5,
+      "government": 1,
+      "total": 10
+    },
+    {
+      "iso2": "KN",
+      "countryName": "Saint Kitts and Nevis",
+      "business": 7,
+      "education": 0,
+      "hosting": 1,
+      "isp": 1,
+      "government": 1,
+      "total": 10
+    },
+    {
+      "iso2": "MO",
+      "countryName": "Macao",
+      "business": 6,
+      "education": 0,
+      "hosting": 0,
+      "isp": 4,
+      "government": 0,
+      "total": 10
+    },
+    {
+      "iso2": "SB",
+      "countryName": "Solomon Islands",
+      "business": 4,
+      "education": 0,
+      "hosting": 1,
+      "isp": 3,
+      "government": 2,
+      "total": 10
+    },
+    {
+      "iso2": "SM",
+      "countryName": "San Marino",
+      "business": 6,
+      "education": 0,
+      "hosting": 2,
+      "isp": 2,
+      "government": 0,
+      "total": 10
+    },
+    {
+      "iso2": "SY",
+      "countryName": "Syria",
+      "business": 5,
+      "education": 0,
+      "hosting": 1,
+      "isp": 4,
+      "government": 0,
+      "total": 10
+    },
+    {
+      "iso2": "SZ",
+      "countryName": "Eswatini",
+      "business": 5,
+      "education": 0,
+      "hosting": 0,
+      "isp": 4,
+      "government": 1,
+      "total": 10
+    },
+    {
+      "iso2": "BS",
+      "countryName": "Bahamas",
+      "business": 6,
+      "education": 0,
+      "hosting": 1,
+      "isp": 2,
+      "government": 0,
+      "total": 9
+    },
+    {
+      "iso2": "GA",
+      "countryName": "Gabon",
+      "business": 6,
+      "education": 0,
+      "hosting": 0,
+      "isp": 3,
+      "government": 0,
+      "total": 9
+    },
+    {
+      "iso2": "GD",
+      "countryName": "Grenada",
+      "business": 4,
+      "education": 0,
+      "hosting": 0,
+      "isp": 4,
+      "government": 1,
+      "total": 9
+    },
+    {
+      "iso2": "GM",
+      "countryName": "Gambia",
+      "business": 3,
+      "education": 0,
+      "hosting": 0,
+      "isp": 6,
+      "government": 0,
+      "total": 9
+    },
+    {
+      "iso2": "JE",
+      "countryName": "Jersey",
+      "business": 6,
+      "education": 0,
+      "hosting": 0,
+      "isp": 2,
+      "government": 1,
+      "total": 9
+    },
+    {
+      "iso2": "SD",
+      "countryName": "Sudan",
+      "business": 4,
+      "education": 0,
+      "hosting": 0,
+      "isp": 4,
+      "government": 1,
+      "total": 9
+    },
+    {
+      "iso2": "TG",
+      "countryName": "Togo",
+      "business": 5,
+      "education": 0,
+      "hosting": 0,
+      "isp": 3,
+      "government": 1,
+      "total": 9
+    },
+    {
+      "iso2": "GG",
+      "countryName": "Guernsey",
+      "business": 7,
+      "education": 0,
+      "hosting": 0,
+      "isp": 1,
+      "government": 0,
+      "total": 8
+    },
+    {
+      "iso2": "HT",
+      "countryName": "Haiti",
+      "business": 5,
+      "education": 0,
+      "hosting": 0,
+      "isp": 3,
+      "government": 0,
+      "total": 8
+    },
+    {
+      "iso2": "MH",
+      "countryName": "Marshall Islands",
+      "business": 6,
+      "education": 0,
+      "hosting": 0,
+      "isp": 2,
+      "government": 0,
+      "total": 8
+    },
+    {
+      "iso2": "MQ",
+      "countryName": "Martinique",
+      "business": 6,
+      "education": 0,
+      "hosting": 0,
+      "isp": 2,
+      "government": 0,
+      "total": 8
+    },
+    {
+      "iso2": "TM",
+      "countryName": "Turkmenistan",
+      "business": 7,
+      "education": 0,
+      "hosting": 0,
+      "isp": 1,
+      "government": 0,
+      "total": 8
+    },
+    {
+      "iso2": "BB",
+      "countryName": "Barbados",
+      "business": 5,
+      "education": 0,
+      "hosting": 0,
+      "isp": 2,
+      "government": 0,
+      "total": 7
+    },
+    {
+      "iso2": "BI",
+      "countryName": "Burundi",
+      "business": 4,
+      "education": 0,
+      "hosting": 0,
+      "isp": 3,
+      "government": 0,
+      "total": 7
+    },
+    {
+      "iso2": "CV",
+      "countryName": "Cabo Verde",
+      "business": 4,
+      "education": 0,
+      "hosting": 0,
+      "isp": 2,
+      "government": 1,
+      "total": 7
+    },
+    {
+      "iso2": "ET",
+      "countryName": "Ethiopia",
+      "business": 5,
+      "education": 0,
+      "hosting": 0,
+      "isp": 2,
+      "government": 0,
+      "total": 7
+    },
+    {
+      "iso2": "GQ",
+      "countryName": "Equatorial Guinea",
+      "business": 4,
+      "education": 0,
+      "hosting": 0,
+      "isp": 2,
+      "government": 1,
+      "total": 7
+    },
+    {
+      "iso2": "GU",
+      "countryName": "Guam",
+      "business": 3,
+      "education": 1,
+      "hosting": 0,
+      "isp": 3,
+      "government": 0,
+      "total": 7
+    },
+    {
+      "iso2": "LS",
+      "countryName": "Lesotho",
+      "business": 4,
+      "education": 0,
+      "hosting": 0,
+      "isp": 3,
+      "government": 0,
+      "total": 7
+    },
+    {
+      "iso2": "MG",
+      "countryName": "Madagascar",
+      "business": 3,
+      "education": 0,
+      "hosting": 0,
+      "isp": 4,
+      "government": 0,
+      "total": 7
+    },
+    {
+      "iso2": "ML",
+      "countryName": "Mali",
+      "business": 1,
+      "education": 1,
+      "hosting": 0,
+      "isp": 4,
+      "government": 1,
+      "total": 7
+    },
+    {
+      "iso2": "MR",
+      "countryName": "Mauritania",
+      "business": 4,
+      "education": 0,
+      "hosting": 0,
+      "isp": 3,
+      "government": 0,
+      "total": 7
+    },
+    {
+      "iso2": "NE",
+      "countryName": "Niger",
+      "business": 3,
+      "education": 0,
+      "hosting": 0,
+      "isp": 4,
+      "government": 0,
+      "total": 7
+    },
+    {
+      "iso2": "WS",
+      "countryName": "Samoa",
+      "business": 5,
+      "education": 0,
+      "hosting": 0,
+      "isp": 0,
+      "government": 2,
+      "total": 7
+    },
+    {
+      "iso2": "VI",
+      "countryName": "U.S. Virgin Islands",
+      "business": 4,
+      "education": 0,
+      "hosting": 0,
+      "isp": 2,
+      "government": 0,
+      "total": 6
+    },
+    {
+      "iso2": "BN",
+      "countryName": "Brunei",
+      "business": 3,
+      "education": 0,
+      "hosting": 0,
+      "isp": 2,
+      "government": 0,
+      "total": 5
+    },
+    {
+      "iso2": "BQ",
+      "countryName": "Bonaire, Saint Eustatius and Saba ",
+      "business": 1,
+      "education": 0,
+      "hosting": 0,
+      "isp": 4,
+      "government": 0,
+      "total": 5
+    },
+    {
+      "iso2": "FM",
+      "countryName": "Micronesia",
+      "business": 1,
+      "education": 0,
+      "hosting": 0,
+      "isp": 4,
+      "government": 0,
+      "total": 5
+    },
+    {
+      "iso2": "GY",
+      "countryName": "Guyana",
+      "business": 0,
+      "education": 0,
+      "hosting": 0,
+      "isp": 4,
+      "government": 1,
+      "total": 5
+    },
+    {
+      "iso2": "LC",
+      "countryName": "Saint Lucia",
+      "business": 2,
+      "education": 0,
+      "hosting": 0,
+      "isp": 2,
+      "government": 1,
+      "total": 5
+    },
+    {
+      "iso2": "MF",
+      "countryName": "Saint Martin",
+      "business": 3,
+      "education": 0,
+      "hosting": 0,
+      "isp": 2,
+      "government": 0,
+      "total": 5
+    },
+    {
+      "iso2": "SR",
+      "countryName": "Suriname",
+      "business": 2,
+      "education": 0,
+      "hosting": 0,
+      "isp": 3,
+      "government": 0,
+      "total": 5
+    },
+    {
+      "iso2": "CF",
+      "countryName": "Central African Republic",
+      "business": 4,
+      "education": 0,
+      "hosting": 0,
+      "isp": 0,
+      "government": 0,
+      "total": 4
+    },
+    {
+      "iso2": "DM",
+      "countryName": "Dominica",
+      "business": 2,
+      "education": 0,
+      "hosting": 0,
+      "isp": 2,
+      "government": 0,
+      "total": 4
+    },
+    {
+      "iso2": "FO",
+      "countryName": "Faroe Islands",
+      "business": 1,
+      "education": 0,
+      "hosting": 1,
+      "isp": 2,
+      "government": 0,
+      "total": 4
+    },
+    {
+      "iso2": "KM",
+      "countryName": "Comoros",
+      "business": 1,
+      "education": 0,
+      "hosting": 0,
+      "isp": 3,
+      "government": 0,
+      "total": 4
+    },
+    {
+      "iso2": "MC",
+      "countryName": "Monaco",
+      "business": 3,
+      "education": 0,
+      "hosting": 0,
+      "isp": 1,
+      "government": 0,
+      "total": 4
+    },
+    {
+      "iso2": "NR",
+      "countryName": "Nauru",
+      "business": 3,
+      "education": 0,
+      "hosting": 0,
+      "isp": 1,
+      "government": 0,
+      "total": 4
+    },
+    {
+      "iso2": "PF",
+      "countryName": "French Polynesia",
+      "business": 2,
+      "education": 0,
+      "hosting": 0,
+      "isp": 2,
+      "government": 0,
+      "total": 4
+    },
+    {
+      "iso2": "RE",
+      "countryName": "Reunion",
+      "business": 1,
+      "education": 0,
+      "hosting": 0,
+      "isp": 3,
+      "government": 0,
+      "total": 4
+    },
+    {
+      "iso2": "TO",
+      "countryName": "Tonga",
+      "business": 1,
+      "education": 0,
+      "hosting": 0,
+      "isp": 3,
+      "government": 0,
+      "total": 4
+    },
+    {
+      "iso2": "VA",
+      "countryName": "Vatican",
+      "business": 2,
+      "education": 0,
+      "hosting": 0,
+      "isp": 0,
+      "government": 2,
+      "total": 4
+    },
+    {
+      "iso2": "VC",
+      "countryName": "Saint Vincent and the Grenadines",
+      "business": 2,
+      "education": 0,
+      "hosting": 0,
+      "isp": 1,
+      "government": 1,
+      "total": 4
+    },
+    {
+      "iso2": "AD",
+      "countryName": "Andorra",
+      "business": 1,
+      "education": 0,
+      "hosting": 1,
+      "isp": 1,
+      "government": 0,
+      "total": 3
+    },
+    {
+      "iso2": "AI",
+      "countryName": "Anguilla",
+      "business": 0,
+      "education": 0,
+      "hosting": 1,
+      "isp": 2,
+      "government": 0,
+      "total": 3
+    },
+    {
+      "iso2": "AW",
+      "countryName": "Aruba",
+      "business": 1,
+      "education": 0,
+      "hosting": 0,
+      "isp": 2,
+      "government": 0,
+      "total": 3
+    },
+    {
+      "iso2": "CU",
+      "countryName": "Cuba",
+      "business": 1,
+      "education": 0,
+      "hosting": 0,
+      "isp": 2,
+      "government": 0,
+      "total": 3
+    },
+    {
+      "iso2": "DJ",
+      "countryName": "Djibouti",
+      "business": 2,
+      "education": 0,
+      "hosting": 0,
+      "isp": 1,
+      "government": 0,
+      "total": 3
+    },
+    {
+      "iso2": "GF",
+      "countryName": "French Guiana",
+      "business": 1,
+      "education": 0,
+      "hosting": 0,
+      "isp": 2,
+      "government": 0,
+      "total": 3
+    },
+    {
+      "iso2": "GP",
+      "countryName": "Guadeloupe",
+      "business": 1,
+      "education": 0,
+      "hosting": 0,
+      "isp": 2,
+      "government": 0,
+      "total": 3
+    },
+    {
+      "iso2": "KI",
+      "countryName": "Kiribati",
+      "business": 3,
+      "education": 0,
+      "hosting": 0,
+      "isp": 0,
+      "government": 0,
+      "total": 3
+    },
+    {
+      "iso2": "PW",
+      "countryName": "Palau",
+      "business": 2,
+      "education": 0,
+      "hosting": 0,
+      "isp": 1,
+      "government": 0,
+      "total": 3
+    },
+    {
+      "iso2": "SX",
+      "countryName": "Sint Maarten",
+      "business": 0,
+      "education": 0,
+      "hosting": 0,
+      "isp": 3,
+      "government": 0,
+      "total": 3
+    },
+    {
+      "iso2": "TK",
+      "countryName": "Tokelau",
+      "business": 2,
+      "education": 0,
+      "hosting": 0,
+      "isp": 1,
+      "government": 0,
+      "total": 3
+    },
+    {
+      "iso2": "YE",
+      "countryName": "Yemen",
+      "business": 2,
+      "education": 0,
+      "hosting": 0,
+      "isp": 1,
+      "government": 0,
+      "total": 3
+    },
+    {
+      "iso2": "AS",
+      "countryName": "American Samoa",
+      "business": 2,
+      "education": 0,
+      "hosting": 0,
+      "isp": 0,
+      "government": 0,
+      "total": 2
+    },
+    {
+      "iso2": "BL",
+      "countryName": "Saint Barthelemy",
+      "business": 2,
+      "education": 0,
+      "hosting": 0,
+      "isp": 0,
+      "government": 0,
+      "total": 2
+    },
+    {
+      "iso2": "CK",
+      "countryName": "Cook Islands",
+      "business": 1,
+      "education": 0,
+      "hosting": 0,
+      "isp": 1,
+      "government": 0,
+      "total": 2
+    },
+    {
+      "iso2": "FK",
+      "countryName": "Falkland Islands",
+      "business": 2,
+      "education": 0,
+      "hosting": 0,
+      "isp": 0,
+      "government": 0,
+      "total": 2
+    },
+    {
+      "iso2": "GW",
+      "countryName": "Guinea-Bissau",
+      "business": 0,
+      "education": 0,
+      "hosting": 0,
+      "isp": 2,
+      "government": 0,
+      "total": 2
+    },
+    {
+      "iso2": "MP",
+      "countryName": "Northern Mariana Islands",
+      "business": 1,
+      "education": 0,
+      "hosting": 0,
+      "isp": 1,
+      "government": 0,
+      "total": 2
+    },
+    {
+      "iso2": "ST",
+      "countryName": "Sao Tome and Principe",
+      "business": 1,
+      "education": 0,
+      "hosting": 0,
+      "isp": 1,
+      "government": 0,
+      "total": 2
+    },
+    {
+      "iso2": "TC",
+      "countryName": "Turks and Caicos Islands",
+      "business": 1,
+      "education": 0,
+      "hosting": 0,
+      "isp": 1,
+      "government": 0,
+      "total": 2
+    },
+    {
+      "iso2": "AP",
+      "countryName": null,
+      "business": 1,
+      "education": 0,
+      "hosting": 0,
+      "isp": 0,
+      "government": 0,
+      "total": 1
+    },
+    {
+      "iso2": "AQ",
+      "countryName": "Antarctica",
+      "business": 0,
+      "education": 0,
+      "hosting": 0,
+      "isp": 1,
+      "government": 0,
+      "total": 1
+    },
+    {
+      "iso2": "AX",
+      "countryName": "Aland Islands",
+      "business": 0,
+      "education": 0,
+      "hosting": 1,
+      "isp": 0,
+      "government": 0,
+      "total": 1
+    },
+    {
+      "iso2": "ER",
+      "countryName": "Eritrea",
+      "business": 1,
+      "education": 0,
+      "hosting": 0,
+      "isp": 0,
+      "government": 0,
+      "total": 1
+    },
+    {
+      "iso2": "GL",
+      "countryName": "Greenland",
+      "business": 0,
+      "education": 0,
+      "hosting": 0,
+      "isp": 1,
+      "government": 0,
+      "total": 1
+    },
+    {
+      "iso2": "GS",
+      "countryName": "South Georgia and the South Sandwich Islands",
+      "business": 0,
+      "education": 0,
+      "hosting": 0,
+      "isp": 1,
+      "government": 0,
+      "total": 1
+    },
+    {
+      "iso2": "IO",
+      "countryName": "British Indian Ocean Territory",
+      "business": 0,
+      "education": 0,
+      "hosting": 0,
+      "isp": 1,
+      "government": 0,
+      "total": 1
+    },
+    {
+      "iso2": "KP",
+      "countryName": "North Korea",
+      "business": 0,
+      "education": 0,
+      "hosting": 0,
+      "isp": 1,
+      "government": 0,
+      "total": 1
+    },
+    {
+      "iso2": "MS",
+      "countryName": "Montserrat",
+      "business": 0,
+      "education": 0,
+      "hosting": 0,
+      "isp": 0,
+      "government": 1,
+      "total": 1
+    },
+    {
+      "iso2": "NF",
+      "countryName": "Norfolk Island",
+      "business": 1,
+      "education": 0,
+      "hosting": 0,
+      "isp": 0,
+      "government": 0,
+      "total": 1
+    },
+    {
+      "iso2": "NU",
+      "countryName": "Niue",
+      "business": 1,
+      "education": 0,
+      "hosting": 0,
+      "isp": 0,
+      "government": 0,
+      "total": 1
+    },
+    {
+      "iso2": "PM",
+      "countryName": "Saint Pierre and Miquelon",
+      "business": 0,
+      "education": 0,
+      "hosting": 0,
+      "isp": 1,
+      "government": 0,
+      "total": 1
+    },
+    {
+      "iso2": "TV",
+      "countryName": "Tuvalu",
+      "business": 1,
+      "education": 0,
+      "hosting": 0,
+      "isp": 0,
+      "government": 0,
+      "total": 1
+    },
+    {
+      "iso2": "WF",
+      "countryName": "Wallis and Futuna",
+      "business": 1,
+      "education": 0,
+      "hosting": 0,
+      "isp": 0,
+      "government": 0,
+      "total": 1
+    },
+    {
+      "iso2": "YT",
+      "countryName": "Mayotte",
+      "business": 1,
+      "education": 0,
+      "hosting": 0,
+      "isp": 0,
+      "government": 0,
+      "total": 1
+    }
+  ]
+}

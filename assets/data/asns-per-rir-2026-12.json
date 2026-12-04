@@ -1,0 +1,52 @@
+{
+  "snapshotMonth": "2026-12",
+  "generatedUtc": "2026-12-04T08:42:14Z",
+  "source": "ProdIP Parquet pipeline (GOLD + ASN dimension)",
+  "items": [
+    {
+      "rir": "ripe",
+      "business": 20672,
+      "education": 462,
+      "hosting": 2228,
+      "isp": 6924,
+      "government": 1026,
+      "total": 31312
+    },
+    {
+      "rir": "arin",
+      "business": 15006,
+      "education": 639,
+      "hosting": 1003,
+      "isp": 2426,
+      "government": 1557,
+      "total": 20631
+    },
+    {
+      "rir": "apnic",
+      "business": 10317,
+      "education": 241,
+      "hosting": 741,
+      "isp": 4593,
+      "government": 614,
+      "total": 16506
+    },
+    {
+      "rir": "lacnic",
+      "business": 4446,
+      "education": 94,
+      "hosting": 277,
+      "isp": 6674,
+      "government": 292,
+      "total": 11783
+    },
+    {
+      "rir": "afrinic",
+      "business": 1173,
+      "education": 53,
+      "hosting": 57,
+      "isp": 841,
+      "government": 86,
+      "total": 2210
+    }
+  ]
+}
